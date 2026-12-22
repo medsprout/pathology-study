@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>شرح الباثولوجي</title>
-<meta name="claude:search" content="An interactive pathology study app for a third-year medical exam, in simple Arabic with English pathology terms. Each lecture is split into short parts with highlighted high-yield points and a self-test mode that hides them, followed by a scored multiple-choice quiz of clinical cases with explanations. Ten drawings are interactive: drag or pick a stage to watch steps such as leukocyte migration, apoptosis, thrombus fate, plaque rupture and healing after a heart attack. Progress, scores and unfinished quizzes are saved in the browser. Looks like stained histology slides, with one pastel color per topic, on phone, tablet and desktop.">
+<meta name="claude:search" content="An interactive pathology study app for a third-year medical exam, in simple Modern Standard Arabic with English pathology terms. Each lecture is split into short parts with highlighted high-yield points and a self-test mode that hides them, followed by a scored multiple-choice quiz of clinical cases with explanations. Each topic shows how many of the 80 exam questions the college assigns to it. Ten drawings are interactive: drag or pick a stage to watch steps such as leukocyte migration, apoptosis, thrombus fate, plaque rupture and healing after a heart attack. Progress, scores and unfinished quizzes are saved in the browser. Looks like stained histology slides, with one pastel color per topic, on phone, tablet and desktop.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
@@ -41,10 +41,10 @@ h1,h2,h3,h4,p,figure{margin:0}h1,h2,h3{font-family:var(--head);font-weight:700;l
 h1:focus{outline:0}
 button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0;text-align:start;touch-action:manipulation}
 :focus-visible{outline:3px solid var(--pri);outline-offset:2px;border-radius:12px}
-.wrap{max-width:792px;margin:0 auto;padding-inline:var(--pad)}
+.wrap{max-width:880px;margin:0 auto;padding-inline:var(--pad)}
 .wide{max-width:1240px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.en,span.lt{direction:ltr;unicode-bidi:isolate}.en{color:var(--pri);font-weight:500}
+.en,span.lt{direction:ltr;unicode-bidi:isolate}.sn,.sn[dir=ltr]{display:block;text-align:right}.sn+.sn{margin-top:3px}article>p .nw,article li .nw,.box .nw,.exp .nw{white-space:nowrap}.en{color:var(--pri);font-weight:500}
 [dir=ltr]{text-align:left}
 svg{display:block;direction:ltr}.art{background:var(--p-gr)}
 .ic{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;width:20px;height:20px;flex:none}
@@ -91,7 +91,7 @@ svg{display:block;direction:ltr}.art{background:var(--p-gr)}
 .cell h3{font-size:17px;line-height:1.45}.cell h3.ltr{direction:ltr;text-align:right}
 .cell small{display:block;color:var(--ink2);font-size:14px;line-height:1.55;margin-top:1px}
 .cell>.ic{color:var(--ink2)}.cell.off{opacity:.65}
-.i3{color:var(--red);font-weight:600}
+.xq{white-space:nowrap}.xd{display:block}
 .segs{display:flex;gap:4px;margin-top:8px;max-width:320px}
 .segs i{flex:1;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
 .segs i::before{content:"";display:block;height:100%;width:calc(var(--p)*1%);background:var(--t);border-radius:3px}
@@ -105,26 +105,29 @@ footer{color:var(--ink2);font-size:14px;padding-top:14px}
 .lh{position:relative;overflow:clip;background:var(--s);border-radius:30px;padding:22px 20px 24px;margin-top:4px}
 .lh .lens{position:absolute;top:-38px;inset-inline-end:-34px;width:168px;height:168px;border:7px solid light-dark(#fff8,#fff2)}
 .lh .k{font-weight:600;color:var(--t);font-size:15px;min-height:104px;padding-inline-end:140px}
+.bp{margin-top:18px;padding:13px 16px 14px;border-radius:20px;background:light-dark(#fff9,#fff2);color:var(--ink)}
+.bp h2{font-size:15px;color:var(--t);margin:0 0 6px}.bp ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.bp li{display:grid;font-size:14px;line-height:1.6}.bp li b{direction:ltr;text-align:right;font-size:15px;line-height:1.45}
 .lh h1{font-size:clamp(23px,7.4vw,40px);overflow-wrap:break-word;direction:ltr;text-align:right}
 .lh p.in{margin-top:8px;max-width:60ch}
 .lh .tg{background:light-dark(#fff9,#fff2);color:var(--t)}.lh .tags{margin-top:12px}
 h2.gh{font-size:20px;margin:26px 4px 12px}
 /* reading */
 .ph{padding:10px 4px 18px}.ph h1{font-size:clamp(23px,7vw,38px);overflow-wrap:break-word;margin-top:8px}
-.sheet{background:var(--card);border-radius:28px;padding:10px 20px 24px;margin-inline:-4px}
+.sheet{background:var(--card);border-radius:28px;padding:10px 16px 26px;margin-inline:-12px}article{line-height:1.88}
 .toc{display:none}
 article h2{font-size:22px;margin:38px 0 10px}article>h2:first-child{margin-top:16px}article h3{font-size:18px;margin:28px 0 6px;color:var(--pri)}
 article h2+h3{margin-top:12px}
 .foc{display:inline-block;font:600 13px/1.6 var(--body);color:var(--red);background:var(--redbg);border-radius:20px;padding:1px 11px;margin-inline-start:8px;vertical-align:3px;white-space:nowrap}
-article p{margin:10px 0}article ul{margin:8px 0;padding:0;list-style:none}
-article li{position:relative;padding-inline-start:22px;margin:10px 0}
+article p{margin:12px 0}article ul{margin:8px 0;padding:0;list-style:none}
+article li{position:relative;padding-inline-start:22px;margin:14px 0}
 article li::before{content:"";position:absolute;inset-inline-start:2px;top:.68em;width:9px;height:9px;border-radius:50%;background:var(--p-nu);box-shadow:0 0 0 3px var(--p-pale)}
 b{font-weight:700}
 mark{background:var(--hl);color:var(--hlink);padding:1px 5px;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 mark .en{color:inherit}
 .hide mark:not(.on),.hide mark:not(.on) *{color:transparent}
 .hide mark:not(.on){background:var(--pri);cursor:pointer;user-select:none;-webkit-user-select:none}
-.box{border-radius:20px;padding:14px 18px;margin:20px 0}
+.box{border-radius:20px;padding:14px 16px;margin:22px 0}
 .box>strong{display:block;font-size:14px;line-height:1.6;margin-bottom:2px}
 .hy{background:var(--redbg)}.hy>strong{color:var(--red);direction:ltr;text-align:right}
 .tip{background:var(--pribg)}.tip>strong{color:var(--pri)}
@@ -184,29 +187,29 @@ h1.qt{font:600 19.5px/1.55 var(--body);text-wrap:pretty;margin-bottom:18px}
 .miss li{padding:16px 18px;border-radius:22px;background:var(--card);font-size:16px;line-height:1.55}.miss p+p{margin-top:4px}.miss li>p{margin-top:8px}
 .miss .y{color:var(--red)}.miss .r{color:var(--green);font-weight:600}
 /* small phones */
-@media(max-width:359px){.next{grid-template-columns:64px minmax(0,1fr);padding:14px}.next .lens{width:64px;height:64px}.next .dot{display:none}.cell{grid-template-columns:40px minmax(0,1fr) 16px;gap:10px;padding:12px 10px}.no{width:40px;height:40px}.topic>header{padding-inline-end:112px}.topic>.lens{width:130px;height:130px}.sheet{padding-inline:16px}.fig{margin-inline:-16px}}
+@media(max-width:359px){.lh .lens{width:142px;height:142px}.lh .k{padding-inline-end:104px;min-height:84px}.next{grid-template-columns:64px minmax(0,1fr);padding:14px}.next .lens{width:64px;height:64px}.next .dot{display:none}.cell{grid-template-columns:40px minmax(0,1fr) 16px;gap:10px;padding:12px 10px}.no{width:40px;height:40px}.topic>header{padding-inline-end:112px}.topic>.lens{width:130px;height:130px}.sheet{padding-inline:16px}.fig{margin-inline:-16px}}
 /* tablet */
 @media(min-width:700px){:root{--pad:max(28px,env(safe-area-inset-left),env(safe-area-inset-right))}
 .hero{border-radius:0 0 44px 44px;padding-bottom:0}.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);max-width:1240px;margin:auto;align-items:center}
 .hero .stage{height:auto;aspect-ratio:640/400;order:1;-webkit-mask-image:linear-gradient(to right,#000 72%,#0000);mask-image:linear-gradient(to right,#000 72%,#0000)}.hero .tx{padding-block:26px 84px}
 .next{grid-template-columns:104px minmax(0,1fr) 56px;padding:18px 20px;gap:20px;border-radius:32px}.next .lens{width:104px;height:104px}.next h2{font-size:22px}.dot{width:56px;height:56px}
 .topics{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:20px}.tc{display:grid;gap:20px}
-.sheet{margin-inline:0;padding:18px 36px 34px;border-radius:32px}.fig{margin:28px 0;border-radius:26px;overflow:clip}.sheet .fig{border-radius:26px}
+.sheet{margin-inline:-8px;padding:18px 34px 36px;border-radius:32px}.fig{margin:28px 0;border-radius:26px;overflow:clip}.sheet .fig{border-radius:26px}
 .lh{padding:30px 32px 32px}.lh .k{min-height:62px}.lh .lens{width:230px;height:230px}.lh .k,.lh h1,.lh p.in{padding-left:176px}
 .qc{padding:28px 28px 26px}h1.qt{font-size:21px}.rows.two{grid-template-columns:repeat(2,minmax(0,1fr))}.res{padding-top:24px}}
 @media(max-width:699px){.tc{display:contents}}
 /* desktop: the part list stays beside the page */
 @media(min-width:1100px){.hero .stage{-webkit-mask-image:linear-gradient(to right,#0000,#000 16%,#000 78%,#0000);mask-image:linear-gradient(to right,#0000,#000 16%,#000 78%,#0000)}.hero .tx{padding-block:44px 104px}.topics{gap:24px}.tc{gap:24px}
 .two-col{max-width:1240px;display:grid;grid-template-columns:320px minmax(0,1fr);gap:32px;align-items:start}
-.two-col>.main{max-width:820px;width:100%}.two-col .toc{display:block;position:sticky;top:76px;max-height:calc(100vh - 96px);overflow:auto;background:var(--s);border-radius:28px;padding:18px 10px 10px}
+.two-col>.main{max-width:820px;width:100%}.two-col.rd{grid-template-columns:270px minmax(0,1fr);gap:26px}.two-col.rd>.main{max-width:none}.two-col .toc{display:block;position:sticky;top:76px;max-height:calc(100vh - 96px);overflow:auto;background:var(--s);border-radius:28px;padding:18px 10px 10px}
 .toc h2{font-size:17px;padding:0 10px 12px;direction:ltr;text-align:right}.toc .cell{padding:9px 10px;background:none;grid-template-columns:36px minmax(0,1fr);gap:10px;border-radius:18px}.toc .cell h3{font:600 15px/1.5 var(--body)}
 .toc .no{width:36px;height:36px;font-size:15px;background:var(--card)}.toc .cell[aria-current]{background:var(--card)}.toc .cell[aria-current] .no{background:var(--s)}.toc .no.ok{background:var(--greenbg);color:var(--green)}
-.lh.stick{position:sticky;top:76px;padding:0 24px 28px}.lh.stick .k{min-height:202px;padding:24px 0 0 164px}.lh.stick .lens{width:236px;height:236px;top:-40px;inset-inline-end:-46px}.lh.stick h1,.lh.stick p.in{padding:0}.lh.stick h1{font-size:27px}.two-col .gh{margin-top:6px}}
+.lh.stick{position:sticky;top:76px;padding:0 24px 28px}.lh.stick .k{min-height:184px;padding:24px 0 0 136px}.lh.stick .lens{width:214px;height:214px;top:-40px;inset-inline-end:-52px}.lh.stick h1,.lh.stick p.in{padding:0}.lh.stick h1{font-size:27px}.two-col .gh{margin-top:6px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div id="app"><main class="wrap" style="padding-top:40px"><h1>شرح الباثولوجي</h1><p>جاري التحميل…</p></main></div>
+<div id="app"><main class="wrap" style="padding-top:40px"><h1>شرح الباثولوجي</h1><p>جارٍ التحميل…</p></main></div>
 <div id="live" class="sr" aria-live="polite"></div>
 <script>window.LECS=[];</script>
 <!--DATA-->
@@ -233,9 +236,12 @@ h1.qt{font:600 19.5px/1.55 var(--body);text-wrap:pretty;margin-bottom:18px}
 <script src="data/f22-valves-myocardium.js"></script>
 <script>
 {
-const PLAN=[["f01","Introduction to pathology","1",1],["f02","Cell injury and cell death","2",2],["f03","Adaptation and accumulations","3",2],["f04","Inflammation I","4",3],["f05","Inflammation II","5",3],["f06","Tissue repair","6",2],["f07","Environmental and nutritional diseases","7",1],["f08","Hemodynamic disorders I","8",3],["f09","Hemodynamic disorders II","9",3],["f10","Immunopathology I","10",3],["f10b","Immunopathology II","10-2",3],["f11","Genetic diseases I: inheritance","11",2],["f11b","Genetic diseases II: chromosomes","11-2",2],["f12","Neoplasia I: nomenclature","12",3],["f13","Neoplasia II: carcinogenesis","13",3],["f14","Neoplasia III: tumor suppressors","14",2],["f15","Neoplasia IV: grading and diagnosis","15",2],["f16","Blood vessel diseases","16",3],["f18","Veins, vascular tumors and heart failure","18",3],["f20","Ischemic heart disease","20",3],["f22","Valves, myocardium and pericardium","22",3]];
+const PLAN=[["f01","Introduction to pathology","1"],["f02","Cell injury and cell death","2"],["f03","Adaptation and accumulations","3"],["f04","Inflammation I","4"],["f05","Inflammation II","5"],["f06","Tissue repair","6"],["f07","Environmental and nutritional diseases","7"],["f08","Hemodynamic disorders I","8"],["f09","Hemodynamic disorders II","9"],["f10","Immunopathology I","10"],["f10b","Immunopathology II","10-2"],["f11","Genetic diseases I: inheritance","11"],["f11b","Genetic diseases II: chromosomes","11-2"],["f12","Neoplasia I: nomenclature","12"],["f13","Neoplasia II: carcinogenesis","13"],["f14","Neoplasia III: tumor suppressors","14"],["f15","Neoplasia IV: grading and diagnosis","15"],["f16","Blood vessel diseases","16"],["f18","Veins, vascular tumors and heart failure","18"],["f20","Ischemic heart disease","20"],["f22","Valves, myocardium and pericardium","22"]];
 const SECS=[["cells","Cell injury and adaptation",["f01","f02","f03"]],["inflam","Inflammation and repair",["f04","f05","f06"]],["env","Environmental and nutritional",["f07"]],["hemo","Hemodynamic disorders",["f08","f09"]],["immune","Immunopathology",["f10","f10b"]],["gene","Genetics",["f11","f11b"]],["neo","Neoplasia",["f12","f13","f14","f15"]],["cv","Cardiovascular system",["f16","f18","f20","f22"]]];
-const IMP={3:"أهمية عالية",2:"أهمية متوسطة",1:"أهمية أقل"};
+/* college blueprint, mid-year exam: 80 questions, 20 topics, 4 each. [topic, lectures and their parts] */
+const BLUE=[["Introduction and cell injury (1)",{f01:"",f02:"1، 2، 4"}],["Introduction and cell injury (2)",{f02:"3",f03:""}],["Inflammation I",{f04:""}],["Inflammation II",{f05:""}],["Inflammation and repair",{f05:"3، 4",f06:""}],["Hemodynamic disorders (1)",{f08:"1، 2، 4"}],["Hemodynamic disorders (2)",{f08:"3",f09:""}],["Genetic disorders (1)",{f11:"",f11b:"2، 3، 4"}],["Genetic disorders (2)",{f11:"3",f11b:""}],["Immune pathology (1)",{f10:"1، 2، 3، 4"}],["Immune pathology (2)",{f10:"4، 5",f10b:""}],["Neoplasia (1)",{f12:""}],["Neoplasia (2)",{f13:""}],["Neoplasia (3)",{f14:"",f15:"1"}],["Neoplasia (4)",{f15:"2، 3، 4"}],["Environmental and nutritional disorders",{f07:""}],["CVS (1)",{f16:""}],["CVS (2)",{f18:"",f20:"1، 2"}],["CVS (3)",{f20:"3، 4"}],["CVS (4)",{f22:""}]],PER=4;
+const blueOf=id=>BLUE.filter(b=>id in b[1]);
+const blueSec=ids=>PER*BLUE.filter(b=>ids.includes(Object.keys(b[1])[0])).length;
 const EXAM=new Date(2026,11,27);
 const KEY="pathoStudy.v1",QKEY="pathoStudy.quiz.v1";
 const load=k=>{try{const v=JSON.parse(localStorage.getItem(k));return v&&typeof v==="object"&&!Array.isArray(v)?v:{}}catch(e){return {}}};
@@ -340,11 +346,11 @@ const pts=(s,n,f)=>{const R=seed(s),a=[];for(let i=0;i<n;i++)a.push(f(R,i));retu
 let clipN=0;
 const FIG={
 leuko:{t:"رحلة الـ neutrophil",
- st:[["Margination","الـ blood يبطأ (==stasis==)، فالـ WBCs تترك وسط الـ vessel وتقرب من الـ wall.",{x:70,y:132,r:0,a:1,b:1,g:0}],
- ["Rolling","تلزق وتنفك وتتدحرج على الـ endothelium. المسؤول: ==selectins== (binding ضعيف).",{x:190,y:182,r:230,a:1,b:1,g:0}],
- ["Adhesion","توقف وتلزق بقوة. المسؤول: ==integrins==.",{x:306,y:187,r:372,a:1.12,b:.86,g:.25}],
- ["Transmigration","تعبر بين الـ endothelial cells عند الـ junctions، أغلبها بالـ ==post-capillary venules==، وبعدها تخترق الـ basement membrane.",{x:410,y:220,r:440,a:.62,b:1.42,g:1}],
- ["Chemotaxis","تمشي باتجاه المواد اللي تجذبها: bacterial products، IL-8، ==C5a==، ==LTB4==.",{x:508,y:312,r:560,a:1.1,b:.92,g:.15}]],
+ st:[["Margination","slow blood flow (==stasis==)، فالـ WBCs تترك وسط الـ vessel وتقترب من الـ wall.",{x:70,y:132,r:0,a:1,b:1,g:0}],
+ ["Rolling","تلتصق وتنفك وتتدحرج على الـ endothelium. المسؤول: ==selectins== (weak binding).",{x:190,y:182,r:230,a:1,b:1,g:0}],
+ ["Adhesion","تتوقف وتلتصق بقوة. المسؤول: ==integrins==.",{x:306,y:187,r:372,a:1.12,b:.86,g:.25}],
+ ["Transmigration","تعبر بين الـ endothelial cells عند الـ junctions، أغلبها في الـ ==post-capillary venules==، ثم تخترق الـ basement membrane.",{x:410,y:220,r:440,a:.62,b:1.42,g:1}],
+ ["Chemotaxis","تتحرك باتجاه المواد التي تجذبها: bacterial products, IL-8, ==C5a==, ==LTB4==.",{x:508,y:312,r:560,a:1.1,b:.92,g:.15}]],
  bg:once(()=>{const R=seed(41);let h=waves(R,9,240,18)+spin(90,345,52,-7)+spin(250,300,50,6)+spin(330,362,50,-4);h+=P("M-10 36H650V216H-10Z","lu");
   for(let i=0;i<30;i++)h+=rbc((i*43+R()*18)%650,62+((i*37)%74)+R()*8,14+R()*2,R()*180);
   for(let x=-30;x<660;x+=112)h+=E(x+50,35,57,8.5,"cy")+E(x+50,34,18,6.5,"nu");
@@ -355,12 +361,12 @@ leuko:{t:"رحلة الـ neutrophil",
   const s=near(f,1),g=near(f,2);h+=G(s,[-13,0,13].map(d=>L(`M${n1(v.x+d)} ${n1(v.y+20)}V214`,"lip",6)).join(""))+G(g,[-20,-10,0,10,20].map(d=>L(`M${n1(v.x+d)} ${n1(v.y+17)}V215`,"nu2",5)).join(""));
   h+=pm2(v.x,v.y,27,v.r,v.a,v.b);
   return h+TL(150,268,"Endothelium",near(f,0))+TL(190,268,"Selectins",s)+TL(306,268,"Integrins",g)+TL(528,262,"Junction",near(f,3))+LL("M470 252L436 230",near(f,3))+TL(330,340,"C5a, LTB4, IL-8",c)}},
-necro:{t:"شلون تموت الـ cell بالـ necrosis",
- st:[["Normal","Normal cell: nucleus عادية، والـ ion pumps تشتغل بالـ ATP.",{r:118,bl:0,m:0,eo:0,nr:43,nd:0,sp:0,no:1,lk:0,pm:0}],
- ["Swelling","لحد هنا ==reversible==: الـ ion pumps تفشل، يدخل الماي وتتورم الـ cell والـ mitochondria، ويطلع ==blebbing==.",{r:146,bl:1,m:1,eo:.1,nr:47,nd:.1,sp:0,no:1,lk:0,pm:0}],
- ["Pyknosis","عبرت الـ point of no return. الـ nucleus تتغير بواحد من 3 أشكال، هذا أولها: ==تنكمش== وتصير dark mass، والـ cytoplasm أكثر eosinophilia.",{r:130,bl:.35,m:1,eo:.6,nr:23,nd:1,sp:0,no:1,lk:.2,pm:0}],
- ["Karyorrhexis","الـ nucleus الـ pyknotic ==تتكسر== قطع، والـ membranes تتفكك وتتسرب الـ enzymes.",{r:128,bl:.35,m:1.1,eo:.8,nr:23,nd:1,sp:1,no:1,lk:.7,pm:.45}],
- ["Karyolysis","الـ chromatin ==يبهت== بسبب ==DNase==. الـ leakage يجيب neutrophils، يعني أكو ==inflammation==.",{r:126,bl:.3,m:1.1,eo:1,nr:23,nd:1,sp:1.15,no:.12,lk:1,pm:1}]],
+necro:{t:"كيف تموت الـ cell بالـ necrosis",
+ st:[["Normal","Normal cell: normal nucleus، والـ ion pumps تعمل بالـ ATP.",{r:118,bl:0,m:0,eo:0,nr:43,nd:0,sp:0,no:1,lk:0,pm:0}],
+ ["Swelling","حتى هذه المرحلة ==reversible==: الـ ion pumps تفشل، فيدخل الماء ويحدث cell and mitochondrial swelling، ويظهر ==blebbing==.",{r:146,bl:1,m:1,eo:.1,nr:47,nd:.1,sp:0,no:1,lk:0,pm:0}],
+ ["Pyknosis","عبرت الـ cell الـ point of no return. الـ nucleus يتغير بواحد من 3 أشكال، وهذا أولها: ==shrinkage== ويصبح dark mass، ومعه increased eosinophilia في الـ cytoplasm.",{r:130,bl:.35,m:1,eo:.6,nr:23,nd:1,sp:0,no:1,lk:.2,pm:0}],
+ ["Karyorrhexis","الـ pyknotic nucleus ==يتكسر== إلى قطع، والـ membranes تتفكك وتتسرب الـ enzymes.",{r:128,bl:.35,m:1.1,eo:.8,nr:23,nd:1,sp:1,no:1,lk:.7,pm:.45}],
+ ["Karyolysis","الـ chromatin ==يبهت== بسبب ==DNase==. الـ leakage يجذب neutrophils، أي إن هناك ==inflammation==.",{r:126,bl:.3,m:1.1,eo:1,nr:23,nd:1,sp:1.15,no:.12,lk:1,pm:1}]],
  bg:once(()=>waves(seed(7),9,30,42)),
  dy(v,f){const X=320,Y=188;let h=pm2(lerp(740,556,v.pm),96,32,20)+pm2(lerp(-100,92,v.pm),296,32,-30);
   const body=ring(X,Y,v.r,54,a=>.012*Math.sin(5*a));
@@ -371,12 +377,12 @@ necro:{t:"شلون تموت الـ cell بالـ necrosis",
   h+=G(v.no*clamp(s*2),[[0,-1,11],[-.9,-.5,8],[.9,-.6,9],[1,.55,7],[-.8,.7,10],[.1,1,7],[-.1,.1,6]].map(([a,b,r])=>E(X+a*30*v.sp,Y-4+b*27*v.sp,r,r*.86,"nu2")).join(""));
   if(v.lk>.02)for(let i=0;i<16;i++){const a=i*.41+.2,d=v.r+8+v.lk*(16+(i*29)%46);h+=G(v.lk*.9,E(X+d*Math.cos(a),Y+d*.94*Math.sin(a),4.4,4.4,"nu"))}
   return h+TL(98,120,"Nucleus",near(f,0))+LL("M146 128L282 174",near(f,0))+TL(536,336,"Mitochondria",near(f,0))+LL("M472 312L396 258",near(f,0))+TL(538,84,"Bleb",near(f,1))+LL("M504 88L462 98",near(f,1))+TL(544,164,"Neutrophil",near(f,4))+TL(112,96,"Enzymes",clamp(near(f,3)+near(f,4)))}},
-apop:{t:"شلون تموت الـ cell بالـ apoptosis",
- st:[["Normal","cell وصلتها death signal: DNA damage ما يتصلح، أو فقدان الـ survival signals.",{r:112,cr:0,bu:0,ph:0}],
- ["Shrinkage","الـ ==caspases== تتفعل، الـ cell ==تنكمش بسرعة==، والـ ==chromatin يصيرله condensation==.",{r:84,cr:1,bu:0,ph:0}],
- ["Budding","يطلع منها cytoplasmic buds، والـ ==plasma membrane يبقى intact==.",{r:70,cr:1,bu:.5,ph:0}],
- ["Bodies","تنقسم إلى ==apoptotic bodies==: قطع cytosol وorganelles، كل وحدة محاطة بـ membrane.",{r:33,cr:1,bu:1,ph:0}],
- ["Phagocytosis","الـ macrophage يبلعها ==قبل ما تتسرب== محتوياتها، فـ==ماكو inflammation==.",{r:26,cr:1,bu:1,ph:1}]],
+apop:{t:"كيف تموت الـ cell بالـ apoptosis",
+ st:[["Normal","cell وصلتها death signal: DNA damage لا يُصلَح، أو loss of survival signals.",{r:112,cr:0,bu:0,ph:0}],
+ ["Shrinkage","الـ ==caspases== تتفعل، ويحدث ==rapid cell shrinkage== and ==chromatin condensation==.",{r:84,cr:1,bu:0,ph:0}],
+ ["Budding","تبرز منها cytoplasmic buds، والـ ==plasma membrane يبقى intact==.",{r:70,cr:1,bu:.5,ph:0}],
+ ["Bodies","تنقسم إلى ==apoptotic bodies==: قطع cytosol and organelles، كل واحدة محاطة بـ membrane.",{r:33,cr:1,bu:1,ph:0}],
+ ["Phagocytosis","الـ macrophage يبتلعها ==قبل أن تتسرب== محتوياتها، ولهذا ==لا يحدث inflammation==.",{r:26,cr:1,bu:1,ph:1}]],
  bg:once(()=>{const R=seed(31);let h=waves(seed(9),9,30,42);[[56,64],[36,226],[118,352],[322,-16],[586,52],[622,232],[520,366],[318,398]].forEach(([x,y])=>h+=P(blob(x,y,76,62,.05,R),"cy2")+P(blob(x,y,71,57,.05,R),"cy")+nuc(x,y,20,R));return h}),
  dy(v,f){const X=320,Y=188,mx=lerp(790,338,v.ph),A=[.2,1.2,2.3,3.3,4.3,5.35],q=clamp(v.ph*1.6-.6);
   let h=E(X,Y,118,112,"gr")+(v.ph>.01?P(ring(mx,Y,122,30,a=>.05*Math.sin(3*a)+.03*Math.sin(7*a)),"cy2")+P(ring(mx-2,Y-2,115,30,a=>.05*Math.sin(3*a)+.03*Math.sin(7*a)),"pale")+E(mx+72,Y+40,30,22,"nu",-40)+E(mx+82,Y+52,16,9,"nu2",-40):"");
@@ -385,12 +391,12 @@ apop:{t:"شلون تموت الـ cell بالـ apoptosis",
   const [cx,cy]=pos(X,Y),r=v.r*k;h+=P(ring(cx,cy,r+3,36,a=>.015*Math.sin(5*a)),"cy2")+P(ring(cx,cy,r-3,36,a=>.015*Math.sin(5*a)),"pale")+G(v.cr*.75,P(ring(cx,cy,r-3,36,a=>.015*Math.sin(5*a)),"rb2"));
   const n=Math.min(42,r*.5);h+=G(1-v.cr,E(cx,cy,n,n*.94,"nu")+E(cx+9,cy+5,9,8,"nu2"))+G(v.cr,E(cx,cy,n*.86,n*.8,"nu")+P(`M${n1(cx-n*.8)} ${n1(cy-n*.1)}A${n1(n*.86)} ${n1(n*.8)} 0 0 1 ${n1(cx+n*.8)} ${n1(cy-n*.1)}Q${n1(cx)} ${n1(cy-n*.2)} ${n1(cx-n*.8)} ${n1(cy-n*.1)}Z`,"nu2")+E(cx+n*.2,cy+n*.42,n*.34,n*.22,"nu2"));
   return h+TL(320,356,"Intact membrane",near(f,2))+TL(320,356,"Apoptotic bodies",near(f,3))+TL(484,60,"Macrophage",near(f,4))}},
-adapt:{t:"شلون يصير adaptation بالـ tissue",
- st:[["Normal","Normal tissue: حجم وعدد normal.",{w:70,h:108,x:0,q:0}],
- ["Atrophy","==حجم الـ cells يصغر==. مثال: limb بالجبس، أو فقدان الـ nerve.",{w:44,h:60,x:0,q:0}],
- ["Hypertrophy","==حجم الـ cells يكبر== والعدد نفسه. مثال: الـ myocardium مع الـ hypertension.",{w:108,h:176,x:0,q:0}],
- ["Hyperplasia","==عدد الـ cells يزيد==، بالـ tissues اللي تقدر تنقسم. مثال: الـ breast glands بالـ pregnancy.",{w:70,h:108,x:1,q:0}],
- ["Metaplasia","adult cell تنبدل بـ adult cell ثانية. مثال الـ smokers: ==ciliated columnar ← stratified squamous==.",{w:70,h:108,x:0,q:1}]],
+adapt:{t:"كيف يحدث الـ adaptation في الـ tissue",
+ st:[["Normal","Normal tissue: normal cell size and number.",{w:70,h:108,x:0,q:0}],
+ ["Atrophy","==decreased cell size==. مثال: limb في الجبس، أو loss of nerve supply.",{w:44,h:60,x:0,q:0}],
+ ["Hypertrophy","==increased cell size== والعدد نفسه. مثال: الـ myocardium مع الـ hypertension.",{w:108,h:176,x:0,q:0}],
+ ["Hyperplasia","==increased cell number==، في الـ tissues التي تستطيع أن تنقسم. مثال: الـ breast glands في الـ pregnancy.",{w:70,h:108,x:1,q:0}],
+ ["Metaplasia","adult cell تتحول إلى adult cell أخرى. مثال الـ smokers: ==ciliated columnar ← stratified squamous==.",{w:70,h:108,x:0,q:1}]],
  bg:once(()=>`<rect y="312" width="640" height="68" fill="var(--p-lu)"/>`+waves(seed(3),3,328,18)+spin(120,350,48,5)+spin(480,346,48,-6)),
  dy(v,f){let h="";const B=308,col=1-clamp(v.q*1.7),sq=clamp(v.q*1.7-.7),k=clamp(v.w/70,.5,1.5);
   const row=(b,ht,o)=>{let s="";for(let i=0;i<5;i++){const x=320+(i-2)*v.w-v.w/2,w=v.w-3;for(let c=0;c<5;c++)s+=G(1-v.x*.0,L(`M${n1(x+w*(.18+c*.17))} ${n1(b-ht+2)}v${n1(-11*k)}`,"cy2",2.6));s+=`<rect x="${n1(x)}" y="${n1(b-ht)}" width="${n1(w)}" height="${n1(ht)}" rx="${n1(Math.min(13,ht*.3))}" fill="var(--p-cy2)"/><rect x="${n1(x+3)}" y="${n1(b-ht+3)}" width="${n1(Math.max(1,w-6))}" height="${n1(Math.max(1,ht-6))}" rx="${n1(Math.min(11,ht*.28))}" fill="var(--p-cy)"/>`+E(x+w/2,b-ht*.34,14*k,Math.min(19*k,ht*.24),"nu")+E(x+w/2+3*k,b-ht*.33,4*k,4*k,"nu2")}return G(o,s)};
@@ -398,12 +404,12 @@ adapt:{t:"شلون يصير adaptation بالـ tissue",
   if(sq>.02){let s="";[[13,24,11,10],[11,30,10,9],[10,34,8,7],[9,39,6,5]].forEach(([n,rx,ry,nr],j)=>{const y=B-14-j*lerp(10,27,sq);for(let i=0;i<n;i++){const x=320+(i-(n-1)/2)*(400/n);s+=E(x,y,400/n*.5,(j?ry+4:14)*lerp(.6,1,sq),"cy2")+E(x,y,400/n*.5-2.5,((j?ry+4:14)-2.5)*lerp(.6,1,sq),"cy")+E(x,y,nr,nr*(1-j*.16),"nu")}});h+=G(sq,s)}
   h+=L("M20 312H620","nu2",5);
   return h+TL(320,52,"Smaller cells",near(f,1))+TL(320,52,"Same number, larger",near(f,2))+TL(320,52,"More cells",near(f,3))+TL(320,120,"Squamous",near(f,4))+TL(320,120,"Ciliated columnar",near(f,0))}},
-thromb:{t:"وين يروح الـ thrombus",
- st:[["Thrombus","ملتصق بالـ vessel wall، وخطوطه الشاحبة والحمراء هي ==lines of Zahn==. الـ stages الباقية ==احتمالات مو خطوات==، والخامس: infection ← mycotic aneurysm.",{l:210,h:150,e:0,o:0}],
+thromb:{t:"ما مصير الـ thrombus",
+ st:[["Thrombus","ملتصق بالـ vessel wall، وخطوطه الشاحبة والحمراء هي ==lines of Zahn==. الـ stages الباقية ==احتمالات وليست خطوات==، والخامس: infection ← mycotic aneurysm.",{l:210,h:150,e:0,o:0}],
  ["Propagation","==Propagation==: يكبر ويمتد. الـ venous يكبر باتجاه الـ flow.",{l:410,h:166,e:0,o:0}],
- ["Embolization","==Embolization==: قطعة تنفك وتمشي ويّا الـ blood. من الـ leg veins توصل للـ lung.",{l:200,h:146,e:1,o:0}],
- ["Dissolution","==Dissolution==: يذوب. هذا يصير بالـ thrombus ==الجديد بس==.",{l:96,h:44,e:0,o:0}],
- ["Recanalization","==Organization and recanalization==: بالـ thrombus الأقدم. تدخله endothelial cells وsmooth muscle cells وfibroblasts، وتنفتح بيه channels يمر منها الـ blood.",{l:250,h:166,e:0,o:1}]],
+ ["Embolization","==Embolization==: قطعة تنفصل وتنتقل مع الـ blood. من الـ leg veins تصل إلى الـ lung.",{l:200,h:146,e:1,o:0}],
+ ["Dissolution","==Dissolution==: يذوب. هذا يحدث ==فقط في الـ new thrombus==.",{l:96,h:44,e:0,o:0}],
+ ["Recanalization","==Organization and recanalization==: في الـ old thrombus. تدخله endothelial cells, smooth muscle cells and fibroblasts، وتنفتح فيه channels يمر منها الـ blood.",{l:250,h:166,e:0,o:1}]],
  bg:once(()=>{const R=seed(29);let h=waves(seed(5),2,16,16)+waves(seed(6),2,346,16)+P("M-10 62Q160 52 320 62T650 62V312Q480 322 320 312T-10 312Z","lu");const C=[];for(let i=0;i<1500&&C.length<62;i++){const x=R()*640,y=86+R()*204;if(C.some(c=>Math.hypot(c[0]-x,c[1]-y)<32))continue;C.push([x,y]);h+=rbc(x,y,13.5,R()*180)}
   for(let x=-30;x<660;x+=112)h+=E(x+50,58+(x/112&1?3:-3),58,9,"cy")+E(x+50,58+(x/112&1?3:-3),18,7,"nu")+E(x+50,316,58,9,"cy")+E(x+50,316,18,7,"nu");return h}),
  dy(v,f,id){const x=96,b=311,t=b-v.h,l=v.l,p=`M${x} ${b}C${x+4} ${n1(b-v.h*.8)} ${n1(x+l*.16)} ${n1(t)} ${n1(x+l*.4)} ${n1(t)}C${n1(x+l*.68)} ${n1(t)} ${n1(x+l*.76)} ${n1(b-v.h*.42)} ${n1(x+l)} ${b}Z`;
@@ -413,12 +419,12 @@ thromb:{t:"وين يروح الـ thrombus",
   const c=clamp(v.o*1.8-.8);if(c>.02)h+=G(c,[[.42,.36],[.4,.74]].map(([,q],i)=>{const y=b-v.h*q;return L(`M${x-30} ${n1(y+8)}Q${n1(x+l*.45)} ${n1(y-14)} ${n1(x+l*1.2)} ${n1(y+8)}`,"cy2",36)+L(`M${x-30} ${n1(y+8)}Q${n1(x+l*.45)} ${n1(y-14)} ${n1(x+l*1.2)} ${n1(y+8)}`,"lu",28)+[.12,.34,.56,.76].map(u=>rbc(x+l*u,y-3,9,u*90)).join("")}).join(""));h+="</g>";
   if(v.e>.02){const ex=lerp(262,520,v.e),ey=lerp(250,166,v.e);h+=G(clamp(v.e*4),P(ring(ex,ey,38,18,a=>.1*Math.sin(3*a)+.06*Math.sin(5*a)),"rb")+L(`M${n1(ex-24)} ${n1(ey+4)}q22 -18 46 -4M${n1(ex-20)} ${n1(ey+18)}q20 -14 38 -4`,"pale",6))}
   return h+L("M250 28H380m-14 -10l14 10l-14 10","nu",4)+TL(196,37,"Flow")+TL(520,364,"Embolus",near(f,2))+LL("M520 338V206",near(f,2))+TL(440,364,"Lines of Zahn",near(f,0))+LL("M352 350L236 262",near(f,0))+TL(450,364,"Channels",near(f,4))+LL("M392 350L262 270",near(f,4))}},
-mast:{t:"شنو يصير بالـ Type I",
- st:[["First exposure","أول exposure: الـ ==TH2== تطلع ==IL-4==، والـ B cells تسوي class switching إلى ==IgE==.",{ig:0,al:0,dg:0,eo:0}],
- ["Sensitization","الـ IgE يرتبط بـ ==FcεRI== على surface الـ mast cell. هسه الشخص sensitized، بس بعد ماكو symptoms.",{ig:1,al:0,dg:0,eo:0}],
- ["Re-exposure","الـ exposure الثاني: الـ ==allergen يرتبط بالـ IgE== الموجود على الـ cell.",{ig:1,al:1,dg:0,eo:0}],
- ["Degranulation","خلال دقائق تطلع الـ mediators مثل ==histamine==: vasodilation وcongestion وedema.",{ig:1,al:1,dg:1,eo:0}],
- ["Late phase","بعد ساعات: infiltrate غني بـ ==eosinophils==، ويّا neutrophils وT cells.",{ig:1,al:1,dg:.8,eo:1}]],
+mast:{t:"ماذا يحدث في الـ Type I",
+ st:[["First exposure","الـ first exposure: الـ ==TH2== تُطلق ==IL-4==، والـ B cells تقوم بـ class switching إلى ==IgE==.",{ig:0,al:0,dg:0,eo:0}],
+ ["Sensitization","الـ IgE يرتبط بـ ==FcεRI== على الـ mast cell surface. الآن أصبح الشخص sensitized، لكن لا توجد symptoms بعد.",{ig:1,al:0,dg:0,eo:0}],
+ ["Re-exposure","الـ second exposure: الـ ==allergen يرتبط بالـ IgE== الموجود على الـ cell.",{ig:1,al:1,dg:0,eo:0}],
+ ["Degranulation","خلال دقائق تخرج الـ mediators مثل ==histamine==: vasodilation, congestion and edema.",{ig:1,al:1,dg:1,eo:0}],
+ ["Late phase","بعد ساعات: infiltrate غني بالـ ==eosinophils==، ومعها neutrophils and T cells.",{ig:1,al:1,dg:.8,eo:1}]],
  bg:once(()=>waves(seed(13),9,26,42)),
  dy(v,f){const X=320,Y=190,Ys=[];let h="";for(let i=0;i<8;i++){const a=i*45+22.5;Ys.push(a)}
   const eos=(x,y,s)=>`<g transform="translate(${n1(x)} ${n1(y)})">`+E(0,0,34,33,"cy2")+E(-1,-1,31,30,"rb2")+[[-18,-14],[-4,-22],[14,-18],[22,-2],[18,14],[2,22],[-14,18],[-24,2],[-8,6],[8,-6]].map(p=>E(p[0],p[1],4.4,4.4,"rb")).join("")+E(-9,-1,10,12,"nu")+E(10,3,10,12,"nu")+"</g>";
@@ -432,19 +438,19 @@ mast:{t:"شنو يصير بالـ Type I",
   [0,2,4,6].forEach((i)=>{const a=(i*45+45)*Math.PI/180,d=lerp(330,151,v.al);h+=G(clamp(v.al*3),P(ring(X+d*Math.sin(a),Y-d*.96*Math.cos(a),14,10,t=>.18*Math.sin(5*t)),"rb"))});
   return h+TL(92,60,"IgE",clamp(near(f,0)+near(f,1)))+TL(96,340,"Mast cell",near(f,0))+TL(548,340,"FcεRI",near(f,1))+LL("M508 320L388 268",near(f,1))+TL(552,60,"Allergen",near(f,2))+LL("M494 66L440 82",near(f,2))+TL(96,340,"Histamine",near(f,3))}},
 nondis:{t:"الـ non-disjunction وعدد الـ chromosomes",
- st:[["Normal","الـ chromosomes تنفصل بالـ meiosis I وII، وكل gamete ياخذ ==23==.",{A:[150,170],B:[490,170],a:[70,304],b:[230,304],c:[410,304],d:[570,304]},["23","23","23","23"]],
- ["Meiosis I","الزوج ما ينفصل بالـ meiosis I: gametes بيها ==24== وgametes بيها ==22==. (تفصيل meiosis I وII من الكتب، مو من المحاضرة.)",{A:[132,170],B:[168,170],a:[56,304],b:[216,304],c:[84,304],d:[244,304]},["24","24","22","22"]],
- ["Meiosis II","الـ sister chromatids ما تنفصل بالـ meiosis II: gamete بيه ==24==، وواحد ==22==، والباقي normal. 24 + 23 = ==47 (trisomy)==، و22 + 23 = ==45 (monosomy)==.",{A:[150,170],B:[490,170],a:[56,304],b:[84,304],c:[410,304],d:[570,304]},["24","22","23","23"]]],
+ st:[["Normal","الـ chromosomes تنفصل في الـ meiosis I and II، وكل gamete يأخذ ==23==.",{A:[150,170],B:[490,170],a:[70,304],b:[230,304],c:[410,304],d:[570,304]},["23","23","23","23"]],
+ ["Meiosis I","الزوج لا ينفصل في الـ meiosis I: gametes فيها ==24== وأخرى فيها ==22==. (تفصيل meiosis I and II من الكتب، وليس من المحاضرة.)",{A:[132,170],B:[168,170],a:[56,304],b:[216,304],c:[84,304],d:[244,304]},["24","24","22","22"]],
+ ["Meiosis II","الـ sister chromatids لا تنفصل في الـ meiosis II: gamete فيه ==24==، وآخر فيه ==22==، والباقي normal. 24 + 23 = ==47 (trisomy)==، و22 + 23 = ==45 (monosomy)==.",{A:[150,170],B:[490,170],a:[56,304],b:[84,304],c:[410,304],d:[570,304]},["24","22","23","23"]]],
  bg:once(()=>{let h="";[[288,82,186,124],[352,82,454,124],[128,212,88,258],[172,212,212,258],[468,212,428,258],[512,212,552,258]].forEach(a=>h+=L(`M${a[0]} ${a[1]}L${a[2]} ${a[3]}`,"cy2",4));
   [[320,52,46],[150,170,46],[490,170,46],[70,304,40],[230,304,40],[410,304,40],[570,304,40]].forEach(([x,y,r])=>h+=E(x,y,r+4,r+4,"cy2")+E(x,y,r,r,"lu"));
   const X=(x,y,f)=>L(`M${x-9} ${y-19}Q${x} ${y} ${x-9} ${y+19}M${x+9} ${y-19}Q${x} ${y} ${x+9} ${y+19}`,f,8);return h+X(303,52,"nu")+X(338,52,"rb")}),
  dy(v,f){const X=(p,c)=>L(`M${n1(p[0]-9)} ${n1(p[1]-19)}Q${n1(p[0])} ${n1(p[1])} ${n1(p[0]-9)} ${n1(p[1]+19)}M${n1(p[0]+9)} ${n1(p[1]-19)}Q${n1(p[0])} ${n1(p[1])} ${n1(p[0]+9)} ${n1(p[1]+19)}`,c,8),I=(p,c)=>L(`M${n1(p[0]-4)} ${n1(p[1]-18)}Q${n1(p[0]+6)} ${n1(p[1])} ${n1(p[0]-4)} ${n1(p[1]+18)}`,c,8);
   const s=this.st[Math.round(clamp(f,0,2))][3];return X(v.A,"nu")+X(v.B,"rb")+I(v.a,"nu")+I(v.b,"nu")+I(v.c,"rb")+I(v.d,"rb")+[70,230,410,570].map((x,i)=>T(x,374,s[i])).join("")+T(320,142,"Meiosis I")+T(320,248,"Meiosis II")}},
 neo:{t:"من dysplasia إلى invasive carcinoma",
- st:[["Normal","الـ cells مرتبة وتنضج كل ما تصعد للـ surface.",{d:0,iv:0}],
- ["Dysplasia","cells ==غير مرتبة==، الـ nuclei مالتها كبيرة وغامقة، بجزء من الـ epithelial thickness.",{d:.55,iv:0}],
- ["Carcinoma in situ","التغير بـ==full thickness== الـ epithelium، بس الـ ==basement membrane intact==.",{d:1,iv:0}],
- ["Invasive","الـ cells ==عبرت الـ basement membrane==. هسه تقدر توصل للـ vessels وتنتشر.",{d:1,iv:1}]],
+ st:[["Normal","الـ cells مرتبة وتنضج كلما صعدت نحو الـ surface.",{d:0,iv:0}],
+ ["Dysplasia","==disordered cells== مع large dark nuclei، في جزء من الـ epithelial thickness.",{d:.55,iv:0}],
+ ["Carcinoma in situ","التغير يشمل ==full epithelial thickness==، لكن الـ ==basement membrane intact==.",{d:1,iv:0}],
+ ["Invasive","الـ cells ==عبرت الـ basement membrane==. الآن تستطيع أن تصل إلى الـ vessels وتنتشر.",{d:1,iv:1}]],
  bg:once(()=>`<rect y="246" width="640" height="134" fill="var(--p-lu)"/>`+waves(seed(17),6,266,20)+spin(80,340,48,6)+spin(560,350,48,-5)+E(560,286,44,20,"cy")+E(560,286,36,13,"lu")+rbc(548,286,9)+rbc(572,287,9,40)),
  cells:once(()=>pts(61,72,(R,i)=>({c:i%12,r:i/12|0,j:[R()-.5,R()-.5,R(),R()]}))),
  dy(v,f){let h="";this.cells().forEach(({c,r,j},i)=>{const a=clamp(v.d*6.4-r),q=r/5,x0=12+c*56+(r%2?26:0),y0=228-r*(31-q*3),x=x0+j[0]*24*a;
@@ -452,12 +458,12 @@ neo:{t:"من dysplasia إلى invasive carcinoma",
    h+=E(x,y,rx+2,ry+2,"cy2")+E(x,y,rx,ry,"cy")+E(x,y,nx,ny,"nu",a*j[0]*120)+G(a*(j[2]>.45?1:.3),E(x,y,nx,ny,"nu2",a*j[0]*120))});
   const g=v.iv*74;if(v.iv>.02)pts(97,17,(R,i)=>[R()-.5,R(),R(),R()]).forEach((j,i)=>{const k=clamp(v.iv*2-i*.06),x=332+j[0]*lerp(90,lerp(130,250,j[1]),k),y=lerp(214,262+j[1]*92,k),z=17+j[2]*8,o=j[3]*180;h+=G(clamp(k*4),E(x,y,z+4,z+2,"cy2",o)+E(x,y,z+2,z,"cy",o)+E(x,y,z*.68,z*.56,j[3]>.4?"nu2":"nu",o))});h+=L(`M-10 248H${n1(332-g)}`,"nu2",6)+L(`M${n1(332+g)} 248H650`,"nu2",6);
   return h+TL(170,302,"Basement membrane",near(f,2)+near(f,0))+TL(130,302,"Broken BM",near(f,3))+LL("M206 290L250 256",near(f,3))}},
-plaque:{t:"شلون يتطور الـ atheroma",
- st:[["Normal","Lumen مفتوح وintima رقيقة.",{th:.02,lip:0,fo:0,cap:0,ru:0,tr:0}],
- ["Fatty streak","==Foamy macrophages== بالـ intima. مسطحة وما تسبب obstruction، ومو كلها تتطور.",{th:.13,lip:.12,fo:.8,cap:0,ru:0,tr:0}],
- ["Stable plaque","==Fibrous cap ثخين== وcore صغير وinflammation قليل. الـ lumen يضيق.",{th:.6,lip:.5,fo:.5,cap:1,ru:0,tr:0}],
- ["Vulnerable","==Cap رقيق==، ==lipid core كبير== وinflammation أكثر. هذا المعرض للـ rupture.",{th:.5,lip:1,fo:1,cap:.2,ru:0,tr:0}],
- ["Rupture","الـ cap ==يتمزق== ← ==thrombosis== على الـ plaque ← MI أو stroke.",{th:.5,lip:.95,fo:1,cap:.2,ru:1,tr:1}]],
+plaque:{t:"كيف يتطور الـ atheroma",
+ st:[["Normal","open lumen and thin intima.",{th:.02,lip:0,fo:0,cap:0,ru:0,tr:0}],
+ ["Fatty streak","==Foamy macrophages== في الـ intima. flat ولا تسبب obstruction، وليس كلها تتطور.",{th:.13,lip:.12,fo:.8,cap:0,ru:0,tr:0}],
+ ["Stable plaque","==thick fibrous cap==, small core and minimal inflammation. الـ lumen يصبح narrow.",{th:.6,lip:.5,fo:.5,cap:1,ru:0,tr:0}],
+ ["Vulnerable","==thin cap==, ==large lipid core== and more inflammation. هذا هو المعرض للـ rupture.",{th:.5,lip:1,fo:1,cap:.2,ru:0,tr:0}],
+ ["Rupture","يحدث ==cap rupture== ← ==thrombosis== على الـ plaque ← MI or stroke.",{th:.5,lip:.95,fo:1,cap:.2,ru:1,tr:1}]],
  bg:once(()=>{const R=seed(83);let h=waves(seed(8),9,20,44)+P(ring(320,190,176,40,a=>.008*Math.sin(4*a)),"cy2")+P(ring(320,190,164,40,a=>.008*Math.sin(4*a)),"cy");for(let k=0;k<2;k++)for(let i=0;i<24;i++){const t=i/24*6.283+k*.13;h+=E(320+(153-k*14)*Math.cos(t),190+(144-k*13)*Math.sin(t),10,3.2,"nu",t*57.3+90)}
   h+=E(320,190,127,120,"pale")+E(320,190,122,115,"lu");return h}),
  dy(v,f){let h="";[[262,128],[300,102],[344,116],[384,136],[322,146],[284,164],[362,166],[240,170],[404,176],[320,190],[270,206],[374,210],[322,236],[288,250],[356,254]].forEach((p,i)=>h+=rbc(p[0],p[1],12,i*40));
@@ -470,12 +476,12 @@ plaque:{t:"شلون يتطور الـ atheroma",
   if(v.tr>.02){const r=v.tr;h+=G(clamp(r*2),P(ring(320,lerp(top,144,r),lerp(20,84,r),26,a=>.08*Math.sin(3*a+1)+.04*Math.sin(7*a)-.18*Math.abs(Math.sin(a))),"rb")+[0,1,2].map(i=>L(`M${n1(320-54*r)} ${n1(lerp(top,128+i*18,r))}q${n1(54*r)} ${-14+i*4} ${n1(108*r)} 0`,"pale",6)).join(""))}
   const c=clamp(near(f,2)+near(f,3));return h+TL(70,120,"Lumen",clamp(1-v.tr*2))+LL("M112 118L250 140",clamp(1-v.tr*2))+TL(566,330,"Foam cells",near(f,1))+LL("M508 312L372 296",near(f,1))+TL(76,236,"Cap",c)+LL("M106 228L286 214",c)+TL(568,300,"Lipid core",c)+LL("M516 284L376 262",c)+TL(74,96,"Thrombus",near(f,4))+LL("M136 104L262 134",near(f,4))+TL(568,300,"Rupture",near(f,4))+LL("M520 282L334 214",near(f,4))}},
 mi:{t:"الـ myocardium بعد الـ MI حسب الوقت",
- st:[["Normal","fibers مرتبة، كل cell بيها nucleus.",{wa:0,nu:1,eo:0,pm:0,ds:0,ma:0,gr:0,co:0}],
- ["Day 1","==Coagulative necrosis== و==wavy fibers==، edema وneutrophils قليلة.",{wa:1,nu:.45,eo:.55,pm:.16,ds:.05,ma:0,gr:0,co:0}],
- ["Day 3–4","==Neutrophils كثيفة== والـ nuclei اختفت. الـ muscle تصير طرية، والـ free-wall rupture أكثر شي بين اليوم 3 و7.",{wa:.7,nu:0,eo:.7,pm:1,ds:.25,ma:.1,gr:0,co:0}],
- ["Day 7–10","الـ ==macrophages== تبلع الـ dead cells، والـ fibers تختفي.",{wa:.4,nu:0,eo:.5,pm:.1,ds:.8,ma:1,gr:.15,co:0}],
- ["Granulation","==Granulation tissue==: loose collagen و==capillaries كثيرة==. يبدي بالـ margin، ويكون واضح باليوم 10 إلى 14.",{wa:.2,nu:0,eo:.3,pm:0,ds:1,ma:.3,gr:1,co:.3}],
- ["Scar","==Scar== من dense collagen. يبدي بعد أسبوعين ويكمل بعد أكثر من شهرين. ما ينقبض.",{wa:0,nu:0,eo:0,pm:0,ds:1,ma:0,gr:.12,co:1}]],
+ st:[["Normal","fibers مرتبة، وكل cell فيها nucleus.",{wa:0,nu:1,eo:0,pm:0,ds:0,ma:0,gr:0,co:0}],
+ ["Day 1","==Coagulative necrosis== and ==wavy fibers==, edema and few neutrophils.",{wa:1,nu:.45,eo:.55,pm:.16,ds:.05,ma:0,gr:0,co:0}],
+ ["Day 3–4","==dense neutrophils== والـ nuclei اختفت. الـ muscle يصبح soft، والـ free-wall rupture غالبًا بين اليوم 3 و7.",{wa:.7,nu:0,eo:.7,pm:1,ds:.25,ma:.1,gr:0,co:0}],
+ ["Day 7–10","الـ ==macrophages== تبتلع الـ dead cells، والـ fibers تختفي.",{wa:.4,nu:0,eo:.5,pm:.1,ds:.8,ma:1,gr:.15,co:0}],
+ ["Granulation","==Granulation tissue==: loose collagen and ==many capillaries==. يبدأ في الـ margin، ويصبح واضحًا في اليوم 10–14.",{wa:.2,nu:0,eo:.3,pm:0,ds:1,ma:.3,gr:1,co:.3}],
+ ["Scar","==Scar== من dense collagen. يبدأ بعد أسبوعين ويكتمل بعد أكثر من شهرين. لا ينقبض.",{wa:0,nu:0,eo:0,pm:0,ds:1,ma:0,gr:.12,co:1}]],
  bg:()=>"",
  dy(v,f){let h=`<rect width="640" height="380" fill="var(--p-lu)"/>`;const o=1-v.ds;
   for(let i=0;i<7;i++){const y=28+i*54,w=v.wa*11,d=`M-20 ${y}q40 ${n1(-w*2)} 80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0`;const da=v.ds>.03?`stroke-dasharray="${n1(lerp(260,40,v.ds))} ${n1(v.ds*46)}" stroke-dashoffset="${i*61}"`:"";
@@ -493,7 +499,7 @@ const flat=o=>Object.values(o).flat();
 const unflat=(o,a)=>{let i=0;const r={};for(const k in o)r[k]=Array.isArray(o[k])?o[k].map(()=>a[i++]):a[i++];return r};
 const FVB="0 0 640 380";
 function still(id,i,vb,cls=""){const F=FIG[id];return `<svg class="art ${cls}" viewBox="${vb||FVB}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${F.bg()}${F.dy(F.st[i][2],i,"cs"+(clipN++))}</svg>`}
-function figure(id){const F=FIG[id];return `<figure class="fig" data-fig="${id}"><figcaption class="fh"><b>${inlH(F.t)}</b><span class="hint">${HAND}اسحب الرسمة أو اختار مرحلة</span></figcaption><div class="stage"><svg viewBox="${FVB}" role="img" aria-label="${esc(F.st.map(s=>s[0]).join(", "))}"><g></g><g></g></svg></div><div class="steps" dir="ltr" lang="en" role="group" aria-label="${esc(F.t)}"><i class="th"></i>${F.st.map((s,i)=>`<button data-s="${i}" aria-pressed="${!i}">${s[0]}</button>`).join("")}</div><div class="caps">${F.st.map((s,i)=>`<p class="${i?"":"on"}">${inl(s[1])}</p>`).join("")}</div></figure>`}
+function figure(id){const F=FIG[id];return `<figure class="fig" data-fig="${id}"><figcaption class="fh"><b>${inlH(F.t)}</b><span class="hint">${HAND}اسحب الرسم أو اختر مرحلة</span></figcaption><div class="stage"><svg viewBox="${FVB}" role="img" aria-label="${esc(F.st.map(s=>s[0]).join(", "))}"><g></g><g></g></svg></div><div class="steps" dir="ltr" lang="en" role="group" aria-label="${esc(F.t)}"><i class="th"></i>${F.st.map((s,i)=>`<button data-s="${i}" aria-pressed="${!i}">${s[0]}</button>`).join("")}</div><div class="caps">${F.st.map((s,i)=>`<p class="${i?"":"on"}">${inl(s[1])}</p>`).join("")}</div></figure>`}
 /* mount: pills, captions, and dragging the drawing left or right to scrub through the steps */
 function mountFig(el,id,at=0,free){
  const F=FIG[id],n=F.st.length,V=F.st.map((s,i)=>[...flat(s[2]),i]),svg=el.querySelector(".stage svg"),g=svg.querySelectorAll("g"),bg=g[0],dy=g[1],cid="cf"+(clipN++);
@@ -525,31 +531,43 @@ function mountFig(el,id,at=0,free){
 
 /* ---------- text ---------- */
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const LU="(?:&[#a-z0-9]+;|[A-Za-z0-9\u00B2\u00B3\u00B9\u00C0-\u024F\u0370-\u03FF\u2070-\u209F])";
+const LU="(?:&[#a-z0-9]+;|[A-Za-z0-9\u00B2\u00B3\u00B5\u00B9\u00C0-\u024F\u0370-\u03FF\u2070-\u209F])";
 const LP="\\((?:[^()\u0600-\u06FF])*\\)";
 const LI="[ /\\-\u2013+.,:%=~\u2248\u00D7\u2192\u2191\u2193\u2265\u2264\u00B7]";
-const LRUN=new RegExp("(?:[~\u2248\u2264\u2265\u2191\u2193]+ ?)?"+LU+"(?:(?:"+LI+"|"+LU+"|"+LP+")*(?:"+LU+"|"+LP+"))?(?: ?[\u2191\u2193]+)*%?","g");
-const ltr=(h,rtl)=>h.split(/(<[^>]+>)/).map(t=>t.startsWith("<")?t:t.replace(LRUN,m=>"\u0001"+m+"\u0002").replace(/[^\u0001\u0002]+(?=\u0001|$)|^[^\u0001]*/g,x=>rtl?x.replace(/\u2192/g,"\u2190"):x).replace(/\u0001/g,'<span class="lt">').replace(/\u0002/g,"</span>")).join("");
-const mk=s=>esc(s).replace(/==(.+?)==/g,"<mark>$1</mark>").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/`(.+?)`/g,'<span class="en">$1</span>');
-const gap=(h,c)=>h.replace(/([\u0621-\u064A])(?=<span class="lt">)/g,"$1"+c);const inl=s=>gap(ltr(mk(s),1),"\u202F"),inlL=s=>gap(ltr(mk(s),0),"\u202F"),inlH=s=>gap(ltr(mk(s),1),"\u00A0");
+/* a label before ": " stays apart, so it leads the line */
+const LJ="(?:"+LI.replace(":","")+"|:(?=[A-Za-z0-9]))";
+const LRUN=new RegExp("(?:==)?(?:[~\u2248\u2264\u2265\u2191\u2193]+ ?)?"+LU+"(?:(?:"+LJ+"|"+LU+"|"+LP+")*(?:"+LU+"|"+LP+"))?(?: ?[\u2191\u2193]+)*%?(?:==)?","g");
+const mks=s=>s.split("==").length-1,ARL=/[\u0621-\u064A]/;
+/* one English run stays one left-to-right piece, even when some words in it are highlighted */
+const run=x=>{const [,a,b,c]=x.match(/^([\s,.:;]*)([^]*?)(\s*)$/);return a+(b?`<span class="lt${b.replace(/==|&[a-z#0-9]+;/g,"").length<23?" nw":""}">${b}</span>`:"")+c};
+const ltr=(h,rtl)=>{let o="",at=0,open=0;const mid=x=>{open^=mks(x)&1;o+=rtl?x.replace(/\u2192/g,"\u2190"):x};
+ for(const m of h.matchAll(LRUN)){mid(h.slice(at,m.index));at=m.index+m[0].length;let g=m[0].split("==");
+  if(open){o+=run(g.shift());if(!g.length)continue;o+="==";open=0}
+  const z=g.length%2?null:g.pop();if(g.length)o+=run(g.join("=="));if(z!=null){o+="=="+run(z);open=1}}
+ mid(h.slice(at));return o};
+const mk=s=>s.replace(/==(.+?)==/g,"<mark>$1</mark>").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/`(.+?)`/g,'<span class="en">$1</span>');
+const gap=(h,c)=>h.replace(/([\u0621-\u064A])(?=<span class="lt)/g,"$1"+c);const inl=s=>gap(mk(ltr(esc(s),1)),"\u202F"),inlL=s=>gap(mk(ltr(esc(s),0)),"\u202F"),inlH=s=>gap(mk(ltr(esc(s),1)),"\u00A0");
+/* every sentence starts on its own line */
+const sents=s=>{const o=[];let a=0;s=String(s);for(const m of s.matchAll(/\. (?=\S)/g)){const p=s.slice(a,m.index+1),w=p.match(/\S+$/)[0].replace(/==|\./g,"");if(/^[A-Z]$/.test(w)||/^\d{1,2}\.$/.test(p)||mks(p)&1||p.split("(").length!==p.split(")").length)continue;o.push(p);a=m.index+2}o.push(s.slice(a));return o};
+const inlS=(s,cell)=>{const p=sents(s);if(p.length<2&&(cell||ARL.test(s)))return inl(s);return p.map(x=>ARL.test(x)?`<span class="sn">${inl(x)}</span>`:`<span class="sn" dir="ltr">${inlL(x.replace(/\u2190/g,"\u2192"))}</span>`).join("")};
 const plain=s=>String(s).replace(/==|\*\*|`/g,"");
-const cnt=(n,[one,two,few,many])=>n===1?one:n===2?two:(n%100>=3&&n%100<=10?n+" "+few:n+" "+many);
-const PARTS=["جزء واحد","جزأين","أجزاء","جزء"],QN=["سؤال واحد","سؤالين","أسئلة","سؤال"];
-const head=s=>{const m=s.match(/^(.*?)\s*\(\++\)\s*$/);return m?inlH(m[1])+'<span class="foc">مركّز عليه بالمحاضرة</span>':inlH(s)};
-function table(r){const [h,...b]=r,st=h.length>2||b.some(x=>x.some(c=>/[^\s،]{18,}/.test(plain(c))));return `<div class="tbl"><table${st?' class="stack"':""}><thead><tr>${h.map(c=>`<th>${c?inl(c):""}</th>`).join("")}</tr></thead><tbody>${b.map(x=>`<tr>${x.map((c,i)=>c?`<td${st&&i?` data-l="${esc(plain(h[i]))}"`:""}>${inl(c)}</td>`:'<td class="no">—</td>').join("")}</tr>`).join("")}</tbody></table></div>`}
+const cnt=(n,[one,two,few,many,base])=>n===1?one:n===2?two:n+" "+(n%100>10?many:n%100>2?few:base);
+const PARTS=["جزء واحد","جزآن","أجزاء","جزءًا","جزء"],QN=["سؤال واحد","سؤالان","أسئلة","سؤالًا","سؤال"];
+const head=s=>{const m=s.match(/^(.*?)\s*\(\++\)\s*$/);return m?inlH(m[1])+'<span class="foc">مُركَّز عليه في المحاضرة</span>':inlH(s)};
+function table(r){const [h,...b]=r,st=h.length>2||b.some(x=>x.some(c=>/[^\s،]{18,}/.test(plain(c))));return `<div class="tbl"><table${st?' class="stack"':""}><thead><tr>${h.map(c=>`<th>${c?inl(c):""}</th>`).join("")}</tr></thead><tbody>${b.map(x=>`<tr>${x.map((c,i)=>c?`<td${st&&i?` data-l="${esc(plain(h[i]))}"`:""}>${inlS(c,1)}</td>`:'<td class="no">—</td>').join("")}</tr>`).join("")}</tbody></table></div>`}
 function md(lines){let h="",ul=false;const close=()=>{if(ul){h+="</ul>";ul=false}};
  for(const x of lines){
   if(x&&x.fig){close();h+=figure(x.fig);continue}
-  if(x&&x.cmp){close();h+='<div class="cmp"><div class="row2">'+x.cmp.map(c=>`<div class="cc ${c[2]||"n"}"><h4>${inlL(c[0])}</h4>${c[1]?`<span class="tag">${inlL(c[1])}</span>`:""}<p>${inl(c[3]||"")}</p></div>`).join("")+"</div>"+(x.note?`<p class="cn">${inl(x.note)}</p>`:"")+"</div>";continue}
+  if(x&&x.cmp){close();h+='<div class="cmp"><div class="row2">'+x.cmp.map(c=>`<div class="cc ${c[2]||"n"}"><h4>${inlL(c[0])}</h4>${c[1]?`<span class="tag">${inlL(c[1])}</span>`:""}<p>${inlS(c[3]||"")}</p></div>`).join("")+"</div>"+(x.note?`<p class="cn">${inl(x.note)}</p>`:"")+"</div>";continue}
   if(Array.isArray(x)){close();h+=table(x);continue}
-  if(x.startsWith("- ")){if(!ul){h+="<ul>";ul=true}h+=`<li>${inl(x.slice(2))}</li>`;continue}
+  if(x.startsWith("- ")){if(!ul){h+="<ul>";ul=true}h+=`<li>${inlS(x.slice(2))}</li>`;continue}
   close();
   if(x.startsWith("### "))h+=`<h3>${head(x.slice(4))}</h3>`;
   else if(x.startsWith("## "))h+=`<h2>${head(x.slice(3))}</h2>`;
-  else if(x.startsWith("! "))h+=`<div class="box hy"><strong>High yield</strong>${inl(x.slice(2))}</div>`;
-  else if(x.startsWith("=> "))h+=`<div class="box take"><strong>الخلاصة</strong>${inl(x.slice(3))}</div>`;
-  else if(x.startsWith("? "))h+=`<div class="box tip"><strong>حيلة للحفظ</strong>${inl(x.slice(2))}</div>`;
-  else h+=`<p>${inl(x)}</p>`}
+  else if(x.startsWith("! "))h+=`<div class="box hy"><strong>High yield</strong>${inlS(x.slice(2))}</div>`;
+  else if(x.startsWith("=> "))h+=`<div class="box take"><strong>الخلاصة</strong>${inlS(x.slice(3))}</div>`;
+  else if(x.startsWith("? "))h+=`<div class="box tip"><strong>حيلة للحفظ</strong>${inlS(x.slice(2))}</div>`;
+  else h+=`<p>${inlS(x)}</p>`}
  close();return h}
 
 /* ---------- progress ---------- */
@@ -569,35 +587,38 @@ let route="",hideMarks=false,Q=null,figs=[];const pos={};
 const nav=(back,title,side="",rp="")=>`<div class="nav"><div class="wrap"><button class="back" data-b="${back}">${BCK}رجوع</button><div class="t" dir="auto">${title}</div><div class="side">${side}</div></div>${rp?'<div class="rp" aria-hidden="true"><i></i></div>':""}</div>`;
 const lens=(k,cls="")=>`<div class="lens ${cls}" aria-hidden="true">${k==="inflam"?still("leuko",2,"186 92 230 230"):svg(k,"250 0 300 300")}</div>`;
 const numOf=(lab,cls="")=>`<span class="no${lab.length>2?" s":""}${cls}">${lab}</span>`;
-function lecRow(id){const [,nm,lab,imp]=plan(id),l=lec(id);
- if(!l)return `<div class="cell off">${numOf(lab)}<span><h3 class="ltr">${esc(nm)}</h3><small>ما انفتح هذا الملف. حدّث الصفحة.</small></span></div>`;
+function lecRow(id){const [,nm,lab]=plan(id),l=lec(id);
+ if(!l)return `<div class="cell off">${numOf(lab)}<span><h3 class="ltr">${esc(nm)}</h3><small>تعذّر فتح هذا الملف. حدّث الصفحة.</small></span></div>`;
  const dn=l.parts.filter(p=>isDone([l,p])).length;
- return `<button class="cell" data-b="${id}">${numOf(lab)}<span><h3 class="ltr">${esc(l.title)}</h3><small>${inl(l.ar)}</small><small>${dn?`خلصت ${dn} من ${l.parts.length}`:cnt(l.parts.length,PARTS)} · <span class="i${imp}">${IMP[imp]||""}</span></small>${segs(l)}</span>${FWD}</button>`}
+ return `<button class="cell" data-b="${id}">${numOf(lab)}<span><h3 class="ltr">${esc(l.title)}</h3><small>${inl(l.ar)}</small><small>${dn?`أنهيت ${dn} من ${l.parts.length}`:cnt(l.parts.length,PARTS)}</small>${segs(l)}</span>${FWD}</button>`}
 function home(){
  const d=examDays(),o=order(),done=o.filter(isDone).length,left=o.length-done,nx=nextUp(),qs=o.reduce((n,[,p])=>n+p.quiz.length,0);
- const day=d===2?`<div><b>يومين</b><span>للامتحان</span></div>`:d>0?`<div><b>${d}</b><span>${d%100>=3&&d%100<=10?"أيام":"يوم"} للامتحان</span></div>`:d===0?`<div><b>اليوم</b><span>الامتحان</span></div>`:"";
- const pace=left?(d>0&&left/d<=25?`باقي ${cnt(left,PARTS)}، يعني ${cnt(Math.ceil(left/d),PARTS)} باليوم.`:`باقي ${cnt(left,PARTS)}.`):"خلصت كل الأجزاء. ارجع للملفات اللي درجتها أقل من 80%.";
+ const day=d===2?`<div><b>يومان</b><span>حتى الامتحان</span></div>`:d>0?`<div><b>${d}</b><span>${d%100>=3&&d%100<=10?"أيام":d%100>10?"يومًا":"يوم"} حتى الامتحان</span></div>`:d===0?`<div><b>اليوم</b><span>الامتحان</span></div>`:"";
+ const pace=left?(d>0&&left/d<=25?`بقي ${cnt(left,PARTS)}، أي ${cnt(Math.ceil(left/d),PARTS)} في اليوم.`:`بقي ${cnt(left,PARTS)}.`):"أنهيت كل الأجزاء. ارجع إلى الملفات التي درجتها أقل من 80%.";
  const topic=([k,name,ids])=>{const ls=ids.map(lec).filter(Boolean),t=ls.reduce((n,l)=>n+l.parts.length,0),c=ls.reduce((n,l)=>n+l.parts.filter(p=>isDone([l,p])).length,0);
-  return `<section class="topic k-${k}">${lens(k)}<header><h2>${inlH(name)}</h2><p>${cnt(ids.length,["ملف واحد","ملفين","ملفات","ملف"])}${c?` · خلصت ${c} من ${t}`:""}</p></header><div class="rows">${ids.map(lecRow).join("")}</div></section>`};
+  return `<section class="topic k-${k}">${lens(k)}<header><h2>${inlH(name)}</h2><p>${cnt(ids.length,["ملف واحد","ملفان","ملفات","ملفًا","ملف"])} · <span class="xq">${cnt(blueSec(ids),QN)} في الامتحان</span>${c?`<span class="xd">أنهيت ${c} من ${t}</span>`:""}</p></header><div class="rows">${ids.map(lecRow).join("")}</div></section>`};
  const col=i=>`<div class="tc">${SECS.filter((_,j)=>[0,1,0,1,1,0,0,1][j]===i).map(topic).join("")}</div>`;
  const wide=innerWidth>=700;
- app.innerHTML=`<div class="hero"><div class="in"><div class="stage" data-hero><svg viewBox="${FVB}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Neutrophil: margination, rolling, adhesion, transmigration, chemotaxis"><g></g><g></g></svg></div><div class="tx"><h1>شرح الباثولوجي</h1><p class="hint">${HAND}اسحب الـ neutrophil وشوف رحلته</p><div class="nums">${day}<div><b>${done}</b><span>من ${o.length} جزء خلصت</span></div></div><p>${pace}</p></div></div></div>
- <main class="wrap wide">${nx?`<button class="next k-${secOf(nx[0].id)[0]}" data-b="${nx[0].id}/${nx[1].id}">${lens(secOf(nx[0].id)[0])}<span><small class="k">${done||S._last?"كمّل من هنا":"ابدأ من هنا"}</small><h2>${inlH(nx[1].title)}</h2><small><span class="lt">${esc(nx[0].title)}</span></small></span><span class="dot">${FWD}</span></button>`:`<p class="all">خلصت كل الأجزاء، عاشت ايدك.</p>`}
+ app.innerHTML=`<div class="hero"><div class="in"><div class="stage" data-hero><svg viewBox="${FVB}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Neutrophil: margination, rolling, adhesion, transmigration, chemotaxis"><g></g><g></g></svg></div><div class="tx"><h1>شرح الباثولوجي</h1><p class="hint">${HAND}اسحب الـ neutrophil وشاهد رحلته</p><div class="nums">${day}<div><b>${done}</b><span>المنجز من ${cnt(o.length,PARTS)}</span></div></div><p>${pace}</p></div></div></div>
+ <main class="wrap wide">${nx?`<button class="next k-${secOf(nx[0].id)[0]}" data-b="${nx[0].id}/${nx[1].id}">${lens(secOf(nx[0].id)[0])}<span><small class="k">${done||S._last?"تابع من هنا":"ابدأ من هنا"}</small><h2>${inlH(nx[1].title)}</h2><small><span class="lt">${esc(nx[0].title)}</span></small></span><span class="dot">${FWD}</span></button>`:`<p class="all">أنهيت كل الأجزاء، أحسنت.</p>`}
  <div class="topics">${wide?col(0)+col(1):SECS.map(topic).join("")}</div>
- <p class="note">الكلام <mark>المظلل</mark> نقطة مهمة، وصندوق High yield يجمع أهم نقاط الجزء. "أهمية عالية" تقدير من محتوى الملف، مو معلومة عن الامتحان. إذا رقم أو معلومة بالمحاضرة تختلف عن الكتب الحديثة، مكتوب الاثنين. تقدمك ينحفظ على هذا الجهاز بس.</p>
+ <p class="note">النص <mark>المظلل</mark> نقطة مهمة، وصندوق High yield يجمع أهم نقاط الجزء. عدد أسئلة الامتحان من ملف توزيع الأسئلة (Blueprint) الصادر عن الكلية: ${cnt(PER*BLUE.length,QN)} على ${BLUE.length} موضوعًا، ${PER} لكل موضوع. إذا اختلف رقم أو معلومة في المحاضرة عن الكتب الحديثة، فقد كُتب كلاهما. يُحفظ تقدمك على هذا الجهاز فقط.</p>
  <footer>${cnt(qs,QN)} من محاضرات Pathology، جامعة العميد، المرحلة الثالثة</footer></main>`;
  const h=app.querySelector("[data-hero]");figs.push(mountFig(h,"leuko",2));
 }
 const partTags=(l,p)=>{const r=rec(l.id,p.id),t=p.quiz.length,sv=saved(l.id,p.id);
- return `<span class="tags">${r.best!=null?`<span class="tg ${pct(l,p)>=80?"ok":"mid"}">أفضل درجة <span class="lt">${Math.min(r.best,t)}/${t}</span></span>`:`<span class="tg">${cnt(t,QN)}</span>`}${sv?`<span class="tg mid">وصلت سؤال ${sv.i+1}</span>`:""}${FIGAT[l.id+"/"+p.id]?`<span class="tg kt">${HAND}رسمة تفاعلية</span>`:""}</span>`};
+ return `<span class="tags">${r.best!=null?`<span class="tg ${pct(l,p)>=80?"ok":"mid"}">أفضل درجة <span class="lt">${Math.min(r.best,t)}/${t}</span></span>`:`<span class="tg">${cnt(t,QN)}</span>`}${sv?`<span class="tg mid">وصلت إلى السؤال ${sv.i+1}</span>`:""}${FIGAT[l.id+"/"+p.id]?`<span class="tg kt">${HAND}رسم تفاعلي</span>`:""}</span>`};
+/* which exam topics this lecture feeds, and the lectures it shares them with */
+function blueBox(l){return `<div class="bp"><h2>في الامتحان</h2><ul>${blueOf(l.id).map(([t,m])=>{const o=Object.keys(m).filter(x=>x!==l.id).map(x=>plan(x)[2]),mine=m[l.id];
+ return `<li><b class="ltr">${esc(t)}</b><span>${cnt(PER,QN)}${mine?` · ${["الجزء","الجزآن"][mine.split("،").length-1]||"الأجزاء"} ${mine}`:""}${o.length?` · مشترك مع ${["الملف","الملفين"][o.length-1]||"الملفات"} <span class="lt">${o.join(", ")}</span>`:""}</span></li>`}).join("")}</ul></div>`}
 function lecView(l){
- const [,,no,imp]=plan(l.id),k=secOf(l.id)[0],all=l.parts.reduce((n,p)=>n+p.quiz.length,0),a=rec(l.id,"all"),sv=saved(l.id,null);
- app.innerHTML=`${nav("",`ملف <span class="lt">${no}</span>`)}<main class="wrap two-col k-${k}"><div class="lh stick">${lens(k)}<p class="k">${secOf(l.id)[1]}</p><h1>${esc(l.title)}</h1><p class="in">${inl(l.intro||"")}</p><div class="tags"><span class="tg">${cnt(l.parts.length,PARTS)}</span><span class="tg">${cnt(all,QN)}</span><span class="tg">${IMP[imp]||""}</span></div></div>
+ const [,,no]=plan(l.id),k=secOf(l.id)[0],all=l.parts.reduce((n,p)=>n+p.quiz.length,0),a=rec(l.id,"all"),sv=saved(l.id,null);
+ app.innerHTML=`${nav("",`ملف <span class="lt">${no}</span>`)}<main class="wrap two-col k-${k}"><div class="lh stick">${lens(k)}<p class="k">${secOf(l.id)[1]}</p><h1>${esc(l.title)}</h1><p class="in">${inl(l.intro||"")}</p><div class="tags"><span class="tg">${cnt(l.parts.length,PARTS)}</span><span class="tg">${cnt(all,QN)}</span></div>${blueBox(l)}</div>
  <div class="main"><h2 class="gh">الأجزاء</h2><div class="rows">${l.parts.map((p,i)=>`<button class="cell" data-b="${l.id}/${p.id}">${numOf(i+1+"")}<span><h3>${inlH(p.title)}</h3>${partTags(l,p)}</span>${FWD}</button>`).join("")}</div>
- <div class="acts"><button class="btn${sv?"":" sec2"}" data-b="${l.id}/all/quiz">${sv?`كمّل الامتحان الشامل · سؤال ${sv.i+1} من ${sv.items.length}`:`امتحان شامل للملف كله · ${cnt(all,QN)}`}</button>${sv?`<button class="btn sec2" data-new="${l.id}/all">ابدأ الامتحان من جديد</button>`:""}${a.best!=null?`<p class="note" style="margin-top:12px">أفضل درجة بالامتحان الشامل: <span class="lt">${a.best}/${all}</span></p>`:""}</div></div></main>`;
+ <div class="acts"><button class="btn${sv?"":" sec2"}" data-b="${l.id}/all/quiz">${sv?`تابع الامتحان الشامل · السؤال ${sv.i+1} من ${sv.items.length}`:`امتحان شامل للملف كله · ${cnt(all,QN)}`}</button>${sv?`<button class="btn sec2" data-new="${l.id}/all">ابدأ الامتحان من جديد</button>`:""}${a.best!=null?`<p class="note" style="margin-top:12px">أفضل درجة في الامتحان الشامل: <span class="lt">${a.best}/${all}</span></p>`:""}</div></div></main>`;
 }
 function setHide(){const m=app.querySelector("main"),b=app.querySelector("[data-h]");m.classList.toggle("hide",hideMarks);b.setAttribute("aria-pressed",hideMarks);b.textContent=hideMarks?"إظهار المهم":"اختبر نفسك";
- m.querySelectorAll("article mark").forEach(x=>{x.classList.remove("on");if(hideMarks){x.tabIndex=0;x.setAttribute("role","button");x.setAttribute("aria-label","كلام مخفي، اضغط حتى يظهر")}else["tabindex","role","aria-label"].forEach(a=>x.removeAttribute(a))})}
+ m.querySelectorAll("article mark").forEach(x=>{x.classList.remove("on");if(hideMarks){x.tabIndex=0;x.setAttribute("role","button");x.setAttribute("aria-label","نص مخفي، اضغط ليظهر")}else["tabindex","role","aria-label"].forEach(a=>x.removeAttribute(a))})}
 function reveal(m){m.classList.add("on");["role","aria-label"].forEach(a=>m.removeAttribute(a));live.textContent=m.textContent}
 function readBar(){const i=app.querySelector(".rp i");if(!i)return;const h=document.documentElement.scrollHeight-innerHeight;i.style.transform=`scaleX(${h>0?clamp(scrollY/h):1})`}
 addEventListener("scroll",readBar,{passive:true});addEventListener("resize",readBar);
@@ -605,9 +626,9 @@ function partView(l,p){
  const i=l.parts.indexOf(p),sv=saved(l.id,p.id),pr=l.parts[i-1],nx=l.parts[i+1],k=secOf(l.id)[0],fa=FIGAT[l.id+"/"+p.id],body=p.body.slice();if(fa)body.splice(Math.min(fa[1]+1,body.length),0,{fig:fa[0]});
  S._last=l.id+"/"+p.id;put(KEY,S);
  app.innerHTML=`${nav(l.id,`الجزء ${i+1} من ${l.parts.length}`,`<button class="pill" data-h></button>`,1)}
- <main class="wrap two-col k-${k}"><aside class="toc" aria-label="أجزاء الملف"><h2>${esc(l.title)}</h2>${l.parts.map((x,j)=>`<button class="cell" data-b="${l.id}/${x.id}" ${x===p?'aria-current="page"':""}>${numOf(j+1+"",isDone([l,x])?" ok":"")}<h3>${inlH(x.title)}</h3></button>`).join("")}</aside>
+ <main class="wrap two-col rd k-${k}"><aside class="toc" aria-label="أجزاء الملف"><h2>${esc(l.title)}</h2>${l.parts.map((x,j)=>`<button class="cell" data-b="${l.id}/${x.id}" ${x===p?'aria-current="page"':""}>${numOf(j+1+"",isDone([l,x])?" ok":"")}<h3>${inlH(x.title)}</h3></button>`).join("")}</aside>
  <div class="main"><div class="ph"><span class="tg kt" dir="ltr">${esc(l.title)}</span><h1>${inlH(p.title)}</h1></div><div class="sheet"><article>${md(body)}</article></div>
- <div class="acts"><button class="btn" data-b="${l.id}/${p.id}/quiz">${sv?`كمّل الأسئلة · سؤال ${sv.i+1} من ${sv.items.length}`:`ابدأ الأسئلة · ${cnt(p.quiz.length,QN)}`}</button>${sv?`<button class="btn sec2" data-new="${l.id}/${p.id}">ابدأ من جديد</button>`:""}
+ <div class="acts"><button class="btn" data-b="${l.id}/${p.id}/quiz">${sv?`تابع الأسئلة · السؤال ${sv.i+1} من ${sv.items.length}`:`ابدأ الأسئلة · ${cnt(p.quiz.length,QN)}`}</button>${sv?`<button class="btn sec2" data-new="${l.id}/${p.id}">ابدأ من جديد</button>`:""}
  <div class="row">${pr?`<button class="btn sec2" data-b="${l.id}/${pr.id}">الجزء السابق</button>`:""}${nx?`<button class="btn sec2" data-b="${l.id}/${nx.id}">الجزء التالي</button>`:""}</div></div></div></main>`;
  setHide();
  app.querySelectorAll("[data-fig]").forEach(f=>figs.push(mountFig(f,f.dataset.fig)));
@@ -627,17 +648,17 @@ function newQuiz(l,p,only){
 let barAt=0;
 function quizView(fresh){
  const l=lec(Q.l),it=Q.items[Q.i],q=ques(l,it),pick=Q.picks[Q.i],ans=pick!=null,n=Q.items.length,ok=pick===q.a;
- const title=Q.sub?"إعادة الغلط":Q.p?inlH(l.parts.find(x=>x.id===Q.p).title):"امتحان شامل";
+ const title=Q.sub?"إعادة الأخطاء":Q.p?inlH(l.parts.find(x=>x.id===Q.p).title):"امتحان شامل";
  app.innerHTML=`${nav(Q.p?l.id+"/"+Q.p:l.id,title)}<div class="qbar"><i></i></div>
- <main class="wrap quiz k-${secOf(l.id)[0]}"><div class="qm"><span>سؤال ${Q.i+1} من ${n}</span><span>الصح <b>${score(Q)}</b></span></div><div class="qc"><h1 class="qt" dir="ltr" lang="en">${esc(q.q)}</h1>
+ <main class="wrap quiz k-${secOf(l.id)[0]}"><div class="qm"><span>السؤال ${Q.i+1} من ${n}</span><span>الصحيح <b>${score(Q)}</b></span></div><div class="qc"><h1 class="qt" dir="ltr" lang="en">${esc(q.q)}</h1>
  <div class="opts" dir="ltr" lang="en">${it[2].map((k,j)=>`<button class="opt ${ans?(k===q.a?"ok":k===pick?"bad":""):""}" data-o="${k}" ${ans?"disabled":""}><span class="l">${"ABCDEF"[j]}</span><span>${esc(q.o[k])}</span></button>`).join("")}</div></div>
- ${ans?`<div class="exp ${ok?"ok":"bad"}${fresh?" fresh":""}"><strong>${ok?"صح، عاشت ايدك":`خطأ. الصحيح: <span class="en">${esc(q.o[q.a])}</span>`}</strong>${inl(q.e)}</div><button class="btn" data-n>${Q.i+1<n?"السؤال التالي":"شوف النتيجة"}</button>`:'<p class="keys">تكدر تجاوب من الكيبورد: A، B، C، D.</p>'}</main>`;
+ ${ans?`<div class="exp ${ok?"ok":"bad"}${fresh?" fresh":""}"><strong>${ok?"إجابة صحيحة، أحسنت":`خطأ. الصحيح: <span class="en">${esc(q.o[q.a])}</span>`}</strong>${inlS(q.e)}</div><button class="btn" data-n>${Q.i+1<n?"السؤال التالي":"اعرض النتيجة"}</button>`:'<p class="keys">يمكنك الإجابة من لوحة المفاتيح: <span class="lt">A, B, C, D</span></p>'}</main>`;
  const b=app.querySelector(".qbar i"),w=(Q.i+(ans?1:0))/n;if(barAt>w)barAt=0;const s=spring([barAt],x=>b.style.width=n1(100*x[0])+"%",{r:.5});s.set([barAt]);s.to([w]);barAt=w;figs.push(s);
 }
 function answer(k){
  if(!Q||Q.done||Q.picks[Q.i]!=null)return;const q=ques(lec(Q.l),Q.items[Q.i]),ok=k===q.a;Q.picks[Q.i]=k;keep();
  try{navigator.vibrate&&navigator.vibrate(ok?12:[20,40,20])}catch(e){}
- settle();quizView(true);snap();live.textContent=(ok?"صح. ":"خطأ. الصحيح: "+q.o[q.a]+". ")+plain(q.e);
+ settle();quizView(true);snap();live.textContent=(ok?"إجابة صحيحة. ":"خطأ. الصحيح: "+q.o[q.a]+". ")+plain(q.e);
  const b=app.querySelector("[data-n]");b.focus({preventScroll:true});b.scrollIntoView({behavior:calm()?"auto":"smooth",block:"nearest"})}
 function advance(){
  if(Q.i+1<Q.items.length)Q.i++;
@@ -646,11 +667,11 @@ function advance(){
 function result(){
  const l=lec(Q.l),n=Q.items.length,s=score(Q),v=Math.round(100*s/n),pi=Q.p?l.parts.findIndex(x=>x.id===Q.p):-1,nx=pi>=0?l.parts[pi+1]:null;
  const miss=Q.items.map((it,i)=>[it,Q.picks[i]]).filter(([it,k])=>k!==ques(l,it).a);
- const msg=v>=80?"ممتاز، فاهمه زين.":v>=60?"جيد. راجع الأسئلة الغلط.":"ارجع اقرأ الشرح، وبعدين عيد الأسئلة.";
- app.innerHTML=`${nav(l.id,"النتيجة")}<main class="wrap k-${secOf(l.id)[0]}" style="--c:var(--${v>=80?"green":v>=60?"amber":"red"})"><div class="res"><h1>${s}<small> / ${n}</small></h1><div class="bar"><i style="width:${v}%"></i></div><p>${v}%. ${msg}${Q.sub?" هاي إعادة للغلط بس، فما تغيّر درجتك المحفوظة.":""}</p></div>
- ${nx?`<button class="btn" data-b="${l.id}/${nx.id}"><span>الجزء التالي: ${inlH(nx.title)}</span></button>`:`<button class="btn" data-b="${l.id}">رجوع للأجزاء</button>`}
- <div class="row">${miss.length?`<button class="btn sec2" data-w>عيد الغلط بس · ${miss.length}</button>`:""}<button class="btn sec2" data-new="${l.id}/${Q.p||"all"}">عيد الكل</button>${Q.p?`<button class="btn sec2" data-b="${l.id}/${Q.p}">ارجع للشرح</button>`:""}</div>
- ${miss.length?`<h2 class="gh">الأسئلة الغلط</h2><ul class="miss">${miss.map(([it,k])=>{const q=ques(l,it);return `<li><div dir="ltr" lang="en"><p>${esc(q.q)}</p><p class="y">Your answer: ${esc(q.o[k])}</p><p class="r">Correct: ${esc(q.o[q.a])}</p></div><p>${inl(q.e)}</p></li>`}).join("")}</ul>`:""}</main>`;
+ const msg=v>=80?"ممتاز، فهمك جيد.":v>=60?"جيد. راجع الأسئلة الخاطئة.":"اقرأ الشرح مرة أخرى، ثم أعد الأسئلة.";
+ app.innerHTML=`${nav(l.id,"النتيجة")}<main class="wrap k-${secOf(l.id)[0]}" style="--c:var(--${v>=80?"green":v>=60?"amber":"red"})"><div class="res"><h1>${s}<small> / ${n}</small></h1><div class="bar"><i style="width:${v}%"></i></div><p>${v}%. ${msg}${Q.sub?" هذه إعادة للأخطاء فقط، ولا تغيّر درجتك المحفوظة.":""}</p></div>
+ ${nx?`<button class="btn" data-b="${l.id}/${nx.id}"><span>الجزء التالي: ${inlH(nx.title)}</span></button>`:`<button class="btn" data-b="${l.id}">العودة إلى الأجزاء</button>`}
+ <div class="row">${miss.length?`<button class="btn sec2" data-w>إعادة الأخطاء · ${miss.length}</button>`:""}<button class="btn sec2" data-new="${l.id}/${Q.p||"all"}">إعادة الكل</button>${Q.p?`<button class="btn sec2" data-b="${l.id}/${Q.p}">العودة إلى الشرح</button>`:""}</div>
+ ${miss.length?`<h2 class="gh">الأسئلة الخاطئة</h2><ul class="miss">${miss.map(([it,k])=>{const q=ques(l,it);return `<li><div dir="ltr" lang="en"><p>${esc(q.q)}</p><p class="y">Your answer: ${esc(q.o[k])}</p><p class="r">Correct: ${esc(q.o[q.a])}</p></div><p>${inlS(q.e)}</p></li>`}).join("")}</ul>`:""}</main>`;
 }
 
 /* ---------- page motion: the tapped row grows into the page, and the page shrinks back into its row ---------- */

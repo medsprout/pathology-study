@@ -1,6 +1,6 @@
 # شرح الباثولوجي · Pathology study
 
-A pathology study app for third-year medical students. The explanations are in simple Iraqi Arabic, and disease names and terms stay in English.
+A pathology study app for third-year medical students. The explanations are in simple Modern Standard Arabic, and all medical terms stay in English.
 
 **Open it:** https://medsprout.github.io/pathology-study/
 
