@@ -234,7 +234,7 @@ h1.qt{font:600 19.5px/1.55 var(--body);text-wrap:pretty;margin-bottom:18px}
 <script>
 {
 const PLAN=[["f01","Introduction to pathology","1",1],["f02","Cell injury and cell death","2",2],["f03","Adaptation and accumulations","3",2],["f04","Inflammation I","4",3],["f05","Inflammation II","5",3],["f06","Tissue repair","6",2],["f07","Environmental and nutritional diseases","7",1],["f08","Hemodynamic disorders I","8",3],["f09","Hemodynamic disorders II","9",3],["f10","Immunopathology I","10",3],["f10b","Immunopathology II","10-2",3],["f11","Genetic diseases I: inheritance","11",2],["f11b","Genetic diseases II: chromosomes","11-2",2],["f12","Neoplasia I: nomenclature","12",3],["f13","Neoplasia II: carcinogenesis","13",3],["f14","Neoplasia III: tumor suppressors","14",2],["f15","Neoplasia IV: grading and diagnosis","15",2],["f16","Blood vessel diseases","16",3],["f18","Veins, vascular tumors and heart failure","18",3],["f20","Ischemic heart disease","20",3],["f22","Valves, myocardium and pericardium","22",3]];
-const SECS=[["cells","الخلية",["f01","f02","f03"]],["inflam","Inflammation والـ repair",["f04","f05","f06"]],["env","البيئة والتغذية",["f07"]],["hemo","Hemodynamic disorders",["f08","f09"]],["immune","المناعة",["f10","f10b"]],["gene","الوراثة",["f11","f11b"]],["neo","Neoplasia",["f12","f13","f14","f15"]],["cv","القلب والأوعية",["f16","f18","f20","f22"]]];
+const SECS=[["cells","Cell injury and adaptation",["f01","f02","f03"]],["inflam","Inflammation and repair",["f04","f05","f06"]],["env","Environmental and nutritional",["f07"]],["hemo","Hemodynamic disorders",["f08","f09"]],["immune","Immunopathology",["f10","f10b"]],["gene","Genetics",["f11","f11b"]],["neo","Neoplasia",["f12","f13","f14","f15"]],["cv","Cardiovascular system",["f16","f18","f20","f22"]]];
 const IMP={3:"أهمية عالية",2:"أهمية متوسطة",1:"أهمية أقل"};
 const EXAM=new Date(2026,11,27);
 const KEY="pathoStudy.v1",QKEY="pathoStudy.quiz.v1";
@@ -340,10 +340,10 @@ const pts=(s,n,f)=>{const R=seed(s),a=[];for(let i=0;i<n;i++)a.push(f(R,i));retu
 let clipN=0;
 const FIG={
 leuko:{t:"رحلة الـ neutrophil",
- st:[["Margination","الدم يبطأ (==stasis==)، فالـ WBCs تترك وسط الوعاء وتقرب من الجدار.",{x:70,y:132,r:0,a:1,b:1,g:0}],
- ["Rolling","تلزق وتنفك وتتدحرج على الـ endothelium. المسؤول: ==selectins== (ارتباط ضعيف).",{x:190,y:182,r:230,a:1,b:1,g:0}],
+ st:[["Margination","الـ blood يبطأ (==stasis==)، فالـ WBCs تترك وسط الـ vessel وتقرب من الـ wall.",{x:70,y:132,r:0,a:1,b:1,g:0}],
+ ["Rolling","تلزق وتنفك وتتدحرج على الـ endothelium. المسؤول: ==selectins== (binding ضعيف).",{x:190,y:182,r:230,a:1,b:1,g:0}],
  ["Adhesion","توقف وتلزق بقوة. المسؤول: ==integrins==.",{x:306,y:187,r:372,a:1.12,b:.86,g:.25}],
- ["Transmigration","تعبر بين خلايا الـ endothelium عند الـ junctions، أغلبها بالـ ==post-capillary venules==، وبعدها تخترق الـ basement membrane.",{x:410,y:220,r:440,a:.62,b:1.42,g:1}],
+ ["Transmigration","تعبر بين الـ endothelial cells عند الـ junctions، أغلبها بالـ ==post-capillary venules==، وبعدها تخترق الـ basement membrane.",{x:410,y:220,r:440,a:.62,b:1.42,g:1}],
  ["Chemotaxis","تمشي باتجاه المواد اللي تجذبها: bacterial products، IL-8، ==C5a==، ==LTB4==.",{x:508,y:312,r:560,a:1.1,b:.92,g:.15}]],
  bg:once(()=>{const R=seed(41);let h=waves(R,9,240,18)+spin(90,345,52,-7)+spin(250,300,50,6)+spin(330,362,50,-4);h+=P("M-10 36H650V216H-10Z","lu");
   for(let i=0;i<30;i++)h+=rbc((i*43+R()*18)%650,62+((i*37)%74)+R()*8,14+R()*2,R()*180);
@@ -355,12 +355,12 @@ leuko:{t:"رحلة الـ neutrophil",
   const s=near(f,1),g=near(f,2);h+=G(s,[-13,0,13].map(d=>L(`M${n1(v.x+d)} ${n1(v.y+20)}V214`,"lip",6)).join(""))+G(g,[-20,-10,0,10,20].map(d=>L(`M${n1(v.x+d)} ${n1(v.y+17)}V215`,"nu2",5)).join(""));
   h+=pm2(v.x,v.y,27,v.r,v.a,v.b);
   return h+TL(150,268,"Endothelium",near(f,0))+TL(190,268,"Selectins",s)+TL(306,268,"Integrins",g)+TL(528,262,"Junction",near(f,3))+LL("M470 252L436 230",near(f,3))+TL(330,340,"C5a, LTB4, IL-8",c)}},
-necro:{t:"شلون تموت الخلية بالـ necrosis",
- st:[["Normal","خلية سليمة: نواة عادية، ومضخات الأيونات تشتغل بالـ ATP.",{r:118,bl:0,m:0,eo:0,nr:43,nd:0,sp:0,no:1,lk:0,pm:0}],
- ["Swelling","لحد هنا ==reversible==: مضخات الأيونات تفشل، يدخل الماي وتتورم الخلية والمايتوكوندريا، ويطلع ==blebbing==.",{r:146,bl:1,m:1,eo:.1,nr:47,nd:.1,sp:0,no:1,lk:0,pm:0}],
- ["Pyknosis","عبرت الـ point of no return. النواة تتغير بواحد من 3 أشكال، هذا أولها: ==تنكمش== وتصير كتلة غامقة، والسايتوبلازم أكثر eosinophilia.",{r:130,bl:.35,m:1,eo:.6,nr:23,nd:1,sp:0,no:1,lk:.2,pm:0}],
- ["Karyorrhexis","النواة الـ pyknotic ==تتكسر== قطع، والأغشية تتفكك وتتسرب الإنزيمات.",{r:128,bl:.35,m:1.1,eo:.8,nr:23,nd:1,sp:1,no:1,lk:.7,pm:.45}],
- ["Karyolysis","الـ chromatin ==يبهت== بسبب ==DNase==. التسرب يجيب neutrophils، يعني أكو ==inflammation==.",{r:126,bl:.3,m:1.1,eo:1,nr:23,nd:1,sp:1.15,no:.12,lk:1,pm:1}]],
+necro:{t:"شلون تموت الـ cell بالـ necrosis",
+ st:[["Normal","Normal cell: nucleus عادية، والـ ion pumps تشتغل بالـ ATP.",{r:118,bl:0,m:0,eo:0,nr:43,nd:0,sp:0,no:1,lk:0,pm:0}],
+ ["Swelling","لحد هنا ==reversible==: الـ ion pumps تفشل، يدخل الماي وتتورم الـ cell والـ mitochondria، ويطلع ==blebbing==.",{r:146,bl:1,m:1,eo:.1,nr:47,nd:.1,sp:0,no:1,lk:0,pm:0}],
+ ["Pyknosis","عبرت الـ point of no return. الـ nucleus تتغير بواحد من 3 أشكال، هذا أولها: ==تنكمش== وتصير dark mass، والـ cytoplasm أكثر eosinophilia.",{r:130,bl:.35,m:1,eo:.6,nr:23,nd:1,sp:0,no:1,lk:.2,pm:0}],
+ ["Karyorrhexis","الـ nucleus الـ pyknotic ==تتكسر== قطع، والـ membranes تتفكك وتتسرب الـ enzymes.",{r:128,bl:.35,m:1.1,eo:.8,nr:23,nd:1,sp:1,no:1,lk:.7,pm:.45}],
+ ["Karyolysis","الـ chromatin ==يبهت== بسبب ==DNase==. الـ leakage يجيب neutrophils، يعني أكو ==inflammation==.",{r:126,bl:.3,m:1.1,eo:1,nr:23,nd:1,sp:1.15,no:.12,lk:1,pm:1}]],
  bg:once(()=>waves(seed(7),9,30,42)),
  dy(v,f){const X=320,Y=188;let h=pm2(lerp(740,556,v.pm),96,32,20)+pm2(lerp(-100,92,v.pm),296,32,-30);
   const body=ring(X,Y,v.r,54,a=>.012*Math.sin(5*a));
@@ -371,11 +371,11 @@ necro:{t:"شلون تموت الخلية بالـ necrosis",
   h+=G(v.no*clamp(s*2),[[0,-1,11],[-.9,-.5,8],[.9,-.6,9],[1,.55,7],[-.8,.7,10],[.1,1,7],[-.1,.1,6]].map(([a,b,r])=>E(X+a*30*v.sp,Y-4+b*27*v.sp,r,r*.86,"nu2")).join(""));
   if(v.lk>.02)for(let i=0;i<16;i++){const a=i*.41+.2,d=v.r+8+v.lk*(16+(i*29)%46);h+=G(v.lk*.9,E(X+d*Math.cos(a),Y+d*.94*Math.sin(a),4.4,4.4,"nu"))}
   return h+TL(98,120,"Nucleus",near(f,0))+LL("M146 128L282 174",near(f,0))+TL(536,336,"Mitochondria",near(f,0))+LL("M472 312L396 258",near(f,0))+TL(538,84,"Bleb",near(f,1))+LL("M504 88L462 98",near(f,1))+TL(544,164,"Neutrophil",near(f,4))+TL(112,96,"Enzymes",clamp(near(f,3)+near(f,4)))}},
-apop:{t:"شلون تموت الخلية بالـ apoptosis",
- st:[["Normal","خلية وصلتها إشارة موت: ضرر DNA ما يتصلح، أو فقدان إشارات البقاء.",{r:112,cr:0,bu:0,ph:0}],
- ["Shrinkage","الـ ==caspases== تتفعل، الخلية ==تنكمش بسرعة==، والـ ==chromatin يتكثف==.",{r:84,cr:1,bu:0,ph:0}],
- ["Budding","يطلع منها cytoplasmic buds، والـ ==plasma membrane يبقى سليم==.",{r:70,cr:1,bu:.5,ph:0}],
- ["Bodies","تنقسم إلى ==apoptotic bodies==: قطع cytosol وعضيات، كل وحدة محاطة بغشاء.",{r:33,cr:1,bu:1,ph:0}],
+apop:{t:"شلون تموت الـ cell بالـ apoptosis",
+ st:[["Normal","cell وصلتها death signal: DNA damage ما يتصلح، أو فقدان الـ survival signals.",{r:112,cr:0,bu:0,ph:0}],
+ ["Shrinkage","الـ ==caspases== تتفعل، الـ cell ==تنكمش بسرعة==، والـ ==chromatin يصيرله condensation==.",{r:84,cr:1,bu:0,ph:0}],
+ ["Budding","يطلع منها cytoplasmic buds، والـ ==plasma membrane يبقى intact==.",{r:70,cr:1,bu:.5,ph:0}],
+ ["Bodies","تنقسم إلى ==apoptotic bodies==: قطع cytosol وorganelles، كل وحدة محاطة بـ membrane.",{r:33,cr:1,bu:1,ph:0}],
  ["Phagocytosis","الـ macrophage يبلعها ==قبل ما تتسرب== محتوياتها، فـ==ماكو inflammation==.",{r:26,cr:1,bu:1,ph:1}]],
  bg:once(()=>{const R=seed(31);let h=waves(seed(9),9,30,42);[[56,64],[36,226],[118,352],[322,-16],[586,52],[622,232],[520,366],[318,398]].forEach(([x,y])=>h+=P(blob(x,y,76,62,.05,R),"cy2")+P(blob(x,y,71,57,.05,R),"cy")+nuc(x,y,20,R));return h}),
  dy(v,f){const X=320,Y=188,mx=lerp(790,338,v.ph),A=[.2,1.2,2.3,3.3,4.3,5.35],q=clamp(v.ph*1.6-.6);
@@ -385,12 +385,12 @@ apop:{t:"شلون تموت الخلية بالـ apoptosis",
   const [cx,cy]=pos(X,Y),r=v.r*k;h+=P(ring(cx,cy,r+3,36,a=>.015*Math.sin(5*a)),"cy2")+P(ring(cx,cy,r-3,36,a=>.015*Math.sin(5*a)),"pale")+G(v.cr*.75,P(ring(cx,cy,r-3,36,a=>.015*Math.sin(5*a)),"rb2"));
   const n=Math.min(42,r*.5);h+=G(1-v.cr,E(cx,cy,n,n*.94,"nu")+E(cx+9,cy+5,9,8,"nu2"))+G(v.cr,E(cx,cy,n*.86,n*.8,"nu")+P(`M${n1(cx-n*.8)} ${n1(cy-n*.1)}A${n1(n*.86)} ${n1(n*.8)} 0 0 1 ${n1(cx+n*.8)} ${n1(cy-n*.1)}Q${n1(cx)} ${n1(cy-n*.2)} ${n1(cx-n*.8)} ${n1(cy-n*.1)}Z`,"nu2")+E(cx+n*.2,cy+n*.42,n*.34,n*.22,"nu2"));
   return h+TL(320,356,"Intact membrane",near(f,2))+TL(320,356,"Apoptotic bodies",near(f,3))+TL(484,60,"Macrophage",near(f,4))}},
-adapt:{t:"شلون يتكيف النسيج",
- st:[["Normal","النسيج الطبيعي: حجم وعدد طبيعي.",{w:70,h:108,x:0,q:0}],
- ["Atrophy","==حجم الخلايا يصغر==. مثال: طرف بالجبس، أو فقدان العصب.",{w:44,h:60,x:0,q:0}],
- ["Hypertrophy","==حجم الخلايا يكبر== والعدد نفسه. مثال: عضلة القلب مع الـ hypertension.",{w:108,h:176,x:0,q:0}],
- ["Hyperplasia","==عدد الخلايا يزيد==، بالأنسجة اللي تقدر تنقسم. مثال: غدد الثدي بالحمل.",{w:70,h:108,x:1,q:0}],
- ["Metaplasia","خلية بالغة تنبدل بخلية بالغة ثانية. مثال المدخنين: ==ciliated columnar ← stratified squamous==.",{w:70,h:108,x:0,q:1}]],
+adapt:{t:"شلون يصير adaptation بالـ tissue",
+ st:[["Normal","Normal tissue: حجم وعدد normal.",{w:70,h:108,x:0,q:0}],
+ ["Atrophy","==حجم الـ cells يصغر==. مثال: limb بالجبس، أو فقدان الـ nerve.",{w:44,h:60,x:0,q:0}],
+ ["Hypertrophy","==حجم الـ cells يكبر== والعدد نفسه. مثال: الـ myocardium مع الـ hypertension.",{w:108,h:176,x:0,q:0}],
+ ["Hyperplasia","==عدد الـ cells يزيد==، بالـ tissues اللي تقدر تنقسم. مثال: الـ breast glands بالـ pregnancy.",{w:70,h:108,x:1,q:0}],
+ ["Metaplasia","adult cell تنبدل بـ adult cell ثانية. مثال الـ smokers: ==ciliated columnar ← stratified squamous==.",{w:70,h:108,x:0,q:1}]],
  bg:once(()=>`<rect y="312" width="640" height="68" fill="var(--p-lu)"/>`+waves(seed(3),3,328,18)+spin(120,350,48,5)+spin(480,346,48,-6)),
  dy(v,f){let h="";const B=308,col=1-clamp(v.q*1.7),sq=clamp(v.q*1.7-.7),k=clamp(v.w/70,.5,1.5);
   const row=(b,ht,o)=>{let s="";for(let i=0;i<5;i++){const x=320+(i-2)*v.w-v.w/2,w=v.w-3;for(let c=0;c<5;c++)s+=G(1-v.x*.0,L(`M${n1(x+w*(.18+c*.17))} ${n1(b-ht+2)}v${n1(-11*k)}`,"cy2",2.6));s+=`<rect x="${n1(x)}" y="${n1(b-ht)}" width="${n1(w)}" height="${n1(ht)}" rx="${n1(Math.min(13,ht*.3))}" fill="var(--p-cy2)"/><rect x="${n1(x+3)}" y="${n1(b-ht+3)}" width="${n1(Math.max(1,w-6))}" height="${n1(Math.max(1,ht-6))}" rx="${n1(Math.min(11,ht*.28))}" fill="var(--p-cy)"/>`+E(x+w/2,b-ht*.34,14*k,Math.min(19*k,ht*.24),"nu")+E(x+w/2+3*k,b-ht*.33,4*k,4*k,"nu2")}return G(o,s)};
@@ -399,11 +399,11 @@ adapt:{t:"شلون يتكيف النسيج",
   h+=L("M20 312H620","nu2",5);
   return h+TL(320,52,"Smaller cells",near(f,1))+TL(320,52,"Same number, larger",near(f,2))+TL(320,52,"More cells",near(f,3))+TL(320,120,"Squamous",near(f,4))+TL(320,120,"Ciliated columnar",near(f,0))}},
 thromb:{t:"وين يروح الـ thrombus",
- st:[["Thrombus","ملتصق بجدار الوعاء، وخطوطه الشاحبة والحمراء هي ==lines of Zahn==. المراحل الباقية ==احتمالات مو خطوات==، والخامس: infection ← mycotic aneurysm.",{l:210,h:150,e:0,o:0}],
- ["Propagation","==Propagation==: يكبر ويمتد. الوريدي يكبر باتجاه الجريان.",{l:410,h:166,e:0,o:0}],
- ["Embolization","==Embolization==: قطعة تنفك وتمشي ويّا الدم. من أوردة الرجلين توصل للرئة.",{l:200,h:146,e:1,o:0}],
+ st:[["Thrombus","ملتصق بالـ vessel wall، وخطوطه الشاحبة والحمراء هي ==lines of Zahn==. الـ stages الباقية ==احتمالات مو خطوات==، والخامس: infection ← mycotic aneurysm.",{l:210,h:150,e:0,o:0}],
+ ["Propagation","==Propagation==: يكبر ويمتد. الـ venous يكبر باتجاه الـ flow.",{l:410,h:166,e:0,o:0}],
+ ["Embolization","==Embolization==: قطعة تنفك وتمشي ويّا الـ blood. من الـ leg veins توصل للـ lung.",{l:200,h:146,e:1,o:0}],
  ["Dissolution","==Dissolution==: يذوب. هذا يصير بالـ thrombus ==الجديد بس==.",{l:96,h:44,e:0,o:0}],
- ["Recanalization","==Organization and recanalization==: بالـ thrombus الأقدم. تدخله endothelial cells وsmooth muscle cells وfibroblasts، وتنفتح بيه قنوات يمر منها الدم.",{l:250,h:166,e:0,o:1}]],
+ ["Recanalization","==Organization and recanalization==: بالـ thrombus الأقدم. تدخله endothelial cells وsmooth muscle cells وfibroblasts، وتنفتح بيه channels يمر منها الـ blood.",{l:250,h:166,e:0,o:1}]],
  bg:once(()=>{const R=seed(29);let h=waves(seed(5),2,16,16)+waves(seed(6),2,346,16)+P("M-10 62Q160 52 320 62T650 62V312Q480 322 320 312T-10 312Z","lu");const C=[];for(let i=0;i<1500&&C.length<62;i++){const x=R()*640,y=86+R()*204;if(C.some(c=>Math.hypot(c[0]-x,c[1]-y)<32))continue;C.push([x,y]);h+=rbc(x,y,13.5,R()*180)}
   for(let x=-30;x<660;x+=112)h+=E(x+50,58+(x/112&1?3:-3),58,9,"cy")+E(x+50,58+(x/112&1?3:-3),18,7,"nu")+E(x+50,316,58,9,"cy")+E(x+50,316,18,7,"nu");return h}),
  dy(v,f,id){const x=96,b=311,t=b-v.h,l=v.l,p=`M${x} ${b}C${x+4} ${n1(b-v.h*.8)} ${n1(x+l*.16)} ${n1(t)} ${n1(x+l*.4)} ${n1(t)}C${n1(x+l*.68)} ${n1(t)} ${n1(x+l*.76)} ${n1(b-v.h*.42)} ${n1(x+l)} ${b}Z`;
@@ -414,9 +414,9 @@ thromb:{t:"وين يروح الـ thrombus",
   if(v.e>.02){const ex=lerp(262,520,v.e),ey=lerp(250,166,v.e);h+=G(clamp(v.e*4),P(ring(ex,ey,38,18,a=>.1*Math.sin(3*a)+.06*Math.sin(5*a)),"rb")+L(`M${n1(ex-24)} ${n1(ey+4)}q22 -18 46 -4M${n1(ex-20)} ${n1(ey+18)}q20 -14 38 -4`,"pale",6))}
   return h+L("M250 28H380m-14 -10l14 10l-14 10","nu",4)+TL(196,37,"Flow")+TL(520,364,"Embolus",near(f,2))+LL("M520 338V206",near(f,2))+TL(440,364,"Lines of Zahn",near(f,0))+LL("M352 350L236 262",near(f,0))+TL(450,364,"Channels",near(f,4))+LL("M392 350L262 270",near(f,4))}},
 mast:{t:"شنو يصير بالـ Type I",
- st:[["First exposure","أول تعرض: الـ ==TH2== تطلع ==IL-4==، والـ B cells تسوي class switching إلى ==IgE==.",{ig:0,al:0,dg:0,eo:0}],
- ["Sensitization","الـ IgE يرتبط بـ ==FcεRI== على سطح الـ mast cell. هسه الشخص sensitized، بس بعد ماكو أعراض.",{ig:1,al:0,dg:0,eo:0}],
- ["Re-exposure","التعرض الثاني: الـ ==allergen يرتبط بالـ IgE== الموجود على الخلية.",{ig:1,al:1,dg:0,eo:0}],
+ st:[["First exposure","أول exposure: الـ ==TH2== تطلع ==IL-4==، والـ B cells تسوي class switching إلى ==IgE==.",{ig:0,al:0,dg:0,eo:0}],
+ ["Sensitization","الـ IgE يرتبط بـ ==FcεRI== على surface الـ mast cell. هسه الشخص sensitized، بس بعد ماكو symptoms.",{ig:1,al:0,dg:0,eo:0}],
+ ["Re-exposure","الـ exposure الثاني: الـ ==allergen يرتبط بالـ IgE== الموجود على الـ cell.",{ig:1,al:1,dg:0,eo:0}],
  ["Degranulation","خلال دقائق تطلع الـ mediators مثل ==histamine==: vasodilation وcongestion وedema.",{ig:1,al:1,dg:1,eo:0}],
  ["Late phase","بعد ساعات: infiltrate غني بـ ==eosinophils==، ويّا neutrophils وT cells.",{ig:1,al:1,dg:.8,eo:1}]],
  bg:once(()=>waves(seed(13),9,26,42)),
@@ -431,20 +431,20 @@ mast:{t:"شنو يصير بالـ Type I",
   h+=nuc(X-2,Y,32,seed(5));
   [0,2,4,6].forEach((i)=>{const a=(i*45+45)*Math.PI/180,d=lerp(330,151,v.al);h+=G(clamp(v.al*3),P(ring(X+d*Math.sin(a),Y-d*.96*Math.cos(a),14,10,t=>.18*Math.sin(5*t)),"rb"))});
   return h+TL(92,60,"IgE",clamp(near(f,0)+near(f,1)))+TL(96,340,"Mast cell",near(f,0))+TL(548,340,"FcεRI",near(f,1))+LL("M508 320L388 268",near(f,1))+TL(552,60,"Allergen",near(f,2))+LL("M494 66L440 82",near(f,2))+TL(96,340,"Histamine",near(f,3))}},
-nondis:{t:"الـ non-disjunction وعدد الكروموسومات",
- st:[["Normal","الكروموسومات تنفصل بالمرحلتين، وكل gamete ياخذ ==23==.",{A:[150,170],B:[490,170],a:[70,304],b:[230,304],c:[410,304],d:[570,304]},["23","23","23","23"]],
- ["Meiosis I","الزوج ما ينفصل بالـ meiosis I: gametes بيها ==24== وgametes بيها ==22==. (تفصيل المرحلتين من الكتب، مو من المحاضرة.)",{A:[132,170],B:[168,170],a:[56,304],b:[216,304],c:[84,304],d:[244,304]},["24","24","22","22"]],
- ["Meiosis II","الـ sister chromatids ما تنفصل بالـ meiosis II: gamete بيه ==24==، وواحد ==22==، والباقي طبيعي. 24 + 23 = ==47 (trisomy)==، و22 + 23 = ==45 (monosomy)==.",{A:[150,170],B:[490,170],a:[56,304],b:[84,304],c:[410,304],d:[570,304]},["24","22","23","23"]]],
+nondis:{t:"الـ non-disjunction وعدد الـ chromosomes",
+ st:[["Normal","الـ chromosomes تنفصل بالـ meiosis I وII، وكل gamete ياخذ ==23==.",{A:[150,170],B:[490,170],a:[70,304],b:[230,304],c:[410,304],d:[570,304]},["23","23","23","23"]],
+ ["Meiosis I","الزوج ما ينفصل بالـ meiosis I: gametes بيها ==24== وgametes بيها ==22==. (تفصيل meiosis I وII من الكتب، مو من المحاضرة.)",{A:[132,170],B:[168,170],a:[56,304],b:[216,304],c:[84,304],d:[244,304]},["24","24","22","22"]],
+ ["Meiosis II","الـ sister chromatids ما تنفصل بالـ meiosis II: gamete بيه ==24==، وواحد ==22==، والباقي normal. 24 + 23 = ==47 (trisomy)==، و22 + 23 = ==45 (monosomy)==.",{A:[150,170],B:[490,170],a:[56,304],b:[84,304],c:[410,304],d:[570,304]},["24","22","23","23"]]],
  bg:once(()=>{let h="";[[288,82,186,124],[352,82,454,124],[128,212,88,258],[172,212,212,258],[468,212,428,258],[512,212,552,258]].forEach(a=>h+=L(`M${a[0]} ${a[1]}L${a[2]} ${a[3]}`,"cy2",4));
   [[320,52,46],[150,170,46],[490,170,46],[70,304,40],[230,304,40],[410,304,40],[570,304,40]].forEach(([x,y,r])=>h+=E(x,y,r+4,r+4,"cy2")+E(x,y,r,r,"lu"));
   const X=(x,y,f)=>L(`M${x-9} ${y-19}Q${x} ${y} ${x-9} ${y+19}M${x+9} ${y-19}Q${x} ${y} ${x+9} ${y+19}`,f,8);return h+X(303,52,"nu")+X(338,52,"rb")}),
  dy(v,f){const X=(p,c)=>L(`M${n1(p[0]-9)} ${n1(p[1]-19)}Q${n1(p[0])} ${n1(p[1])} ${n1(p[0]-9)} ${n1(p[1]+19)}M${n1(p[0]+9)} ${n1(p[1]-19)}Q${n1(p[0])} ${n1(p[1])} ${n1(p[0]+9)} ${n1(p[1]+19)}`,c,8),I=(p,c)=>L(`M${n1(p[0]-4)} ${n1(p[1]-18)}Q${n1(p[0]+6)} ${n1(p[1])} ${n1(p[0]-4)} ${n1(p[1]+18)}`,c,8);
   const s=this.st[Math.round(clamp(f,0,2))][3];return X(v.A,"nu")+X(v.B,"rb")+I(v.a,"nu")+I(v.b,"nu")+I(v.c,"rb")+I(v.d,"rb")+[70,230,410,570].map((x,i)=>T(x,374,s[i])).join("")+T(320,142,"Meiosis I")+T(320,248,"Meiosis II")}},
 neo:{t:"من dysplasia إلى invasive carcinoma",
- st:[["Normal","الخلايا مرتبة وتنضج كل ما تصعد للسطح.",{d:0,iv:0}],
- ["Dysplasia","خلايا ==غير مرتبة==، أنويتها كبيرة وغامقة، بجزء من سماكة الـ epithelium.",{d:.55,iv:0}],
- ["Carcinoma in situ","التغير بـ==كل سماكة== الـ epithelium، بس الـ ==basement membrane سليم==.",{d:1,iv:0}],
- ["Invasive","الخلايا ==عبرت الـ basement membrane==. هسه تقدر توصل للأوعية وتنتشر.",{d:1,iv:1}]],
+ st:[["Normal","الـ cells مرتبة وتنضج كل ما تصعد للـ surface.",{d:0,iv:0}],
+ ["Dysplasia","cells ==غير مرتبة==، الـ nuclei مالتها كبيرة وغامقة، بجزء من الـ epithelial thickness.",{d:.55,iv:0}],
+ ["Carcinoma in situ","التغير بـ==full thickness== الـ epithelium، بس الـ ==basement membrane intact==.",{d:1,iv:0}],
+ ["Invasive","الـ cells ==عبرت الـ basement membrane==. هسه تقدر توصل للـ vessels وتنتشر.",{d:1,iv:1}]],
  bg:once(()=>`<rect y="246" width="640" height="134" fill="var(--p-lu)"/>`+waves(seed(17),6,266,20)+spin(80,340,48,6)+spin(560,350,48,-5)+E(560,286,44,20,"cy")+E(560,286,36,13,"lu")+rbc(548,286,9)+rbc(572,287,9,40)),
  cells:once(()=>pts(61,72,(R,i)=>({c:i%12,r:i/12|0,j:[R()-.5,R()-.5,R(),R()]}))),
  dy(v,f){let h="";this.cells().forEach(({c,r,j},i)=>{const a=clamp(v.d*6.4-r),q=r/5,x0=12+c*56+(r%2?26:0),y0=228-r*(31-q*3),x=x0+j[0]*24*a;
@@ -469,13 +469,13 @@ plaque:{t:"شلون يتطور الـ atheroma",
   if(v.ru>.02)h+=G(v.ru,P(`M${n1(320-26*v.ru)} ${n1(top-1)}L${n1(320+22*v.ru)} ${n1(top-1)}L326 ${n1(ly+6)}Z`,"rb"));
   if(v.tr>.02){const r=v.tr;h+=G(clamp(r*2),P(ring(320,lerp(top,144,r),lerp(20,84,r),26,a=>.08*Math.sin(3*a+1)+.04*Math.sin(7*a)-.18*Math.abs(Math.sin(a))),"rb")+[0,1,2].map(i=>L(`M${n1(320-54*r)} ${n1(lerp(top,128+i*18,r))}q${n1(54*r)} ${-14+i*4} ${n1(108*r)} 0`,"pale",6)).join(""))}
   const c=clamp(near(f,2)+near(f,3));return h+TL(70,120,"Lumen",clamp(1-v.tr*2))+LL("M112 118L250 140",clamp(1-v.tr*2))+TL(566,330,"Foam cells",near(f,1))+LL("M508 312L372 296",near(f,1))+TL(76,236,"Cap",c)+LL("M106 228L286 214",c)+TL(568,300,"Lipid core",c)+LL("M516 284L376 262",c)+TL(74,96,"Thrombus",near(f,4))+LL("M136 104L262 134",near(f,4))+TL(568,300,"Rupture",near(f,4))+LL("M520 282L334 214",near(f,4))}},
-mi:{t:"عضلة القلب بعد الـ MI حسب الوقت",
- st:[["Normal","ألياف مرتبة، كل خلية بيها نواتها.",{wa:0,nu:1,eo:0,pm:0,ds:0,ma:0,gr:0,co:0}],
+mi:{t:"الـ myocardium بعد الـ MI حسب الوقت",
+ st:[["Normal","fibers مرتبة، كل cell بيها nucleus.",{wa:0,nu:1,eo:0,pm:0,ds:0,ma:0,gr:0,co:0}],
  ["Day 1","==Coagulative necrosis== و==wavy fibers==، edema وneutrophils قليلة.",{wa:1,nu:.45,eo:.55,pm:.16,ds:.05,ma:0,gr:0,co:0}],
- ["Day 3–4","==Neutrophils كثيفة== والأنوية اختفت. العضلة تصير طرية، والـ free-wall rupture أكثر شي بين اليوم 3 و7.",{wa:.7,nu:0,eo:.7,pm:1,ds:.25,ma:.1,gr:0,co:0}],
- ["Day 7–10","الـ ==macrophages== تبلع الخلايا الميتة، والألياف تختفي.",{wa:.4,nu:0,eo:.5,pm:.1,ds:.8,ma:1,gr:.15,co:0}],
- ["Granulation","==Granulation tissue==: collagen رخو و==شعيرات كثيرة==. يبدي بالحافة، ويكون واضح باليوم 10 إلى 14.",{wa:.2,nu:0,eo:.3,pm:0,ds:1,ma:.3,gr:1,co:.3}],
- ["Scar","==Scar== من collagen كثيف. يبدي بعد أسبوعين ويكمل بعد أكثر من شهرين. ما ينقبض.",{wa:0,nu:0,eo:0,pm:0,ds:1,ma:0,gr:.12,co:1}]],
+ ["Day 3–4","==Neutrophils كثيفة== والـ nuclei اختفت. الـ muscle تصير طرية، والـ free-wall rupture أكثر شي بين اليوم 3 و7.",{wa:.7,nu:0,eo:.7,pm:1,ds:.25,ma:.1,gr:0,co:0}],
+ ["Day 7–10","الـ ==macrophages== تبلع الـ dead cells، والـ fibers تختفي.",{wa:.4,nu:0,eo:.5,pm:.1,ds:.8,ma:1,gr:.15,co:0}],
+ ["Granulation","==Granulation tissue==: loose collagen و==capillaries كثيرة==. يبدي بالـ margin، ويكون واضح باليوم 10 إلى 14.",{wa:.2,nu:0,eo:.3,pm:0,ds:1,ma:.3,gr:1,co:.3}],
+ ["Scar","==Scar== من dense collagen. يبدي بعد أسبوعين ويكمل بعد أكثر من شهرين. ما ينقبض.",{wa:0,nu:0,eo:0,pm:0,ds:1,ma:0,gr:.12,co:1}]],
  bg:()=>"",
  dy(v,f){let h=`<rect width="640" height="380" fill="var(--p-lu)"/>`;const o=1-v.ds;
   for(let i=0;i<7;i++){const y=28+i*54,w=v.wa*11,d=`M-20 ${y}q40 ${n1(-w*2)} 80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0`;const da=v.ds>.03?`stroke-dasharray="${n1(lerp(260,40,v.ds))} ${n1(v.ds*46)}" stroke-dashoffset="${i*61}"`:"";
