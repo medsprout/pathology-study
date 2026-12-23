@@ -210,6 +210,8 @@ p.in{max-width:64ch;color:var(--ink2);font-size:16px}
 .ph .tags .tg,.res .tg:not(.ok):not(.no2):not(.mid){background:var(--card)}
 .next.mock{margin-top:12px;grid-template-columns:52px minmax(0,1fr) 20px;border-radius:24px;padding:14px 18px;box-shadow:none}.mock .dot{width:52px;height:52px;background:var(--s);color:var(--t)}.mock h2{font-size:18px}.mock>.ic{color:var(--ink2)}
 .ph .in{margin-top:8px}.wk{margin-top:14px}
+/* visitors */
+.live{display:flex;flex-wrap:wrap;gap:2px 20px;margin:14px 8px 0;font-size:14px;line-height:1.8;color:var(--ink2)}.live .me{opacity:.85}.live b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}.live .on::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--green);margin-inline-end:7px}
 /* small phones */
 @media(max-width:359px){.lh .lens{width:142px;height:142px}.lh .k{padding-inline-end:104px;min-height:84px}.next{grid-template-columns:64px minmax(0,1fr);padding:14px}.next .lens{width:64px;height:64px}.next:not(.mock) .dot{display:none}.cell{grid-template-columns:40px minmax(0,1fr) 16px;gap:10px;padding:12px 10px}.no{width:40px;height:40px}.topic>header{padding-inline-end:112px}.topic>.lens{width:130px;height:130px}.sheet{padding-inline:16px}.fig{margin-inline:-16px}}
 /* tablet */
@@ -631,6 +633,7 @@ function home(){
  <div class="topics">${wide?col(0)+col(1):SECS.map(topic).join("")}</div>
  <p class="note">النص <mark>المظلل</mark> نقطة مهمة، وصندوق High yield يجمع أهم نقاط الجزء. عدد أسئلة الامتحان من ملف توزيع الأسئلة (Blueprint) الصادر عن الكلية: ${cnt(PER*BLUE.length,QN)} على ${BLUE.length} موضوعًا، ${PER} لكل موضوع. إذا اختلف رقم أو معلومة في المحاضرة عن الكتب الحديثة، فقد كُتب كلاهما. يُحفظ تقدمك على هذا الجهاز فقط.</p>
  <footer>${cnt(qs,QN)} من محاضرات Pathology، جامعة العميد، المرحلة الثالثة</footer></main>`;
+ livePaint();
  const h=app.querySelector("[data-hero]");figs.push(mountFig(h,"leuko",2));
 }
 const partTags=(l,p)=>{const r=rec(l.id,p.id),t=p.quiz.length,sv=saved(l.id,p.id);
@@ -851,6 +854,40 @@ function move(from,to,src,draw){
 }
 const order2=r=>{const [a,b,c]=r.split("/"),i=a==="exam"?99:PLAN.findIndex(x=>x[0]===a);return i*1000+(b?(b==="all"?500:b==="x"?490:(parseInt(b.replace(/\D/g,""))||0)*10):0)+(c?5:0)};
 
+/* ---------- visits: a free counter service gets "one more visit" and "still here", nothing about answers or progress ----------
+   Each open, visible page adds 1 to "beat" every 30 s, so what "beat" grew by in the last 30 s is the number of people here now.
+   The numbers are drawn only on a device that opened the owner link (#v-code). Only the hash of the code is kept here. */
+const LNS=location.hostname==="medsprout.github.io"?"pv-q7m2x9k4t6w8":"",LAPI="https://abacus.jasoncameron.dev",LT=30e3,LO=15e3,LH="682eaf6f89c67ffcacbf94377d8b0dad44e6c98abde6e329dd855d9004a8b3d2",SEEN="pathoStudy.seen.v1",OWN="pathoStudy.owner.v1",LB="pathoStudy.beat.v1";
+let own=false,lvT=0,lvAt=0,lvIn=false,lvS=Date.now(),lvBad=false,lvLog=[],lvNow=null,lvDay=null,lvAll=null;
+const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}return null};
+const lvCall=(m,k)=>fetch(LAPI+"/"+m+"/"+LNS+"/"+k,{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer"}).then(r=>r.ok?r.json():r.status===404?{value:0}:Promise.reject(r.status)).then(j=>Number.isFinite(+j.value)?+j.value:Promise.reject());
+const dayKey=()=>"day-"+new Date(Date.now()+108e5).toISOString().slice(0,10); /* Baghdad date */
+function livePaint(){let e=app.querySelector("[data-live]");const b=app.querySelector(".next.mock");if(!own||!b){e&&e.remove();return}
+ if(!e){e=document.createElement("p");e.className="live";e.dataset.live="";b.after(e)}
+ const n=x=>`<b class="lt">${x==null?"…":x.toLocaleString("en")}</b>`;
+ e.innerHTML=lvBad?"<span>تعذّر الوصول إلى عدّاد الزوار الآن.</span>":`<span class="on">في الموقع الآن: ${lvNow==null&&lvAll!=null?"<b>يُحسب…</b>":n(lvNow)}</span><span>زيارات اليوم: ${n(lvDay)}</span><span>كل الزيارات: ${n(lvAll)}</span><span class="me">يظهر لك فقط، ولا يحسب جهازك</span>`}
+/* owner: read only, never counted */
+function watch(){const t=Date.now();
+ Promise.all(["beat","visits",dayKey()].map(k=>lvCall("get",k))).then(([b,a,d])=>{lvBad=false;lvAll=a;lvDay=d;
+  lvLog=lvLog.filter(x=>t-x[0]<LT*1.6);const p=lvLog.find(x=>t-x[0]<LT*1.2);if(p&&t-p[0]>LT*.9)lvNow=Math.max(0,Math.round((b-p[1])*LT/(t-p[0])));else if(!lvLog.length)lvNow=null;
+  lvLog.push([t,b]);livePaint()}).catch(()=>{lvBad=true;lvLog=[];lvNow=null;livePaint()})}
+/* visitor: a visit is a new opening, or coming back after 30 minutes away */
+function here(){const t=Date.now();if(!lvIn){if(t-(+ls(SEEN)||0)<18e5)lvIn=true;else lvCall("hit","visits").then(()=>{lvIn=true;ls(SEEN,Date.now());return lvCall("hit",dayKey())}).catch(()=>{})}else ls(SEEN,t);
+ try{sessionStorage.setItem(LB,t)}catch(e){}lvCall("hit","beat").catch(()=>{})}
+function tick(){clearTimeout(lvT);lvT=0;const t=Date.now(),T=own?LO:LT;if(document.hidden||t-lvS>(own?18e5:6e5))return;
+ const w=T-(t-lvAt);if(w>50&&w<=T){lvT=setTimeout(tick,w);return}
+ lvAt=t;lvT=setTimeout(tick,T);own?watch():here()}
+const wake=()=>{const t=Date.now();if(t-lvS>18e5)lvIn=false;lvS=t;if(!lvT&&!document.hidden)tick()};
+async function ownLink(){const m=location.hash.match(/^#v-([a-z0-9]{3,40})$/);if(!m)return false;try{history.replaceState(history.state,"",location.pathname+location.search)}catch(e){}
+ let ok=false;if(m[1]!=="off")try{ok=[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(m[1])))].map(x=>x.toString(16).padStart(2,"0")).join("")===LH}catch(e){}
+ if(ok||m[1]==="off"){own=ok;ls(OWN,ok?"1":null);lvLog=[];lvNow=null;lvAt=0}return true}
+async function liveOn(){if(!LNS)return;own=ls(OWN)==="1";try{const b=+sessionStorage.getItem(LB);if(!own&&b&&b<=Date.now())lvAt=b}catch(e){}
+ if(ls(SEEN)&&Date.now()-ls(SEEN)<18e5)lvIn=true;
+ await ownLink();livePaint();
+ for(const k of ["pointerdown","keydown","scroll"])addEventListener(k,wake,{passive:true,capture:true});
+ document.addEventListener("visibilitychange",()=>{if(document.hidden){clearTimeout(lvT);lvT=0}else wake()});
+ addEventListener("hashchange",()=>ownLink().then(x=>{if(x){livePaint();tick()}}));
+ tick()}
 /* ---------- routing: #f04, #f04-p2, #f04-p2-quiz, #f04-all-quiz, #f04-x-quiz, #exam, #exam-80-quiz ---------- */
 const toHash=r=>r?"#"+r.replace(/\//g,"-"):"";
 const parse=h=>{h=h.replace(/^#/,"");const e=h.match(/^exam(?:-(80|40|mini)-quiz)?$/);if(e)return e[1]?"exam/"+e[1]+"/quiz":"exam";const m=h.match(/^(f\d\db?)(?:-(p\d+|all|x))?(?:-(quiz))?$/);if(!m||!lec(m[1]))return "";
@@ -907,7 +944,7 @@ function snap(){try{window.claude?.hot?.snapshot?.(()=>({route,Q,hideMarks}))}ca
 function start(d){
  if(d&&typeof d.route==="string"){route=parse(toHash(d.route));hideMarks=!!d.hideMarks;if(valid(d.Q)){Q=d.Q;route=Q.l+"/"+(Q.p||"all")+"/quiz"}}
  else route=parse(location.hash);
- show()}
+ show();liveOn()}
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
 </script>

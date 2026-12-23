@@ -13,7 +13,7 @@ A pathology study app for third-year medical students. The explanations are in s
 - A self-test mode that hides the highlighted points
 - Light and dark mode, on phone, tablet and desktop
 
-Progress and scores are saved only in your browser.
+Progress and scores are saved only in your browser. The site counts visits with a free counter service (Abacus); it sends no names, answers or scores.
 
 ## Run it locally
 
