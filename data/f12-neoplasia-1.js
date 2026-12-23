@@ -22,15 +22,24 @@ body:[
 "=> Sarcoma = mesenchymal. Carcinoma = epithelial. Teratoma = more than one germ layer."
 ],
 quiz:[
-{q:"A 40-year-old woman has a well-circumscribed mass in the uterine wall composed of interlacing bundles of benign-looking smooth muscle cells. The tumor is a:",o:["Leiomyoma","Leiomyosarcoma","Rhabdomyoma","Fibroma"],a:0,e:"Benign tumor من smooth muscle = ==leiomyoma==."},
-{q:"A malignant tumor arising from striated (skeletal) muscle is called:",o:["Rhabdomyosarcoma","Leiomyosarcoma","Liposarcoma","Fibrosarcoma"],a:0,e:"==Rhabdomyosarcoma== = striated muscle. Leiomyosarcoma = smooth."},
-{q:"A young woman has an ovarian cyst containing hair, sebaceous material and well-formed teeth. This is a:",o:["Mature cystic teratoma (dermoid cyst)","Cystadenoma","Choriocarcinoma","Hydatidiform mole"],a:0,e:"==Teratoma== من totipotent cells فيه more than one germ layer، والـ dermoid cyst فيه teeth and skin."},
-{q:"A painless preauricular swelling in a 45-year-old shows glands and tubules in a myxoid stroma with islands of cartilage. The diagnosis is:",o:["Pleomorphic adenoma (mixed tumor) of the parotid","Teratoma","Adenocarcinoma","Chondrosarcoma"],a:0,e:"==Pleomorphic adenoma== = mixed tumor في الـ parotid، خط واحد يتمايز إلى glands and cartilage."},
-{q:"A malignant tumor of epithelial origin forming glandular structures is called:",o:["Adenocarcinoma","Adenoma","Sarcoma","Papilloma"],a:0,e:"Carcinoma ذو glandular pattern = ==adenocarcinoma==."},
-{q:"A benign epithelial tumor producing finger-like projections from the laryngeal surface is a:",o:["Squamous papilloma","Polyp of mesenchymal origin","Cystadenoma","Fibroma"],a:0,e:"==Papilloma== = finger-like projections من الـ epithelial surface، مثل squamous papilloma في الـ larynx."},
-{q:"The malignant counterpart of a hydatidiform mole arising from trophoblast is:",o:["Choriocarcinoma","Seminoma","Teratoma","Wilms tumor"],a:0,e:"Trophoblast: benign = hydatidiform mole, malignant = ==choriocarcinoma==."},
-{q:"A tumor arising from renal tubular epithelium (mesoderm) that is malignant is called:",o:["Renal cell carcinoma","Renal sarcoma","Nephroblastoma always","Renal adenoma"],a:0,e:"الـ epithelium من أي germ layer يعطي ==carcinoma==، فالـ renal tubules = renal cell carcinoma."},
-{q:"All tumors have two basic components:",o:["Neoplastic parenchyma and non-neoplastic stroma","Capsule and necrosis","Mitoses and giant cells","Glands and cartilage"],a:0,e:"كل tumor فيه ==parenchyma== (tumor cells) and ==stroma== (CT, vessels and inflammatory cells)."}
+{q:"A 40-year-old woman has a well-circumscribed mass in the uterine wall composed of interlacing bundles of benign-looking smooth muscle cells. The tumor is a:",o:["Leiomyoma","Leiomyosarcoma","Rhabdomyoma","Fibroma","Chondroma"],a:0,t:"C",v:1,k:["interlacing bundles","benign-looking smooth muscle"],w:[0,"malignant من الـ smooth muscle، والـ cells هنا benign-looking","benign من الـ striated muscle","benign من الـ fibroblasts","benign من الـ cartilage"],
+ e:"Benign tumor من smooth muscle = ==leiomyoma==."},
+{q:"A malignant tumor arising from striated (skeletal) muscle is called:",o:["Rhabdomyosarcoma","Leiomyosarcoma","Liposarcoma","Fibrosarcoma","Rhabdomyoma"],a:0,t:"D",v:1,w:[0,"من الـ smooth muscle","من الـ lipocytes","من الـ fibroblasts","من الـ striated muscle، لكنه benign"],
+ e:"==Rhabdomyosarcoma== = striated muscle. Leiomyosarcoma = smooth."},
+{q:"A young woman has an ovarian cyst containing hair, sebaceous material and well-formed teeth. This is a:",o:["Mature cystic teratoma","Cystadenoma","Choriocarcinoma","Hydatidiform mole","Squamous cell papilloma"],a:0,t:"C",v:2,k:["ovarian cyst","hair, sebaceous material","teeth"],w:[0,"cyst من نوع واحد من الـ epithelium","malignant tumor من الـ trophoblast","benign lesion من الـ placenta","finger-like projections من الـ epithelium فقط"],
+ e:"الـ ==teratoma== من ==totipotent cells== ويحتوي على أكثر من germ layer. الشكل الـ cystic في الـ ovary يسمى ==dermoid cyst== وفيه teeth وskin."},
+{q:"A painless preauricular swelling in a 45-year-old shows glands and tubules in a myxoid stroma with islands of cartilage. The diagnosis is:",o:["Pleomorphic adenoma","Teratoma","Adenocarcinoma","Chondrosarcoma","Squamous cell carcinoma"],a:0,t:"G",v:2,k:["preauricular","myxoid stroma","islands of cartilage"],w:[0,"من totipotent cells، وفيه أكثر من germ layer","malignant glands بلا myxoid stroma وcartilage","malignant cartilage فقط، من دون glands","malignant nests مع keratin pearls"],
+ e:"==Pleomorphic adenoma== = mixed tumor في الـ parotid، خط واحد يتمايز إلى glands and cartilage."},
+{q:"A malignant tumor of epithelial origin forming glandular structures is called:",o:["Adenocarcinoma","Adenoma","Sarcoma","Papilloma","Squamous cell carcinoma"],a:0,t:"D",v:1,w:[0,"benign","من الـ mesenchymal cells","benign مع finger-like projections","carcinoma مع keratin، لا glands"],
+ e:"Carcinoma ذو glandular pattern = ==adenocarcinoma==."},
+{q:"A benign epithelial tumor producing finger-like projections from the laryngeal surface is a:",o:["Squamous papilloma","Tubular adenoma","Cystadenoma","Fibroma","Leiomyoma"],a:0,t:"D",v:1,w:[0,"يكوّن glands","يكوّن cystic space كبيرًا","من الـ fibroblasts","من الـ smooth muscle"],
+ e:"==Papilloma== = finger-like projections من الـ epithelial surface، مثل squamous papilloma في الـ larynx."},
+{q:"The malignant counterpart of a hydatidiform mole arising from trophoblast is:",o:["Choriocarcinoma","Seminoma","Teratoma","Wilms tumor","Cystosarcoma phyllodes"],a:0,t:"D",v:1,w:[0,"من الـ germ cells في الـ testis","من الـ totipotent cells","من الـ renal anlage","من الـ breast mixed tumors"],
+ e:"Trophoblast: benign = hydatidiform mole, malignant = ==choriocarcinoma==."},
+{q:"A tumor arising from renal tubular epithelium (mesoderm) that is malignant is called:",o:["Renal cell carcinoma","Renal leiomyosarcoma","Wilms tumor","Renal tubular adenoma","Transitional cell carcinoma"],a:0,t:"D",v:2,w:[0,"من الـ smooth muscle، لا الـ epithelium","من الـ renal anlage في الأطفال","من الـ epithelium نفسه، لكنه benign","من الـ urinary tract epithelium"],
+ e:"الـ epithelium من أي germ layer يعطي ==carcinoma==، فالـ renal tubules = renal cell carcinoma."},
+{q:"All tumors have two basic components:",o:["Parenchyma and stroma","Capsule and necrosis","Mitoses and giant cells","Glands and cartilage","Keratin and collagen"],a:0,t:"D",v:1,x:"هذه مكونات قد تظهر في بعض الـ tumors فقط. كل tumor فيه neoplastic parenchyma وhost-derived stroma",
+ e:"كل tumor فيه ==parenchyma== (tumor cells) and ==stroma== (CT, vessels and inflammatory cells)."}
 ]},
 {id:"p2",title:"أسماء خاصة: malignant تبدو benign، وحالات non-tumor تبدو tumor",
 body:[
@@ -43,12 +52,18 @@ body:[
 "? Hamartoma = المكونات الصحيحة بترتيب خاطئ. Choristoma = الـ tissue الصحيح في المكان الخاطئ."
 ],
 quiz:[
-{q:"A 'coin lesion' in the lung of an adult is excised and shows disorganized islands of mature cartilage, blood vessels, bronchial-type structures and lymphoid tissue. This is a:",o:["Hamartoma","Choristoma","Teratoma","Chondrosarcoma"],a:0,e:"مكونات الـ lung normal لكن ترتيبها خطأ = ==hamartoma==."},
-{q:"During surgery, a nodule of normal pancreatic tissue is found in the wall of the jejunum. This is a:",o:["Choristoma","Hamartoma","Adenoma","Metastasis"],a:0,e:"normal tissue في غير مكانه = ==choristoma== (ectopic pancreas)."},
-{q:"Which of the following tumors is malignant despite its name sounding benign?",o:["Melanoma","Fibroma","Chondroma","Leiomyoma"],a:0,e:"==Melanoma== malignant رغم الـ suffix -oma، مثل lymphoma, seminoma and hepatoma."},
-{q:"A 3-year-old child has a large kidney mass. The tumor arising from immature renal tissue is:",o:["Nephroblastoma (Wilms tumor), usually malignant","Renal adenoma","Renal hamartoma","Choristoma"],a:0,e:"==Blastomas== من immature tissue وأغلبها malignant، مثل nephroblastoma."},
-{q:"Seminoma is best classified as:",o:["A malignant germ cell tumor of the testis","A benign tumor","A hamartoma","A choristoma"],a:0,e:"==Seminoma== من الـ malignant tumors التي تبدو أسماؤها benign."},
-{q:"An adrenal rest found under the renal capsule is an example of:",o:["Choristoma","Hamartoma","Teratoma","Adenocarcinoma"],a:0,e:"==Choristoma== = rest من normal tissue في مكان آخر، مثل adrenal rest تحت الـ kidney capsule."}
+{q:"A 'coin lesion' in the lung of an adult is excised and shows disorganized islands of mature cartilage, blood vessels, bronchial-type structures and lymphoid tissue. This is a:",o:["Hamartoma","Choristoma","Teratoma","Chondrosarcoma","Bronchial adenoma"],a:0,t:"G",v:2,k:["disorganized","cartilage","bronchial-type structures"],w:[0,"normal tissue في مكان غير مكانه","فيه tissues من germ layers مختلفة، لا مكونات الـ lung فقط","malignant cartilage","epithelial tumor من نوع واحد"],
+ e:"مكونات الـ lung normal لكن ترتيبها خطأ = ==hamartoma==."},
+{q:"During surgery, a nodule of normal pancreatic tissue is found in the wall of the jejunum. This is a:",o:["Choristoma","Hamartoma","Adenoma","Metastasis","Teratoma"],a:0,t:"G",v:1,k:["normal pancreatic tissue","wall of the jejunum"],w:[0,"مكونات الـ organ نفسه بترتيب غير منتظم","benign neoplasm من glands","الـ cells فيها malignant، وهنا normal","tumor من الـ germ cells فيه أكثر من germ layer"],
+ e:"normal tissue في غير مكانه = ==choristoma== (ectopic pancreas)."},
+{q:"Which of the following tumors is malignant despite its name sounding benign?",o:["Melanoma","Fibroma","Chondroma","Leiomyoma","Papilloma"],a:0,t:"D",v:1,x:"هذه benign tumors تتبع القاعدة العادية في التسمية. الـ melanoma استثناء، فهو malignant رغم الـ suffix",
+ e:"==Melanoma== malignant رغم الـ suffix -oma، مثل lymphoma, seminoma and hepatoma."},
+{q:"A 3-year-old child has a large kidney mass. The tumor arising from immature renal tissue is:",o:["Nephroblastoma","Renal adenoma","Renal hamartoma","Choristoma","Renal cell carcinoma"],a:0,t:"C",v:2,k:["3-year-old","immature renal tissue"],w:[0,"benign من الـ renal tubules","non-neoplastic growth غير منتظم","normal tissue في غير مكانه","من الـ mature tubular epithelium، لا من tissue غير ناضج"],
+ e:"==Blastomas== من immature tissue وأغلبها malignant، مثل nephroblastoma."},
+{q:"Seminoma is best classified as:",o:["A malignant tumor","A benign tumor","A hamartoma","A choristoma","A mixed tumor"],a:0,t:"D",v:2,w:[0,"الـ suffix هنا مضلل، فهو من الـ malignant tumors","faulty development، وليس neoplasm","normal tissue في غير مكانه","مثل الـ pleomorphic adenoma"],
+ e:"==Seminoma== من الـ malignant tumors التي تبدو أسماؤها benign."},
+{q:"An adrenal rest found under the renal capsule is an example of:",o:["Choristoma","Hamartoma","Teratoma","Adenocarcinoma","Metastasis"],a:0,t:"D",v:1,w:[0,"مكونات العضو نفسه بترتيب غير منتظم","neoplasm من أكثر من germ layer","malignant، والـ rest هنا normal","الـ cells فيها malignant وقادمة من tumor آخر"],
+ e:"==Choristoma== = rest من normal tissue في مكان آخر، مثل adrenal rest تحت الـ kidney capsule."}
 ]},
 {id:"p3",title:"Differentiation, anaplasia and dysplasia",
 body:[
@@ -78,15 +93,24 @@ body:[
 "=> Dysplasia ← carcinoma in situ ← invasive (بعد اختراق الـ BM)."
 ],
 quiz:[
-{q:"A cervical biopsy shows severe atypia, loss of maturation and mitoses throughout the full thickness of the epithelium, with an intact basement membrane. This is:",o:["Carcinoma in situ","Invasive squamous cell carcinoma","Low-grade dysplasia","Squamous metaplasia"],a:0,e:"severe dysplasia في الـ full thickness مع ==BM intact== = carcinoma in situ."},
-{q:"The defining event that changes carcinoma in situ into invasive carcinoma is:",o:["Breaching of the basement membrane","Increased mitoses","Hyperchromasia","Loss of polarity"],a:0,e:"عندما ==تعبر الـ cells الـ basement membrane== يصبح invasive carcinoma."},
-{q:"The extent to which neoplastic cells resemble comparable normal cells is called:",o:["Differentiation","Anaplasia","Metastasis","Dysplasia"],a:0,e:"==Differentiation== = مدى تشابه الـ tumor cells مع الـ normal."},
-{q:"Which microscopic feature is most important as a morphologic sign of malignancy?",o:["Atypical (abnormal) mitotic figures","Any mitosis","Presence of stroma","Presence of a capsule"],a:0,e:"المحاضرة: الأهم من كثرة الـ mitoses هو وجود ==atypical mitotic figures==."},
-{q:"In an anaplastic tumor, the nuclear-cytoplasmic ratio may reach:",o:["1:1","1:6","1:10","1:20"],a:0,e:"الـ N:C قد يصل ==1:1== بدل 1:4 أو 1:6."},
-{q:"Large areas of ischemic necrosis within a malignant tumor indicate:",o:["A poor prognosis due to aggressive rapid growth","A benign behavior","Complete differentiation","Healing"],a:0,e:"الـ necrosis داخل الـ tumor ==bad sign== لأنه يعني rapidly growing aggressive tumor."},
-{q:"Variation in size and shape of tumor cells and their nuclei is called:",o:["Pleomorphism","Hyperchromatism","Polarity","Metaplasia"],a:0,e:"==Pleomorphism== = variation in size and shape of cells and nuclei."},
-{q:"Deep blue staining of tumor nuclei is termed:",o:["Hyperchromatism","Pleomorphism","Anaplasia","Desmoplasia"],a:0,e:"==Hyperchromatism== = dark blue staining للـ nucleus."},
-{q:"Microscopic diagnosis of malignancy is most difficult in:",o:["Well-differentiated malignant tumors","Anaplastic tumors","Tumors with tumor giant cells","Tumors with atypical mitoses"],a:0,e:"الـ ==well-differentiated malignant== tumor يشبه الـ normal، فيكون الـ diagnosis صعبًا."}
+{q:"A cervical biopsy shows severe atypia, loss of maturation and mitoses throughout the full thickness of the epithelium, with an intact basement membrane. This is:",o:["Carcinoma in situ","Invasive squamous cell carcinoma","Low-grade dysplasia","Squamous metaplasia","Atrophy of the epithelium"],a:0,t:"G",v:2,k:["full thickness","intact basement membrane"],w:[0,"يحتاج إلى عبور الـ basement membrane","لا تشمل كل سماكة الـ epithelium","تغير reversible بلا severe atypia","نقص في حجم الـ cells بلا atypia"],
+ e:"severe dysplasia في الـ full thickness مع ==BM intact== = carcinoma in situ."},
+{q:"The defining event that changes carcinoma in situ into invasive carcinoma is:",o:["Breach of the basement membrane","A rise in the number of mitoses","Deep staining of the nuclei","Loss of cell polarity","Involvement of the full thickness"],a:0,t:"M",v:2,w:[0,"يوجد في الـ dysplasia أيضًا","يوجد في الـ dysplasia أيضًا","يوجد في الـ dysplasia أيضًا","هذا تعريف الـ carcinoma in situ نفسه"],
+ e:"عندما ==تعبر الـ cells الـ basement membrane== يصبح invasive carcinoma."},
+{q:"The extent to which neoplastic cells resemble comparable normal cells is called:",o:["Differentiation","Anaplasia","Metastasis","Dysplasia","Pleomorphism"],a:0,t:"D",v:1,w:[0,"غياب الـ differentiation تمامًا","انتشار الـ tumor إلى مكان بعيد","disordered growth في الـ epithelium","اختلاف حجم وشكل الـ cells"],
+ e:"==Differentiation== = مدى تشابه الـ tumor cells مع الـ normal."},
+{q:"Which microscopic feature is most important as a morphologic sign of malignancy?",o:["Atypical mitotic figures","Numerous normal mitoses","A connective tissue stroma","A fibrous capsule","Well-formed glands"],a:0,t:"G",v:2,w:[0,"تظهر في normal tissue سريع النمو","موجودة في كل الـ tumors","علامة شائعة في الـ benign tumors","تدل على differentiation جيد"],
+ e:"المحاضرة: الأهم من كثرة الـ mitoses هو وجود ==atypical mitotic figures==."},
+{q:"In an anaplastic tumor, the nuclear-cytoplasmic ratio may reach:",o:["1:1","1:6","1:10","1:20","1:4"],a:0,t:"G",v:1,x:"النسبة الـ normal بين 1:4 و1:6. في الـ anaplasia تكبر الـ nucleus كثيرًا فتصل النسبة إلى 1:1",
+ e:"الـ N:C قد يصل ==1:1== بدل 1:4 أو 1:6."},
+{q:"A large anaplastic tumor contains wide areas of ischemic necrosis. What does this finding suggest?",o:["A poor prognosis","A benign course","Good differentiation","Complete healing","A strong immune response"],a:0,t:"M",v:2,k:["wide areas of ischemic necrosis"],w:[0,"الـ benign tumors بطيئة النمو، فلا تتجاوز الـ blood supply","الـ necrosis تظهر أكثر في الـ anaplastic tumors","الـ necrosis هنا داخل tumor ينمو","السبب هو نقص الـ blood supply مع نمو سريع"],
+ e:"الـ necrosis داخل الـ tumor ==bad sign== لأنه يعني rapidly growing aggressive tumor."},
+{q:"Variation in size and shape of tumor cells and their nuclei is called:",o:["Pleomorphism","Hyperchromatism","Polarity","Metaplasia","Desmoplasia"],a:0,t:"D",v:1,w:[0,"لون nuclear غامق","اتجاه وترتيب الـ cells","تحول mature cell إلى نوع آخر","زيادة الـ collagen في الـ stroma"],
+ e:"==Pleomorphism== = variation in size and shape of cells and nuclei."},
+{q:"Deep blue staining of tumor nuclei is termed:",o:["Hyperchromatism","Pleomorphism","Anaplasia","Desmoplasia","Karyolysis"],a:0,t:"D",v:1,w:[0,"اختلاف في الحجم والشكل","غياب الـ differentiation","زيادة الـ collagen في الـ stroma","تلاشي لون الـ nucleus في الـ necrosis"],
+ e:"==Hyperchromatism== = dark blue staining للـ nucleus."},
+{q:"Microscopic diagnosis of malignancy is most difficult in:",o:["Well-differentiated malignant tumors","Anaplastic tumors","Tumors with tumor giant cells","Tumors with atypical mitoses","Tumors with wide necrosis"],a:0,t:"G",v:2,x:"في هذه الحالات تكون علامات الـ malignancy واضحة. الصعوبة عندما تشبه الـ tumor cells الـ normal cells",
+ e:"الـ ==well-differentiated malignant== tumor يشبه الـ normal، فيكون الـ diagnosis صعبًا."}
 ]},
 {id:"p4",title:"Invasion and Metastasis",
 body:[
@@ -114,15 +138,25 @@ body:[
 "=> Sentinel node = أول node، والـ biopsy منها تحدد الـ spread وتخطط للـ treatment."
 ],
 quiz:[
-{q:"A 70-year-old farmer has a slowly enlarging ulcer with rolled edges on the face that destroys local tissue but has not spread after years. Biopsy shows basal cell carcinoma. Which statement is correct?",o:["It is malignant but rarely metastasizes","It is benign","It metastasizes early to lungs","It spreads mainly by seeding"],a:0,e:"==Basal cell carcinoma (rodent ulcer)== يغزو locally لكنه لا ينتشر عادةً."},
-{q:"A woman with ovarian carcinoma has numerous tumor implants covering the peritoneal surfaces. The mode of spread is:",o:["Seeding of body cavities","Hematogenous spread","Lymphatic spread","Perineural spread"],a:0,e:"==Seeding== في الـ cavities characteristic للـ ==ovarian cancer==."},
-{q:"Sarcomas typically metastasize via:",o:["The bloodstream","Lymphatics only","Seeding only","Direct implantation only"],a:0,e:"==Hematogenous== مفضل للـ sarcomas، والـ lymphatic أكثر للـ carcinomas."},
-{q:"A woman with carcinoma in the upper outer quadrant of the breast is most likely to have first lymph node metastases in the:",o:["Axillary lymph nodes","Internal mammary nodes","Inguinal nodes","Cervical nodes"],a:0,e:"الـ breast cancer أغلبه في الـ upper outer quadrant وينتشر أولًا إلى الـ ==axillary nodes==."},
-{q:"The first regional lymph node receiving lymph from a primary tumor, identified with blue dye, is called the:",o:["Sentinel lymph node","Virchow node","Hilar node","Metastatic node"],a:0,e:"==Sentinel lymph node== = أول node تستلم من الـ tumor، والـ biopsy منها تحدد الـ spread."},
-{q:"A man with hematuria has a renal mass with a tumor thrombus extending up the inferior vena cava. The tumor is most likely:",o:["Renal cell carcinoma","Wilms tumor in adult","Transitional cell papilloma","Angiomyolipoma"],a:0,e:"==Renal cell carcinoma== يغزو الـ renal vein ويصعد في الـ IVC حتى الـ right heart."},
-{q:"The most frequent secondary sites of hematogenous metastasis are the:",o:["Liver and lungs","Spleen and skeletal muscle","Heart and kidney","Skin and brain"],a:0,e:"==الـ liver and lung== أكثر أماكن الـ hematogenous spread."},
-{q:"Carcinomas of the prostate and thyroid often metastasize to the vertebrae through:",o:["The paravertebral venous plexus","Lymphatic seeding","Portal vein","Pulmonary artery"],a:0,e:"الـ cancers قرب الـ vertebral column (==thyroid and prostate==) تنتشر عبر ==paravertebral plexus==."},
-{q:"A firm breast mass that is fixed to underlying tissues on examination is suspicious for malignancy because:",o:["Malignant tumors invade surrounding tissue without a capsule","Benign tumors are always fixed","Fixation indicates a cyst","Capsules cause fixation"],a:0,e:"الـ malignant ==يغزو وليس له capsule==، فالـ fixation تعتبر suspicious sign."},
-{q:"Which feature unequivocally marks a tumor as malignant?",o:["Metastasis","Large size","Rapid growth only","Presence of a capsule"],a:0,e:"==Metastasis== يؤكد الـ malignancy، لأن الـ benign بالتعريف لا ينتشر."}
+{q:"A 70-year-old farmer has a slowly enlarging ulcer with rolled edges on the face that destroys local tissue but has not spread after years. Biopsy shows basal cell carcinoma. Which statement is correct?",o:["It rarely gives metastases","It is a benign neoplasm","It spreads early to the lungs","It spreads mainly by seeding","It arises from melanocytes"],a:0,t:"C",v:2,k:["face","destroys local tissue","basal cell carcinoma"],w:[0,"malignant لأنه يغزو ويدمر الـ tissue","الـ metastasis فيه نادرة","هذا نمط الـ ovarian carcinoma","هذا أصل الـ melanoma"],
+ e:"==Basal cell carcinoma (rodent ulcer)== يغزو locally لكنه لا ينتشر عادةً."},
+{q:"A woman with ovarian carcinoma has numerous tumor implants covering the peritoneal surfaces. The mode of spread is:",o:["Seeding of body cavities","Hematogenous spread","Lymphatic spread","Perineural spread","Spread along the nerves"],a:0,t:"M",v:1,k:["ovarian carcinoma","covering the peritoneal surfaces"],w:[0,"يصل إلى الـ liver والـ lungs","يصل إلى الـ lymph nodes","لا تذكره المحاضرة ضمن المسارات الثلاثة","لا تذكره المحاضرة ضمن المسارات الثلاثة"],
+ e:"==Seeding== في الـ cavities characteristic للـ ==ovarian cancer==."},
+{q:"Sarcomas typically metastasize via:",o:["The bloodstream","The lymphatics","The body cavities","The nerve sheaths","The skin surface"],a:0,t:"M",v:1,w:[0,"المسار الأكثر شيوعًا في الـ carcinomas","مسار مميز للـ ovarian carcinoma","ليس من المسارات الثلاثة في المحاضرة","ليس من المسارات الثلاثة في المحاضرة"],
+ e:"==Hematogenous== مفضل للـ sarcomas، والـ lymphatic أكثر للـ carcinomas."},
+{q:"A woman with carcinoma in the upper outer quadrant of the breast is most likely to have first lymph node metastases in the:",o:["Axillary lymph nodes","Internal mammary nodes","Inguinal nodes","Cervical nodes","Hilar lymph nodes"],a:0,t:"C",v:1,k:["upper outer quadrant"],w:[0,"تستقبل من الـ medial lesions","تستقبل من الـ lower limb، لا من الـ breast","ليست المحطة الأولى للـ breast","تستقبل من الـ lung carcinoma"],
+ e:"الـ breast cancer أغلبه في الـ upper outer quadrant وينتشر أولًا إلى الـ ==axillary nodes==."},
+{q:"The first regional lymph node receiving lymph from a primary tumor, identified with blue dye, is called the:",o:["Sentinel lymph node","Supraclavicular node","Hilar node","Apical axillary node","Internal mammary node"],a:0,t:"D",v:1,w:[0,"تصاب لاحقًا بعد الـ axillary nodes","تستقبل من الـ lung","ليست بالضرورة أول node","مكان محدد، والـ sentinel اسم لأول node أيًا كان مكانها"],
+ e:"==Sentinel lymph node== = أول node تستلم من الـ tumor، والـ biopsy منها تحدد الـ spread."},
+{q:"A man with hematuria has a renal mass with a tumor thrombus extending up the inferior vena cava. The tumor is most likely:",o:["Renal cell carcinoma","Wilms tumor","Transitional cell papilloma","Renal tubular adenoma","Renal hamartoma"],a:0,t:"C",v:2,k:["hematuria","extending up the inferior vena cava"],w:[0,"في الأطفال","benign من الـ urinary epithelium، ولا يغزو الـ veins","benign، ولا يغزو الـ veins","non-neoplastic، ولا يغزو الـ veins"],
+ e:"==Renal cell carcinoma== يغزو الـ renal vein ويصعد في الـ IVC حتى الـ right heart."},
+{q:"The most frequent secondary sites of hematogenous metastasis are the:",o:["Liver and lungs","Spleen and skeletal muscle","Heart and kidney","Skin and brain","Bone and adrenals"],a:0,t:"D",v:1,x:"المحاضرة تذكر أن الـ liver والـ lungs أكثر الأماكن إصابة، لأن الـ venous blood يمر بهما أولًا",
+ e:"==الـ liver and lung== أكثر أماكن الـ hematogenous spread."},
+{q:"Carcinomas of the prostate and thyroid often metastasize to the vertebrae through:",o:["Paravertebral venous plexus","Lymphatic vessels of the neck","Hepatic portal vein","Main pulmonary artery","Seeding of the pleural cavity"],a:0,t:"M",v:2,k:["prostate and thyroid","vertebrae"],w:[0,"تصل إلى الـ lymph nodes","ينقل الـ cells إلى الـ liver","ينقل الـ cells إلى الـ lung","يصيب سطح الـ pleura، لا الـ vertebrae"],
+ e:"الـ cancers قرب الـ vertebral column (==thyroid and prostate==) تنتشر عبر ==paravertebral plexus==."},
+{q:"A firm breast mass that is fixed to underlying tissues on examination is suspicious for malignancy because:",o:["Malignant tumors invade the tissue","Benign tumors are always fixed","Fixation points to a simple cyst","A fibrous capsule causes fixation","Malignant tumors grow very slowly"],a:0,t:"M",v:2,k:["fixed"],w:[0,"العكس، الـ benign tumors تتحرك عادةً","الـ cyst لا يغزو الـ tissue","الـ capsule تفصل الـ tumor، فيتحرك","النمو البطيء صفة الـ benign"],
+ e:"الـ malignant ==يغزو وليس له capsule==، فالـ fixation تعتبر suspicious sign."},
+{q:"Which feature unequivocally marks a tumor as malignant?",o:["Metastasis","Large size","Rapid growth","Presence of a capsule","Central necrosis"],a:0,t:"D",v:1,w:[0,"بعض الـ benign tumors كبيرة","يرجح الـ malignancy ولا يؤكدها","صفة شائعة في الـ benign tumors","علامة على نمو سريع، ولا تثبت الـ malignancy وحدها"],
+ e:"==Metastasis== يؤكد الـ malignancy، لأن الـ benign بالتعريف لا ينتشر."}
 ]}
 ]});

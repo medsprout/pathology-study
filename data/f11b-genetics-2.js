@@ -13,11 +13,16 @@ body:[
 "! Female pseudohermaphrodite = XX + 21-hydroxylase deficiency. Male = XY + androgen insensitivity."
 ],
 quiz:[
-{q:"A newborn with a 46,XX karyotype and normal ovaries has virilized, ambiguous external genitalia. The most likely cause is:",o:["21-hydroxylase deficiency (adrenogenital syndrome)","Androgen insensitivity syndrome","5α-reductase deficiency","Turner syndrome"],a:0,e:"XX مع ovaries + virilization = ==female pseudohermaphroditism==، مثال adrenogenital syndrome من 21- أو 11-hydroxylase deficiency."},
-{q:"A phenotypic female with primary amenorrhea is found to have a 46,XY karyotype and intra-abdominal testes. The most likely diagnosis is:",o:["Androgen insensitivity syndrome (male pseudohermaphroditism)","True hermaphroditism","Turner syndrome","Klinefelter syndrome"],a:0,e:"XY مع testes + شكل female = ==male pseudohermaphroditism==، مثال androgen insensitivity."},
-{q:"A patient has both ovarian and testicular tissue (ovotestis). This is:",o:["True hermaphroditism","Male pseudohermaphroditism","Female pseudohermaphroditism","Klinefelter syndrome"],a:0,e:"==True hermaphrodite== = testis and ovary or ovotestes."},
-{q:"The karyotype in about 50% of true hermaphrodites is:",o:["46,XX","45,X","47,XXY","46,XY"],a:0,e:"==46,XX بـ 50%==، والباقي mosaics 46,XX/46,XY."},
-{q:"Deficiency of 5α-reductase in a 46,XY individual causes:",o:["Male pseudohermaphroditism with ambiguous genitalia","Female pseudohermaphroditism","Turner syndrome","True hermaphroditism"],a:0,e:"==5α-reductase deficiency== من أمثلة الـ male pseudohermaphroditism."}
+{q:"A newborn with a 46,XX karyotype and normal ovaries has virilized, ambiguous external genitalia. The most likely cause is:",o:["21-hydroxylase deficiency","Androgen insensitivity","5α-reductase deficiency","Turner syndrome","True hermaphroditism"],a:0,t:"C",v:2,k:["46,XX","normal ovaries","virilized"],w:[0,"الـ karyotype فيها 46,XY مع testes","الـ karyotype فيها 46,XY","الـ karyotype فيه 45,X مع streak ovaries","يوجد فيه testicular tissue أيضًا"],
+ e:"XX مع ovaries + virilization = ==female pseudohermaphroditism==، مثال adrenogenital syndrome من 21- أو 11-hydroxylase deficiency."},
+{q:"A phenotypic female with primary amenorrhea is found to have a 46,XY karyotype and intra-abdominal testes. The most likely diagnosis is:",o:["Androgen insensitivity","True hermaphroditism","Turner syndrome","Klinefelter syndrome","21-hydroxylase deficiency"],a:0,t:"C",v:2,k:["primary amenorrhea","46,XY","testes"],w:[0,"يوجد فيه ovary وtestis معًا","الـ karyotype فيه 45,X","الـ karyotype فيه 47,XXY مع male phenotype","تصيب 46,XX مع ovaries"],
+ e:"XY مع testes + شكل female = ==male pseudohermaphroditism==، مثال androgen insensitivity."},
+{q:"A patient has both ovarian and testicular tissue (ovotestis). This is:",o:["True hermaphroditism","Male pseudohermaphroditism","Female pseudohermaphroditism","Klinefelter syndrome","Turner syndrome"],a:0,t:"D",v:1,w:[0,"testes مع شكل خارجي female أو ambiguous","ovaries مع شكل خارجي virilized","testes فقط مع 47,XXY","streak ovaries من دون testicular tissue"],
+ e:"==True hermaphrodite== = testis and ovary or ovotestes."},
+{q:"The karyotype in about 50% of true hermaphrodites is:",o:["46,XX","45,X","47,XXY","46,XY","47,XXX"],a:0,t:"D",v:1,w:[0,"karyotype الـ Turner","karyotype الـ Klinefelter","ليس النمط الشائع هنا","لا يرتبط بالـ hermaphroditism"],
+ e:"==46,XX بـ 50%==، والباقي mosaics 46,XX/46,XY."},
+{q:"Deficiency of 5α-reductase in a 46,XY individual causes:",o:["Male pseudohermaphroditism","Female pseudohermaphroditism","Turner syndrome","True hermaphroditism","Adrenogenital syndrome"],a:0,t:"M",v:1,w:[0,"يصيب 46,XX","سببه monosomy X","يحتاج إلى ovarian and testicular tissue","سببه 21- أو 11-hydroxylase deficiency"],
+ e:"==5α-reductase deficiency== من أمثلة الـ male pseudohermaphroditism."}
 ]},
 {id:"p2",title:"Numerical: Aneuploidy and Polyploidy",
 body:[
@@ -35,12 +40,18 @@ body:[
 "! Meiotic nondisjunction = أشيع سبب aneuploidy. Anaphase lag = mosaicism. Polyploidy = abortion."
 ],
 quiz:[
-{q:"The most common cause of aneuploidy is:",o:["Meiotic nondisjunction","Anaphase lag","Translocation","Inversion"],a:0,e:"المحاضرة: ==meiotic nondisjunction is the most common cause of aneuploidy==."},
-{q:"A girl has two cell lines: one normal 46,XX and one 45,X. The mechanism most likely responsible early in embryonic life is:",o:["Anaphase lag causing mosaicism","Robertsonian translocation","Polyploidy","Inversion"],a:0,e:"==Anaphase lag== في الـ early embryonic life يسبب ==mosaicism==: خط normal وخط monosomy."},
-{q:"A spontaneously aborted fetus has 69 chromosomes. This is:",o:["Triploidy, a form of polyploidy","Trisomy","Monosomy","Aneuploidy"],a:0,e:"69 = 3 × 23 = ==triploidy== (polyploidy)، ونادرًا ما يتوافق مع الحياة."},
-{q:"A chromosome number that is an exact multiple of the haploid number is called:",o:["Euploidy","Aneuploidy","Monosomy","Trisomy"],a:0,e:"==Euploidy== = exact multiple (2n, 3n, 4n)."},
-{q:"Fertilization of a 24-chromosome egg by a normal sperm produces a zygote with:",o:["47 chromosomes (trisomy)","45 chromosomes","46 chromosomes","69 chromosomes"],a:0,e:"24 + 23 = ==47== = trisomy، مثل Down syndrome."},
-{q:"Karyotyping for prenatal diagnosis can be done on:",o:["Amniotic cells","Red blood cells","Platelets","Mature hair shafts"],a:0,e:"الـ karyotyping يُجرى على skin fibroblasts, lymphocytes, and ==amniotic cells==."}
+{q:"The most common cause of aneuploidy is:",o:["Meiotic nondisjunction","Anaphase lag","Translocation","Inversion","Ring chromosome formation"],a:0,t:"D",v:1,w:[0,"يسبب mosaicism، وهو أقل شيوعًا","تغير structural، لا في العدد","تغير structural","تغير structural من deletion في الطرفين"],
+ e:"المحاضرة: ==meiotic nondisjunction is the most common cause of aneuploidy==."},
+{q:"A girl has two cell lines: one normal 46,XX and one 45,X. The mechanism most likely responsible early in embryonic life is:",o:["Anaphase lag","Meiotic nondisjunction","Polyploidy","Inversion","Robertsonian translocation"],a:0,t:"M",v:2,k:["two cell lines","early in embryonic life"],w:[0,"يحدث قبل الـ fertilization، فتكون كل الـ cells متشابهة","مضاعفة كل الـ chromosomes","تغير structural","تغير structural في الـ acrocentric chromosomes"],
+ e:"الـ ==anaphase lag== في بداية الـ embryonic life يضيّع chromosome من بعض الـ cells، فيتكون ==mosaicism==: خط normal وخط monosomy."},
+{q:"A spontaneously aborted fetus has 69 chromosomes. This is:",o:["Triploidy","Trisomy","Monosomy","Aneuploidy","Tetraploidy"],a:0,t:"D",v:2,k:["69 chromosomes"],w:[0,"47 chromosomes","45 chromosomes","عدد ليس من مضاعفات 23، و69 = 3 × 23","92 chromosomes"],
+ e:"69 = 3 × 23 = ==triploidy== (polyploidy)، ونادرًا ما يتوافق مع الحياة."},
+{q:"A chromosome number that is an exact multiple of the haploid number is called:",o:["Euploidy","Aneuploidy","Monosomy","Trisomy","Mosaicism"],a:0,t:"D",v:1,w:[0,"عدد ليس من مضاعفات الـ haploid","نقص chromosome واحد","زيادة chromosome واحد","وجود خطين من الـ cells"],
+ e:"==Euploidy== = exact multiple (2n, 3n, 4n)."},
+{q:"Fertilization of a 24-chromosome egg by a normal sperm produces a zygote with:",o:["47 chromosomes","45 chromosomes","46 chromosomes","69 chromosomes","48 chromosomes"],a:0,t:"M",v:1,k:["24-chromosome egg"],w:[0,"ينتج من gamete فيه 22 chromosome","ينتج من gametes normal","ينتج من ثلاث مجموعات haploid","24 + 23 = 47، لا 48"],
+ e:"24 + 23 = ==47== = trisomy، مثل Down syndrome."},
+{q:"Karyotyping for prenatal diagnosis can be done on:",o:["Amniotic cells","Red blood cells","Platelets","Mature hair shafts","Plasma proteins"],a:0,t:"L",v:1,x:"هذه لا تحتوي على nucleus، فلا chromosomes فيها",
+ e:"الـ karyotyping يُجرى على skin fibroblasts, lymphocytes, and ==amniotic cells==."}
 ]},
 {id:"p3",title:"Structural: Deletion, Inversion, Translocation",
 body:[
@@ -71,17 +82,28 @@ body:[
 "=> Robertsonian بين acrocentric chromosomes (13، 14، 15، 21، 22)."
 ],
 quiz:[
-{q:"An infant has a high-pitched cat-like cry, microcephaly and intellectual disability. Karyotype shows 46,XY,5p-. The diagnosis is:",o:["Cri du chat syndrome","Down syndrome","Edwards syndrome","Klinefelter syndrome"],a:0,e:"==5p-== = deletion في الـ short arm لـ chromosome 5 = cri du chat."},
-{q:"A newborn with an interstitial deletion of the long arm of chromosome 13 later develops a malignant eye tumor. The tumor is:",o:["Retinoblastoma due to loss of the Rb gene","Wilms tumor","Burkitt lymphoma","Neuroblastoma"],a:0,e:"Deletion بـ ==13q== ← loss of ==Rb gene== = retinoblastoma."},
-{q:"Deletion of the short arm of chromosome 11 is associated with:",o:["Wilms tumor","Retinoblastoma","Chronic myeloid leukemia","Cri du chat"],a:0,e:"المحاضرة: deletion of short arm of chromosome 11 = ==Wilms tumor==."},
-{q:"A 50-year-old with marked splenomegaly and very high white cell count has the Philadelphia chromosome. This is translocation:",o:["t(9;22)","t(14q;21q)","t(8;14)","5p-"],a:0,e:"==Philadelphia chromosome t(9;22)== = chronic myeloid leukemia."},
-{q:"Fusion of the long arms of two acrocentric chromosomes with loss of the short arms is called:",o:["Robertsonian translocation","Reciprocal translocation","Isochromosome","Ring chromosome"],a:0,e:"==Robertsonian== = الـ long arms لـ 2 acrocentric chromosomes تتحد والقصيرة تُفقد."},
-{q:"An inversion that involves the centromere and is more severe is called:",o:["Pericentric inversion","Paracentric inversion","Robertsonian","Isochromosome"],a:0,e:"==Pericentric== يشمل الـ centromere وهو أشد. Paracentric في جهة واحدة."},
-{q:"How many Barr bodies are found in the cells of a patient with 47,XXY?",o:["One","None","Two","Three"],a:0,e:"عدد Barr bodies = عدد X ناقص 1. لدى الـ 47,XXY يوجد 2 X، فيكون العدد ==1==."},
-{q:"A buccal smear from a phenotypic female shows no Barr bodies. The most likely karyotype is:",o:["45,X (Turner syndrome)","46,XX","47,XXX","47,XXY"],a:0,e:"Barr bodies ==صفر== لدى الذكر الـ normal and Turner (45,X)."},
-{q:"The gene responsible for X-chromosome inactivation is:",o:["Xist","Rb","p53","SRY"],a:0,e:"الـ X-inactivation بسبب ==Xist== gene الذي يقوم بالـ methylation."},
-{q:"Transverse instead of longitudinal division of a chromosome produces:",o:["Isochromosome","Ring chromosome","Inversion","Robertsonian translocation"],a:0,e:"==Isochromosome== = chromosome بـ 2 long arms or 2 short arms."},
-{q:"A balanced reciprocal translocation is often clinically silent because:",o:["No genetic material is lost","All genes are deleted","It always causes trisomy","It affects only mitochondria"],a:0,e:"الـ balanced ==لا يُفقد فيه genetic material== فغالبًا silent، لكن قد يفعّل oncogene."}
+{q:"An infant has a high-pitched cat-like cry, microcephaly and intellectual disability. Karyotype shows 46,XY,5p-. The diagnosis is:",o:["Cri du chat syndrome","Down syndrome","Edwards syndrome","Klinefelter syndrome","Patau syndrome"],a:0,t:"C",v:1,k:["cat-like cry","5p-"],w:[0,"trisomy 21","trisomy 18","47,XXY","trisomy 13"],
+ e:"==5p-== = deletion في الـ short arm لـ chromosome 5 = cri du chat."},
+{q:"A newborn with an interstitial deletion of the long arm of chromosome 13 later develops a malignant eye tumor. The tumor is:",o:["Retinoblastoma","Wilms tumor","Burkitt lymphoma","Neuroblastoma","Chronic myeloid leukemia"],a:0,t:"L",v:2,k:["long arm of chromosome 13","eye tumor"],w:[0,"مع deletion في الـ short arm للـ chromosome 11","مع translocation تشمل chromosome 8","لا تربطه المحاضرة بالـ chromosome 13","مع t(9;22)"],
+ e:"الـ deletion في 13q تعني ==loss of the Rb gene==، وهو tumor suppressor gene، فينشأ ==retinoblastoma==."},
+{q:"Deletion of the short arm of chromosome 11 is associated with:",o:["Wilms tumor","Retinoblastoma","Chronic myeloid leukemia","Cri du chat","Burkitt lymphoma"],a:0,t:"L",v:1,w:[0,"مع deletion في 13q","مع t(9;22)","مع deletion في 5p","مع translocation تشمل chromosome 8"],
+ e:"المحاضرة: deletion of short arm of chromosome 11 = ==Wilms tumor==."},
+{q:"A 50-year-old with marked splenomegaly and very high white cell count has the Philadelphia chromosome. This is translocation:",o:["t(9;22)","t(14q;21q)","t(8;14)","5p-","13q-"],a:0,t:"L",v:2,k:["very high white cell count","Philadelphia"],w:[0,"الـ translocation form للـ Down syndrome","يرتبط بالـ Burkitt lymphoma","الـ cri du chat syndrome","يرتبط بالـ retinoblastoma"],
+ e:"==Philadelphia chromosome t(9;22)== = chronic myeloid leukemia."},
+{q:"Fusion of the long arms of two acrocentric chromosomes with loss of the short arms is called:",o:["Robertsonian translocation","Reciprocal translocation","Isochromosome","Ring chromosome","Paracentric inversion"],a:0,t:"D",v:1,w:[0,"تبادل قطع بين chromosomes من دون فقدان مادة","chromosome من ذراعين متشابهين بسبب transverse division","فقدان الطرفين ثم التصاقهما","قطعة مقلوبة في جهة واحدة من الـ centromere"],
+ e:"==Robertsonian== = الـ long arms لـ 2 acrocentric chromosomes تتحد والقصيرة تُفقد."},
+{q:"An inversion that involves the centromere and is more severe is called:",o:["Pericentric inversion","Paracentric inversion","Interstitial deletion","Isochromosome formation","Terminal deletion"],a:0,t:"D",v:1,w:[0,"في جهة واحدة من الـ centromere","فقدان قطعة بين كسرين","نتيجة transverse division","فقدان قطعة من الطرف"],
+ e:"==Pericentric== يشمل الـ centromere وهو أشد. Paracentric في جهة واحدة."},
+{q:"How many Barr bodies are found in the cells of a patient with 47,XXY?",o:["One","None","Two","Three","Four"],a:0,t:"M",v:1,k:["47,XXY"],x:"عدد الـ Barr bodies أقل بواحد من عدد الـ X chromosomes. هنا يوجد 2 X، فيظهر Barr body واحد",
+ e:"عدد Barr bodies = عدد X ناقص 1. لدى الـ 47,XXY يوجد 2 X، فيكون العدد ==1==."},
+{q:"A buccal smear from a phenotypic female shows no Barr bodies. The most likely karyotype is:",o:["45,X","46,XX","47,XXX","47,XXY","46,XX/46,XY"],a:0,t:"M",v:2,k:["phenotypic female","no Barr bodies"],w:[0,"يظهر Barr body واحد","يظهر Barr bodies اثنان","يظهر Barr body واحد، والشكل male","يظهر Barr body في خط الـ XX"],
+ e:"Barr bodies ==صفر== لدى الذكر الـ normal and Turner (45,X)."},
+{q:"The gene responsible for X-chromosome inactivation is:",o:["Xist","Rb","p53","SRY","Fibrillin"],a:0,t:"L",v:1,w:[0,"tumor suppressor gene على chromosome 13","tumor suppressor gene","يحدد الـ testis، ولا يعطل الـ X","يتأثر في الـ Marfan syndrome"],
+ e:"الـ X-inactivation بسبب ==Xist== gene الذي يقوم بالـ methylation."},
+{q:"Transverse instead of longitudinal division of a chromosome produces:",o:["Isochromosome","Ring chromosome","Inversion","Robertsonian translocation","Terminal deletion"],a:0,t:"D",v:1,w:[0,"فقدان الطرفين ثم التصاقهما","قطعة مقلوبة بين كسرين","اتحاد الـ long arms لـ acrocentric chromosomes","كسر واحد مع فقدان الطرف"],
+ e:"==Isochromosome== = chromosome بـ 2 long arms or 2 short arms."},
+{q:"A balanced reciprocal translocation is often clinically silent because:",o:["No genetic material is lost","All genes are deleted","It always produces a trisomy","It affects only the mitochondria","Both chromosomes become inactive"],a:0,t:"M",v:2,w:[0,"لا يُحذف أي gene","العدد يبقى 46","تحدث في الـ nuclear chromosomes","الـ inactivation تخص الـ X chromosome"],
+ e:"الـ balanced ==لا يُفقد فيه genetic material== فغالبًا silent، لكن قد يفعّل oncogene."}
 ]},
 {id:"p4",title:"Chromosomal syndromes",
 body:[
@@ -111,15 +133,25 @@ body:[
 "! Turner = أشيع سبب primary amenorrhea. Klinefelter = سبب شائع للـ male infertility. Edwards = ثاني أشيع trisomy."
 ],
 quiz:[
-{q:"A 16-year-old girl with primary amenorrhea is short, has a webbed neck, widely spaced nipples and a coarctation of the aorta. Ovaries are fibrous streaks. The karyotype is most likely:",o:["45,X","47,XXY","47,XXX","46,XY"],a:0,e:"==Turner syndrome (45,X)==: short stature, webbed neck, streak ovaries, coarctation، وأشيع سبب لـ primary amenorrhea."},
-{q:"A tall 25-year-old man presents with infertility, small firm testes and gynecomastia. Testosterone is low. The karyotype is most likely:",o:["47,XXY","45,X","47,XYY","46,XX"],a:0,e:"==Klinefelter (47,XXY)==: tall stature, atrophic testes, gynecomastia، وسبب شائع للـ male infertility."},
-{q:"The most common cause of Down syndrome is:",o:["Meiotic nondisjunction (about 95%)","Robertsonian translocation","Mosaicism","Paternal deletion"],a:0,e:"Down: ==nondisjunction 95%==, Robertsonian translocation 4%, mosaicism 1%."},
-{q:"A child with Down syndrome has 46 chromosomes. The mechanism is most likely:",o:["Robertsonian translocation","Nondisjunction","Polyploidy","Anaphase lag with monosomy"],a:0,e:"الـ ==Robertsonian translocation== (4%) يعطي Down مع ==46 chromosome==."},
-{q:"The second most common trisomy syndrome is:",o:["Edwards syndrome (trisomy 18)","Patau syndrome (trisomy 13)","Klinefelter syndrome","Cri du chat"],a:0,e:"==Edwards (trisomy 18)== ثاني أشيع trisomy، حوالي 1/8000."},
-{q:"Turner syndrome is often associated with which endocrine disorder?",o:["Autoantibody-mediated hypothyroidism","Hyperparathyroidism","Cushing syndrome","Diabetes insipidus"],a:0,e:"المحاضرة: Turner غالبًا مع ==autoantibody-mediated hypothyroidism==."},
-{q:"In Turner syndrome, gonadotropin levels are:",o:["Increased due to loss of feedback from low estrogen","Decreased","Normal","Absent"],a:0,e:"low estrogen ← لا يوجد negative feedback ← ==high gonadotropins==."},
-{q:"Klinefelter syndrome most often results from nondisjunction during:",o:["Oogenesis (about 60%)","Spermatogenesis only","Mitosis in adult life","Anaphase lag in the zygote only"],a:0,e:"Nondisjunction: ==60% في الـ oogenesis== و40% في الـ spermatogenesis، ويصبح increased مع maternal age."},
-{q:"A tall young man with severe acne has a 47,XYY karyotype. Which is true of this syndrome?",o:["Intellectual disability is uncommon and usually mild","It always causes severe intellectual disability","It causes streak ovaries","It is the most common cause of amenorrhea"],a:0,e:"==XYY==: tall stature, severe acne، ونادرًا mild mental retardation. المحاضرة تربطه بالمجرمين العنيفين، والدراسات الأحدث لم تؤكد هذا الربط."},
-{q:"A woman with 47,XXX karyotype most likely has:",o:["No clinical abnormality or menstrual irregularity","Webbed neck","Gynecomastia","Coarctation of aorta"],a:0,e:"==XXX== غالبًا بدون symptoms، وقد تحدث menstrual irregularity."}
+{q:"A 16-year-old girl with primary amenorrhea is short, has a webbed neck, widely spaced nipples and a coarctation of the aorta. Ovaries are fibrous streaks. The karyotype is most likely:",o:["45,X","47,XXY","47,XXX","46,XY","46,XX"],a:0,t:"C",v:2,k:["primary amenorrhea","webbed neck","coarctation","fibrous streaks"],w:[0,"male phenotype مع gynecomastia","غالبًا بلا علامات واضحة","الـ gonads هنا ovaries، لا testes","karyotype normal، ولا يعطي streak ovaries مع هذه العلامات"],
+ e:"==Turner syndrome (45,X)==: short stature, webbed neck, streak ovaries, coarctation، وأشيع سبب لـ primary amenorrhea."},
+{q:"A tall 25-year-old man presents with infertility, small firm testes and gynecomastia. Testosterone is low. The karyotype is most likely:",o:["47,XXY","45,X","47,XYY","46,XX","45,X/46,XX"],a:0,t:"C",v:2,k:["infertility","gynecomastia","Testosterone is low"],w:[0,"female phenotype قصير القامة","طويل مع severe acne، ولا يسبب عادةً gynecomastia","female normal","mosaic Turner، والشكل female"],
+ e:"==Klinefelter (47,XXY)==: tall stature, atrophic testes, gynecomastia، وسبب شائع للـ male infertility."},
+{q:"The most common cause of Down syndrome is:",o:["Meiotic nondisjunction","Robertsonian translocation","Mosaicism","Paternal deletion","Paracentric inversion"],a:0,t:"D",v:1,w:[0,"نحو 4% من الحالات","نحو 1% من الحالات","ليست من أسباب الـ Down syndrome","ليست من أسباب الـ Down syndrome"],
+ e:"Down: ==nondisjunction 95%==, Robertsonian translocation 4%, mosaicism 1%."},
+{q:"A child with Down syndrome has 46 chromosomes. The mechanism is most likely:",o:["Robertsonian translocation","Meiotic nondisjunction","Triploidy","Monosomy","Ring chromosome"],a:0,t:"M",v:2,k:["46 chromosomes"],w:[0,"يعطي 47 chromosomes","تعطي 69 chromosomes","تعطي 45 chromosomes","يعني فقدان الطرفين، لا نسخة إضافية من chromosome 21"],
+ e:"الـ ==Robertsonian translocation== (4%) يعطي Down مع ==46 chromosome==."},
+{q:"The second most common trisomy syndrome is:",o:["Edwards syndrome","Patau syndrome","Klinefelter syndrome","Cri du chat","Turner syndrome"],a:0,t:"D",v:1,w:[0,"أقل شيوعًا، نحو 1/15000","يخص الـ sex chromosomes","deletion، وليست trisomy","monosomy، وليست trisomy"],
+ e:"==Edwards (trisomy 18)== ثاني أشيع trisomy، حوالي 1/8000."},
+{q:"Turner syndrome is often associated with which endocrine disorder?",o:["Hypothyroidism","Hyperparathyroidism","Hyperthyroidism","Diabetes insipidus","Adrenal insufficiency"],a:0,t:"D",v:1,x:"المحاضرة تذكر ارتباط الـ Turner syndrome بـ autoantibody-mediated hypothyroidism فقط",
+ e:"المحاضرة: Turner غالبًا مع ==autoantibody-mediated hypothyroidism==."},
+{q:"In Turner syndrome, gonadotropin levels are:",o:["Increased by loss of feedback","Decreased by high estrogen","Normal, as in other girls","Decreased by pituitary failure","Increased by high testosterone"],a:0,t:"M",v:2,w:[0,"الـ estrogen منخفض، لأن الـ ovaries fibrous streaks","الـ hypogonadism يغيّر الـ gonadotropins","الـ pituitary سليمة، والمشكلة في الـ ovaries","لا يوجد مصدر زائد للـ testosterone"],
+ e:"low estrogen ← لا يوجد negative feedback ← ==high gonadotropins==."},
+{q:"Klinefelter syndrome most often results from nondisjunction during:",o:["Oogenesis","Spermatogenesis","Early embryonic mitosis","Fertilization","Late fetal life"],a:0,t:"D",v:2,w:[0,"نحو 40% من الحالات","تسبب mosaicism","ليست مرحلة الـ meiotic nondisjunction","الخلل يحدث قبل ذلك في الـ meiosis"],
+ e:"Nondisjunction: ==60% في الـ oogenesis== و40% في الـ spermatogenesis، ويصبح increased مع maternal age."},
+{q:"A tall young man with severe acne has a 47,XYY karyotype. Which is true of this syndrome?",o:["Mild intellectual disability is rare","Severe intellectual disability is usual","Streak ovaries are found","Primary amenorrhea is common","Atrophic testes with gynecomastia"],a:0,t:"D",v:2,w:[0,"المحاضرة تذكر أنه نادر وخفيف","صفة الـ Turner syndrome","صفة الـ Turner syndrome","صفة الـ Klinefelter syndrome"],
+ e:"==XYY==: tall stature, severe acne، ونادرًا mild mental retardation. المحاضرة تربطه بالمجرمين العنيفين، والدراسات الأحدث لم تؤكد هذا الربط."},
+{q:"A woman with 47,XXX karyotype most likely has:",o:["Menstrual irregularity","Webbed neck","Gynecomastia","Coarctation of aorta","Streak ovaries"],a:0,t:"D",v:1,w:[0,"صفة الـ Turner syndrome","صفة الـ Klinefelter syndrome","صفة الـ Turner syndrome","صفة الـ Turner syndrome"],
+ e:"الـ 47,XXX غالبًا ==بلا clinical abnormality==، وقد تظهر معه ==menstrual irregularities==."}
 ]}
 ]});

@@ -17,12 +17,18 @@ body:[
 "! الـ esophageal varices هي الأخطر في الـ portal hypertension. الـ superficial varicose veins نادرًا ما تسبب emboli."
 ],
 quiz:[
-{q:"A 50-year-old alcoholic with cirrhosis vomits large amounts of fresh blood and becomes hypotensive. The most likely source is:",o:["Ruptured esophageal varices","Hemorrhoids","Caput medusae","Varicose veins of the leg"],a:0,e:"Portal hypertension ← ==esophageal varices== تنفجر وتسبب fatal hemorrhage."},
-{q:"A 40-year-old hairdresser who stands all day has dilated tortuous superficial leg veins. Which complication is very rare?",o:["Pulmonary embolism","Edema","Local stasis","Thrombosis"],a:0,e:"الـ varicose veins superficial، ولهذا ==الـ embolism نادر جدًا==."},
-{q:"Dilated periumbilical veins on the abdominal wall of a cirrhotic patient are called:",o:["Caput medusae","Hemorrhoids","Varicocele","Esophageal varices"],a:0,e:"الـ veins حول الـ umbilicus في الـ portal hypertension = ==caput medusae==."},
-{q:"The higher incidence of varicose veins in women is explained mainly by:",o:["Pregnancy","Smoking","Hypertension","Diabetes"],a:0,e:"==الـ pregnancy== يفسر نسبتها الأعلى لدى النساء."},
-{q:"A child with otitis media develops headache and papilledema due to thrombosis of the:",o:["Dural venous sinuses","Portal vein","Deep leg veins","Periprostatic plexus"],a:0,e:"==Dural sinuses== تتخثر مع bacterial meningitis and otitis media."},
-{q:"The most common site of venous thrombosis is:",o:["Deep veins of the leg","Superficial arm veins","Portal vein","Renal vein"],a:0,e:"==Deep veins of the leg== أشيع مكان."}
+{q:"A 50-year-old alcoholic with cirrhosis vomits large amounts of fresh blood and becomes hypotensive. The most likely source is:",o:["Ruptured esophageal varices","Bleeding hemorrhoids","Caput medusae","Varicose veins of the leg","Ruptured hepatic artery"],a:0,t:"C",v:2,k:["cirrhosis","vomits large amounts of fresh blood"],w:[0,"تنزف من الـ rectum","dilated veins حول الـ umbilicus","لا علاقة لها بـ upper gastrointestinal hemorrhage","ليست من الـ porto-systemic shunts"],
+ e:"Portal hypertension ← ==esophageal varices== تنفجر وتسبب fatal hemorrhage."},
+{q:"A 40-year-old hairdresser who stands all day has dilated tortuous superficial leg veins. Which complication is very rare?",o:["Pulmonary embolism","Edema","Local stasis","Thrombosis","Skin ulcers"],a:0,t:"M",v:2,k:["stands all day","superficial leg veins"],x:"هذه نتائج متوقعة للـ stasis. الـ embolism نادر جدًا، لأن الـ veins هنا superficial",
+ e:"الـ varicose veins superficial، ولهذا ==الـ embolism نادر جدًا==."},
+{q:"Dilated periumbilical veins on the abdominal wall of a cirrhotic patient are called:",o:["Caput medusae","Hemorrhoids","Varicocele","Esophageal varices","Dural sinuses"],a:0,t:"D",v:1,w:[0,"في الـ rectum","dilated veins حول الـ testis","في الـ gastroesophageal junction","داخل الـ skull"],
+ e:"الـ veins حول الـ umbilicus في الـ portal hypertension = ==caput medusae==."},
+{q:"The higher incidence of varicose veins in women is explained mainly by:",o:["Pregnancy","Smoking","Hypertension","Diabetes","Older age"],a:0,t:"D",v:1,w:[0,"لا تذكره المحاضرة سببًا للـ varicose veins","لا تذكره المحاضرة سببًا لها","لا تذكره المحاضرة سببًا لها","predisposing factor للجنسين، ولا يفسر الفرق"],
+ e:"==الـ pregnancy== يفسر نسبتها الأعلى لدى النساء."},
+{q:"A child with otitis media develops headache and papilledema due to thrombosis of the:",o:["Dural sinuses","Portal vein","Deep leg veins","Periprostatic plexus","Popliteal vein"],a:0,t:"C",v:2,k:["otitis media","headache and papilledema"],w:[0,"تتخثر مع intra-abdominal sepsis","تتخثر مع immobilization","يتخثر عند الرجال في الـ pelvis","من الـ leg veins، ولا تسبب headache"],
+ e:"==Dural sinuses== تتخثر مع bacterial meningitis and otitis media."},
+{q:"The most common site of venous thrombosis is:",o:["Deep leg veins","Superficial arm veins","Portal vein","Renal vein","Dural sinuses"],a:0,t:"D",v:1,x:"قد يحدث الـ thrombosis في أماكن متعددة، لكن المحاضرة تذكر أن الـ deep veins of the leg هي الأشيع",
+ e:"==Deep veins of the leg== أشيع مكان."}
 ]},
 {id:"p2",title:"Lymphatic diseases",
 body:[
@@ -38,11 +44,16 @@ body:[
 "! Lymphangitis = strep + red streaks. Peau d'orange = lymphedema فوق breast cancer."
 ],
 quiz:[
-{q:"A man with an infected cut on his hand develops painful red streaks extending up the forearm and tender axillary lymph nodes. The most likely organism is:",o:["Group A β-hemolytic streptococcus","Staphylococcus epidermidis","Mycobacterium tuberculosis","Candida"],a:0,e:"==Lymphangitis==: painful red streaks، وأشيع سبب ==Group A β-hemolytic strep==."},
-{q:"A woman with breast carcinoma has thickened skin with prominent pores over the tumor, resembling orange peel. This is due to:",o:["Lymphedema from lymphatic obstruction","Hemangioma","Inflammation by strep","Varicose veins"],a:0,e:"==Peau d'orange== من ==lymphedema== and lymphatic obstruction فوق breast cancer."},
-{q:"A woman develops a swollen arm after radical mastectomy with axillary node dissection. The edema is:",o:["Obstructive lymphedema","Cardiac edema","Renal edema","Angioedema"],a:0,e:"surgical removal للـ nodes من أسباب ==obstructive lymphedema==."},
-{q:"Milky fluid accumulating in the pleural cavity due to rupture of dilated lymphatics is called:",o:["Chylothorax","Hemothorax","Hydrothorax","Pyothorax"],a:0,e:"Rupture في الـ lymphatic vessels: ==chylothorax==, chylous ascites, chylopericardium."},
-{q:"A man from an endemic tropical area has massive swelling of the leg due to parasitic obstruction of lymphatics. The cause is:",o:["Filariasis","Schistosomiasis","Hydatid disease","Malaria"],a:0,e:"==Filariasis== من أسباب الـ lymphedema."}
+{q:"A man with an infected cut on his hand develops painful red streaks extending up the forearm and tender axillary lymph nodes. The most likely organism is:",o:["Group A streptococcus","Staphylococcus epidermidis","Mycobacterium tuberculosis","Candida","Human papillomavirus"],a:0,t:"C",v:2,k:["painful red streaks","axillary lymph nodes"],w:[0,"ليست السبب المذكور في المحاضرة","يسبب granuloma مزمنًا، لا red streaks حادة","من الـ fungi، ولا تسبب lymphangitis حادة هنا","يسبب warts"],
+ e:"==Lymphangitis==: painful red streaks، وأشيع سبب ==Group A β-hemolytic strep==."},
+{q:"A woman with breast carcinoma has thickened skin with prominent pores over the tumor, resembling orange peel. This is due to:",o:["Lymphatic obstruction","A benign hemangioma","Streptococcal infection","Dilated superficial veins","Skin necrosis"],a:0,t:"M",v:2,k:["breast carcinoma","orange peel"],w:[0,"vascular lesion حمراء، لا تعطي هذا الشكل","تعطي red streaks وألمًا","تعطي veins ظاهرة، لا prominent pores","تعطي ulcer، لا thickened skin"],
+ e:"==Peau d'orange== من ==lymphedema== and lymphatic obstruction فوق breast cancer."},
+{q:"A woman develops a swollen arm after radical mastectomy with axillary node dissection. The edema is:",o:["Obstructive lymphedema","Cardiac edema","Renal edema","Angioedema","Inflammatory edema"],a:0,t:"M",v:2,k:["radical mastectomy","axillary node dissection"],w:[0,"يصيب الطرفين السفليين","يصيب الـ eyelids","سببه allergy","سببه زيادة الـ permeability مع redness and heat"],
+ e:"surgical removal للـ nodes من أسباب ==obstructive lymphedema==."},
+{q:"Milky fluid accumulating in the pleural cavity due to rupture of dilated lymphatics is called:",o:["Chylothorax","Hemothorax","Hydrothorax","Pyothorax","Chylous ascites"],a:0,t:"D",v:1,k:["Milky fluid"],w:[0,"فيه blood","transudate صافٍ","فيه pus","السائل نفسه، لكنه في الـ abdomen"],
+ e:"Rupture في الـ lymphatic vessels: ==chylothorax==, chylous ascites, chylopericardium."},
+{q:"A man from an endemic tropical area has massive swelling of the leg due to parasitic obstruction of lymphatics. The cause is:",o:["Filariasis","Schistosomiasis","Hydatid disease","Malaria","Tuberculosis"],a:0,t:"D",v:1,k:["tropical","parasitic obstruction of lymphatics"],w:[0,"يصيب الـ urinary bladder والـ liver","يكوّن cyst في الـ liver","يصيب الـ red cells","bacterial infection، وليس parasite"],
+ e:"==Filariasis== من أسباب الـ lymphedema."}
 ]},
 {id:"p3",title:"Vascular tumors",
 body:[
@@ -68,15 +79,24 @@ body:[
 "! Glomus = painful blue nodule في الـ finger. Strawberry يختفي من تلقاء نفسه. Kaposi = HHV-8. Liver angiosarcoma = PVC, arsenic and thorotrast."
 ],
 quiz:[
-{q:"A newborn girl has a bright red raised lesion on the face that grows rapidly for several months. The parents ask about prognosis. The most likely course is:",o:["Fading by age 1 to 3, then regression in most","Malignant transformation","Metastasis to lungs","Permanent growth requiring amputation"],a:0,e:"==Juvenile (strawberry) hemangioma== يكبر خلال أشهر، يبهت بعمر 1–3، ويختفي في أغلب الحالات."},
-{q:"A woman has an exquisitely painful small bluish nodule under her fingernail, worse with cold. The tumor is a:",o:["Glomus tumor","Kaposi sarcoma","Pyogenic granuloma","Angiosarcoma"],a:0,e:"==Glomus tumor==: very painful blue nodule قرب طرف الـ finger."},
-{q:"A 70-year-old man of Mediterranean origin, HIV negative, has slowly growing purple plaques on the distal lower legs. Biopsy shows spindle cells with slit-like vascular spaces. The diagnosis is:",o:["Classic Kaposi sarcoma","AIDS-associated Kaposi sarcoma","Angiosarcoma","Cavernous hemangioma"],a:0,e:"==Classic KS==: رجال كبار السن، بدون HIV، بقع في أسفل الـ legs."},
-{q:"95% of Kaposi sarcoma lesions are caused by:",o:["Human herpesvirus 8","EBV","HPV 16","HTLV-1"],a:0,e:"==HHV-8== بـ 95% من Kaposi lesions."},
-{q:"A worker exposed to polyvinyl chloride develops a malignant liver tumor of endothelial origin. This is:",o:["Hepatic angiosarcoma","Cavernous hemangioma","Hepatocellular adenoma","Cholangiocarcinoma"],a:0,e:"==Hepatic angiosarcoma== مرتبط بـ ==PVC, arsenic, thorotrast==."},
-{q:"Years after radical mastectomy, a woman with chronic arm lymphedema develops a malignant vascular tumor of that arm. This is:",o:["Angiosarcoma (lymphangiosarcoma)","Kaposi sarcoma","Glomus tumor","Cystic hygroma"],a:0,e:"==Angiosarcoma== مع lymphedema في الـ arm بعد radical mastectomy."},
-{q:"A large cystic mass in the neck of an infant composed of dilated lymphatic spaces without red cells is a:",o:["Cystic hygroma (cavernous lymphangioma)","Capillary hemangioma","Kaposi sarcoma","Branchial cyst only"],a:0,e:"==Cavernous lymphangioma (cystic hygroma)== في الـ neck or axilla لدى الأطفال، channels بدون RBCs."},
-{q:"Kaposi sarcoma is classified biologically as:",o:["Intermediate (locally aggressive, rarely metastasizing)","Benign","Fully malignant always","Hamartoma"],a:0,e:"Kaposi and hemangioendothelioma ==intermediate grade==."},
-{q:"African endemic Kaposi sarcoma in children typically presents with:",o:["Lymphadenopathy with sparse skin lesions","Lesions only on the distal lower legs in elderly men","No relation to HHV-8","Benign course always"],a:0,e:"==African KS==: أطفال جنوب أفريقيا, lymphadenopathy, minimal skin lesions, aggressive."}
+{q:"A newborn girl has a bright red raised lesion on the face that grows rapidly for several months. The parents ask about prognosis. The most likely course is:",o:["It fades and then regresses","It becomes malignant","It spreads to the lungs","It keeps growing for life","It ruptures and causes shock"],a:0,t:"C",v:2,k:["newborn","bright red raised lesion"],w:[0,"هو benign ولا يتحول","لا يعطي metastases","النمو السريع يستمر أشهرًا فقط","لا تذكره المحاضرة لهذا النوع في الـ skin"],
+ e:"الـ ==juvenile (strawberry) hemangioma== يكبر خلال أشهر، ثم ==يبهت بعمر 1 إلى 3 سنوات==، ويختفي في أغلب الحالات."},
+{q:"A woman has an exquisitely painful small bluish nodule under her fingernail, worse with cold. The tumor is a:",o:["Glomus tumor","Kaposi sarcoma","Pyogenic granuloma","Angiosarcoma","Cystic hygroma"],a:0,t:"C",v:1,k:["painful","bluish nodule","fingernail"],w:[0,"purple plaques غير مؤلمة بهذا الشكل","lesion حمراء تنزف بسهولة","malignant في الـ skin والـ breast والـ liver","في الـ neck عند الأطفال"],
+ e:"==Glomus tumor==: very painful blue nodule قرب طرف الـ finger."},
+{q:"A 70-year-old man of Mediterranean origin, HIV negative, has slowly growing purple plaques on the distal lower legs. Biopsy shows spindle cells with slit-like vascular spaces. The diagnosis is:",o:["Classic Kaposi sarcoma","Epidemic Kaposi sarcoma","Angiosarcoma","Cavernous hemangioma","Transplant-associated Kaposi sarcoma"],a:0,t:"C",v:2,k:["HIV negative","distal lower legs","70-year-old"],w:[0,"يرتبط بالـ AIDS، والمريض هنا HIV negative","malignant مع atypia واضح","vessels واسعة بلا spindle cells","يحدث مع long-term immunosuppression"],
+ e:"==Classic KS==: رجال كبار السن، بدون HIV، بقع في أسفل الـ legs."},
+{q:"95% of Kaposi sarcoma lesions are caused by:",o:["Human herpesvirus 8","EBV","HPV 16","HTLV-1","Human immunodeficiency virus"],a:0,t:"L",v:1,w:[0,"يرتبط بالـ Burkitt lymphoma","يرتبط بالـ cervical carcinoma","يرتبط بالـ T-cell leukemia","يضعف المناعة، لكن السبب المباشر هو HHV-8"],
+ e:"==HHV-8== بـ 95% من Kaposi lesions."},
+{q:"A worker exposed to polyvinyl chloride develops a malignant liver tumor of endothelial origin. This is:",o:["Hepatic angiosarcoma","Hepatic hemangioma","Hepatocellular adenoma","Hepatocellular carcinoma","Kaposi sarcoma"],a:0,t:"C",v:1,k:["polyvinyl chloride","endothelial origin"],w:[0,"benign","benign من الـ hepatocytes","malignant من الـ hepatocytes","يرتبط بـ HHV-8، لا بالـ PVC"],
+ e:"==Hepatic angiosarcoma== مرتبط بـ ==PVC, arsenic, thorotrast==."},
+{q:"Years after radical mastectomy, a woman with chronic arm lymphedema develops a malignant vascular tumor of that arm. This is:",o:["Lymphangiosarcoma","Kaposi sarcoma","Glomus tumor","Cystic hygroma","Capillary lymphangioma"],a:0,t:"C",v:2,k:["radical mastectomy","chronic arm lymphedema","malignant vascular"],w:[0,"يرتبط بـ HHV-8","benign في الأصابع","benign عند الأطفال","benign lesion صغيرة"],
+ e:"الـ ==angiosarcoma (lymphangiosarcoma)== قد ينشأ في الـ arm بعد سنوات من ==lymphedema== الذي يتبع radical mastectomy."},
+{q:"A large cystic mass in the neck of an infant composed of dilated lymphatic spaces without red cells is a:",o:["Cavernous lymphangioma","Capillary hemangioma","Kaposi sarcoma","Glomus tumor","Cavernous hemangioma"],a:0,t:"G",v:2,k:["neck of an infant","without red cells"],w:[0,"vessels صغيرة وفيها RBCs","spindle cells وslits فيها RBCs","nodule مؤلم في الأصابع","vessels واسعة مليئة بالـ RBCs"],
+ e:"==Cavernous lymphangioma (cystic hygroma)== في الـ neck or axilla لدى الأطفال، channels بدون RBCs."},
+{q:"Kaposi sarcoma is classified biologically as:",o:["Intermediate","Benign","Highly malignant","Tumor-like, not neoplastic","Benign with malignant change"],a:0,t:"D",v:2,w:[0,"مثل الـ hemangioma والـ glomus tumor","مثل الـ angiosarcoma","المحاضرة تضعه ضمن الـ tumors","لا تصنفه المحاضرة كذلك"],
+ e:"Kaposi and hemangioendothelioma ==intermediate grade==."},
+{q:"African endemic Kaposi sarcoma in children typically presents with:",o:["Enlarged lymph nodes","Plaques on the legs","A mass in the liver","A nodule under the nail","Vomiting of blood"],a:0,t:"C",v:2,k:["African endemic","children"],w:[0,"صفة الـ classic form عند كبار السن","صفة الـ hepatic angiosarcoma","صفة الـ glomus tumor","صفة الـ esophageal varices"],
+ e:"الـ ==lymphadenopathic (African) KS== يصيب الأطفال في جنوب أفريقيا، يظهر بـ ==lymphadenopathy==، والـ skin lesions قليلة، وهو aggressive."}
 ]},
 {id:"p4",title:"Heart failure",
 body:[
@@ -98,15 +118,25 @@ body:[
 "=> Left HF = lung (edema, heart failure cells). Right HF = liver, spleen and legs."
 ],
 quiz:[
-{q:"A 70-year-old woman with long-standing hypertension has exertional dyspnea. Echocardiography shows a thick, stiff left ventricle with normal ejection fraction. This is:",o:["Diastolic heart failure","Systolic heart failure","Right-sided heart failure from cor pulmonale","High-output failure"],a:0,e:"==Diastolic failure==: العمر >65، أكثر لدى النساء، أشيع سبب hypertension، والـ output normal عند الراحة."},
-{q:"The most common cause of right-sided heart failure is:",o:["Left-sided heart failure","Chronic lung disease","Pulmonary embolism","Tricuspid stenosis"],a:0,e:"==أشيع سبب right HF هو left HF==."},
-{q:"A heavy smoker with severe COPD develops ankle edema, hepatomegaly and raised jugular venous pressure with a normal left ventricle. This is:",o:["Cor pulmonale (pure right-sided failure)","Left-sided failure","Constrictive pericarditis","Aortic stenosis"],a:0,e:"Right HF من chronic lung disease = ==cor pulmonale==."},
-{q:"The hallmark of right-sided heart failure in an ambulatory patient is:",o:["Pitting edema of the ankles and pretibial region","Pulmonary edema","Heart failure cells in lungs","Frothy sputum"],a:0,e:"==Pedal and pretibial edema== = hallmark of right HF."},
-{q:"A patient with severe anemia develops heart failure despite normal myocardium. This is an example of:",o:["High-output failure","Diastolic failure","Cor pulmonale","Pericardial disease"],a:0,e:"==Anemia== (decreased O2 transport) and hyperthyroidism = high-output failure."},
-{q:"Lung findings in acute left-sided heart failure progress from:",o:["Interstitial edema to alveolar septal widening to alveolar flooding","Fibrosis to edema to congestion","Hemosiderin to edema to emphysema","Granulomas to edema"],a:0,e:"التسلسل: ==perivascular/interstitial edema ← widening للـ septa ← fluids في الـ alveoli==."},
-{q:"In right-sided heart failure, the spleen typically:",o:["Enlarges due to congestion (300 to 500 g)","Atrophies","Becomes infarcted always","Is unaffected"],a:0,e:"Portal hypertension → ==congestive splenomegaly== 300–500 g."},
-{q:"In a bedridden patient with right-sided heart failure, edema is most prominent in the:",o:["Presacral region","Eyelids","Palms","Scalp"],a:0,e:"لدى المستلقين يغلب الـ ==presacral edema==."},
-{q:"Diastolic dysfunction may result from all EXCEPT:",o:["Severe anemia","Massive left ventricular hypertrophy","Cardiac amyloidosis","Constrictive pericarditis"],a:0,e:"Diastolic: severe LVH, fibrosis, ==amyloid==, constrictive pericarditis. الـ anemia = high-output."},
-{q:"Left atrial dilation in left-sided heart failure increases the risk of:",o:["Thrombus formation in the atrium","Pulmonary hypoplasia","Hemorrhoids","Glomus tumor"],a:0,e:"الـ dilated left atrium يسبب ==stasis and thrombus risk==."}
+{q:"A 70-year-old woman with long-standing hypertension has exertional dyspnea. Echocardiography shows a thick, stiff left ventricle with normal ejection fraction. This is:",o:["Diastolic heart failure","Systolic heart failure","Right-sided heart failure","High-output failure","Cor pulmonale"],a:0,t:"C",v:2,k:["thick, stiff left ventricle","normal ejection fraction","hypertension"],w:[0,"الـ ejection fraction فيه منخفضة","يعطي ankle edema وhepatomegaly","سببه anemia أو hyperthyroidism","يصيب الـ right ventricle مع lung disease"],
+ e:"==Diastolic failure==: العمر >65، أكثر لدى النساء، أشيع سبب hypertension، والـ output normal عند الراحة."},
+{q:"The most common cause of right-sided heart failure is:",o:["Left-sided heart failure","Chronic lung disease","Pulmonary embolism","Tricuspid stenosis","Constrictive pericarditis"],a:0,t:"D",v:1,w:[0,"يسبب pure right-sided failure، وهو أقل شيوعًا","سبب أقل شيوعًا","سبب أقل شيوعًا","تسبب diastolic dysfunction"],
+ e:"==أشيع سبب right HF هو left HF==."},
+{q:"A heavy smoker with severe COPD develops ankle edema, hepatomegaly and raised jugular venous pressure with a normal left ventricle. This is:",o:["Cor pulmonale","Diastolic heart failure","Constrictive pericarditis","Aortic stenosis","High-output failure"],a:0,t:"C",v:2,k:["severe COPD","ankle edema","normal left ventricle"],w:[0,"يصيب الـ left ventricle، وهو هنا normal","لا يرتبط بالـ COPD","يصيب الـ left ventricle","سببه anemia أو hyperthyroidism"],
+ e:"الـ right-sided failure الناتج من ==chronic lung disease== يسمى ==cor pulmonale==."},
+{q:"The hallmark of right-sided heart failure in an ambulatory patient is:",o:["Edema of the ankles","Edema of the lungs","Heart failure cells","Frothy sputum","Edema of the eyelids"],a:0,t:"D",v:1,w:[0,"علامة الـ left-sided failure","علامة الـ left-sided failure في الـ alveoli","علامة الـ pulmonary edema","علامة الـ renal edema"],
+ e:"==Pedal and pretibial edema== = hallmark of right HF."},
+{q:"A patient with severe anemia develops heart failure despite normal myocardium. This is an example of:",o:["High-output failure","Diastolic failure","Cor pulmonale","Pericardial disease","Systolic pump failure"],a:0,t:"C",v:2,k:["severe anemia","normal myocardium"],w:[0,"الـ ventricle فيه stiff","سببه lung disease","يمنع توسع الـ heart","يحتاج إلى ضعف في الـ myocardium"],
+ e:"==Anemia== (decreased O2 transport) and hyperthyroidism = high-output failure."},
+{q:"Which sequence shows the lung changes of acute left-sided heart failure from mildest to most severe?",o:["Interstitial edema, wide septa, alveolar edema","Alveolar edema, interstitial edema, wide septa","Wide septa, alveolar edema, interstitial edema","Heart failure cells, fibrosis, alveolar edema","Alveolar edema, wide septa, interstitial edema"],a:0,t:"M",v:2,x:"الـ fluid يخرج أولًا حول الـ vessels في الـ interstitium، ثم توسّع الـ septa، ولا يدخل الـ alveoli إلا في النهاية. أما الـ heart failure cells فتظهر في الـ chronic failure",
+ e:"التسلسل: ==perivascular and interstitial edema== ثم ==widening of the alveolar septa== ثم ==fluid in the alveolar spaces==."},
+{q:"In right-sided heart failure, the spleen typically:",o:["Enlarges from congestion","Shrinks from ischemia","Always becomes infarcted","Keeps its normal weight","Fills with amyloid"],a:0,t:"G",v:1,w:[0,"الـ blood يتجمع فيه، فيكبر","الـ infarction يحتاج إلى arterial occlusion","الوزن الـ normal أقل من 150 g، وهنا يزيد","لا علاقة للـ amyloid بالـ congestion"],
+ e:"الـ portal hypertension تسبب ==congestive splenomegaly==، ويصل الوزن إلى ==300 إلى 500 g==."},
+{q:"In a bedridden patient with right-sided heart failure, edema is most prominent in the:",o:["Sacrum","Eyelids","Ankles","Scalp","Hands"],a:0,t:"M",v:1,k:["bedridden"],w:[0,"مكان الـ renal edema","المكان الشائع عند من يمشي، لا عند المستلقي","ليس أدنى نقطة عند الاستلقاء","ليست أدنى نقطة عند الاستلقاء"],
+ e:"لدى المستلقين يغلب الـ ==presacral edema==."},
+{q:"Diastolic dysfunction may result from all of the following EXCEPT:",o:["Severe anemia","Left ventricular hypertrophy","Amyloid deposition","Constrictive pericarditis","Myocardial fibrosis"],a:0,t:"X",v:2,x:"هذه تجعل الـ ventricle stiff فلا يمتلئ جيدًا. الـ anemia تسبب high-output failure",
+ e:"Diastolic: severe LVH, fibrosis, ==amyloid==, constrictive pericarditis. الـ anemia = high-output."},
+{q:"Left atrial dilation in left-sided heart failure increases the risk of:",o:["Thrombus formation","Plaque rupture","Berry aneurysm","Pulmonary fibrosis","Aortic dissection"],a:0,t:"M",v:2,k:["Left atrial dilation"],w:[0,"يحدث في الـ coronary arteries","سببه congenital defect في الـ media","لا ينتج من dilated atrium","يبدأ بـ tear في الـ aorta"],
+ e:"الـ dilated left atrium يسبب ==stasis and thrombus risk==."}
 ]}
 ]});

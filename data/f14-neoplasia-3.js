@@ -22,15 +22,24 @@ body:[
 "=> Familial retinoblastoma = AD inheritance + osteosarcoma risk."
 ],
 quiz:[
-{q:"A 2-year-old with a white pupillary reflex has bilateral retinoblastoma. His father had the same tumor as a child. Which statement is correct?",o:["He inherited one defective RB allele and the second was lost by somatic mutation","Both alleles were inherited defective","Only one hit is required","It is caused by p53 gain of function"],a:0,e:"Familial: ورث ==نسخة معطلة== والثانية تعطلت somatic = two-hit hypothesis."},
-{q:"A survivor of familial retinoblastoma is at greatly increased risk of later developing:",o:["Osteosarcoma","Seminoma","Hepatocellular carcinoma","Melanoma"],a:0,e:"مرضى familial retinoblastoma لديهم high risk لـ ==osteosarcoma== and soft tissue sarcomas."},
-{q:"In its active hypophosphorylated form, RB prevents cell cycle progression by binding to:",o:["E2F transcription factors","Cyclin D","p53","MDM2"],a:0,e:"الـ active RB ==hypophosphorylated== يمسك ==E2F== فيوقف الـ cell في الـ G1."},
-{q:"The most commonly mutated gene in human cancer is:",o:["TP53","RB","APC","RAS"],a:0,e:"==TP53== أشيع mutated gene، و>70% من الـ cancers فيها p53 defect."},
-{q:"After DNA damage that cannot be repaired, normal p53 induces:",o:["Senescence or apoptosis","Uncontrolled proliferation","Telomerase activation","E2F release"],a:0,e:"إذا لم يُصلَح الـ damage، فإن p53 يحفز ==senescence or apoptosis==."},
-{q:"High-risk HPV inactivates RB through which viral protein?",o:["E7","E6 only","LMP-1","Tax"],a:0,e:"المحاضرة: HPV يرمّز proteins مثل ==E7== ترتبط بالـ RB وتعطله."},
-{q:"Inactivation of RB by phosphorylation is carried out by:",o:["Cyclin D-CDK4/6 complexes","p53","TGF-β","APC"],a:0,e:"Growth factors ← cyclin D ← ==cyclin D-CDK4/6== ← phosphorylation للـ RB."},
-{q:"The familial form of retinoblastoma follows which inheritance pattern?",o:["Autosomal dominant","Autosomal recessive","X-linked recessive","Mitochondrial"],a:0,e:"المحاضرة: familial transmission follows ==autosomal dominant== pattern."},
-{q:"Which stimulus does NOT typically activate p53?",o:["Normal controlled growth factor signaling","DNA damage","Anoxia","Unbridled MYC or RAS activity"],a:0,e:"الـ p53 يتفعل بالـ stress: ==anoxia, excess stimulation, DNA damage==."}
+{q:"A 2-year-old boy has retinoblastoma in both eyes, and his father had the same tumor as a child. What happened to his two RB alleles?",o:["One was inherited defective, the other was lost later","Both were inherited in a defective form","Both were lost by somatic mutation","One was inherited defective, the other still works","Both are normal, but p53 is mutated"],a:0,t:"M",v:3,k:["both eyes","his father had the same tumor"],w:[0,"الأب يعطي نسخة واحدة معطلة فقط","هذا ما يحدث في الـ sporadic cases","يحتاج الـ tumor إلى فقدان النسختين","الـ retinoblastoma ينتج من الـ RB، لا من الـ p53"],
+ e:"الحالة familial: ورث الطفل ==نسخة معطلة== في الـ germ line، ثم فُقدت النسخة الثانية بـ ==somatic mutation== في الـ retina. هذه هي الـ ==two-hit hypothesis==."},
+{q:"A survivor of familial retinoblastoma is at greatly increased risk of later developing:",o:["Osteosarcoma","Seminoma","Hepatocellular carcinoma","Melanoma","Neuroblastoma"],a:0,t:"C",v:1,k:["familial retinoblastoma"],x:"المحاضرة تذكر osteosarcoma وبعض الـ soft tissue sarcomas مع familial retinoblastoma، ولا تذكر هذه الـ tumors",
+ e:"مرضى familial retinoblastoma لديهم high risk لـ ==osteosarcoma== and soft tissue sarcomas."},
+{q:"In its active hypophosphorylated form, RB prevents cell cycle progression by binding to:",o:["E2F factors","Cyclin D","p53","CDK4","Cyclin E"],a:0,t:"L",v:2,w:[0,"يفعّل CDK4/6 فيعطل الـ RB","tumor suppressor آخر، ولا يرتبط بالـ RB لهذا الغرض","enzyme يضيف phosphate إلى الـ RB فيعطله","ينتج بعد خروج الـ E2F، والـ RB يمنع تصنيعه"],
+ e:"الـ active RB ==hypophosphorylated== يمسك ==E2F== فيوقف الـ cell في الـ G1."},
+{q:"The most commonly mutated gene in human cancer is:",o:["TP53","RB","APC","BCL2","ERBB2"],a:0,t:"L",v:1,w:[0,"أول tumor suppressor gene اكتُشف، وليس الأكثر mutation","mutated في الـ colon cancers أساسًا","يزيد في الـ follicular lymphoma","amplified في 25% إلى 30% من الـ breast cancers"],
+ e:"==TP53== أشيع mutated gene، و>70% من الـ cancers فيها p53 defect."},
+{q:"After DNA damage that cannot be repaired, normal p53 induces:",o:["Senescence or apoptosis","Uncontrolled proliferation","Activation of telomerase","Release of E2F","Activation of cyclin D"],a:0,t:"M",v:1,w:[0,"هذا ما يحدث عند فقدان الـ p53","تساعد الـ tumor cells على الانقسام بلا حد","يدفع الـ cell إلى الـ S phase","يدفع الـ cell إلى الـ S phase"],
+ e:"إذا لم يُصلَح الـ damage، فإن p53 يحفز ==senescence or apoptosis==."},
+{q:"High-risk HPV inactivates RB through which viral protein?",o:["E7","LMP-1","EBNA-2","p24","HER2"],a:0,t:"L",v:2,w:[0,"gene في الـ EBV","gene في الـ EBV","capsid protein في الـ HIV","growth factor receptor في الـ breast cancer"],
+ e:"المحاضرة: HPV يرمّز proteins مثل ==E7== ترتبط بالـ RB وتعطله."},
+{q:"Inactivation of RB by phosphorylation is carried out by:",o:["Cyclin D-CDK4/6","p53","TGF-β","CDK inhibitors","E2F"],a:0,t:"L",v:2,w:[0,"يوقف الـ cycle في الـ G1","يثبط الـ proliferation","تمنع عمل الـ CDK، فيبقى الـ RB فعالًا","الـ transcription factor الذي يمسكه الـ RB"],
+ e:"Growth factors ← cyclin D ← ==cyclin D-CDK4/6== ← phosphorylation للـ RB."},
+{q:"The familial form of retinoblastoma follows which inheritance pattern?",o:["Autosomal dominant","Autosomal recessive","X-linked recessive","Mitochondrial","X-linked dominant"],a:0,t:"D",v:1,x:"المحاضرة تذكر أن الـ familial transmission تتبع autosomal dominant pattern، لأن وراثة نسخة معطلة واحدة تكفي لظهور الاستعداد",
+ e:"المحاضرة: familial transmission follows ==autosomal dominant== pattern."},
+{q:"All of the following stresses trigger the p53 response EXCEPT:",o:["Normal growth factor signaling","DNA damage","Anoxia","Unbridled MYC activity","Unbridled RAS activity"],a:0,t:"X",v:2,x:"هذه كلها stresses تفعّل الـ p53. الـ signaling الطبيعية ليست stress",
+ e:"الـ p53 يتفعل بالـ stress: ==anoxia, excess stimulation, DNA damage==."}
 ]},
 {id:"p2",title:"TGF-β and APC",
 body:[
@@ -46,12 +55,18 @@ body:[
 "! loss of APC ← β-catenin يتراكم ← WNT يعمل دائمًا. SMAD = الـ pancreas."
 ],
 quiz:[
-{q:"A 25-year-old has thousands of adenomatous polyps throughout the colon and a family history of colon cancer at young ages. The gene inherited in mutant form is:",o:["APC","RB","TP53 only","HER2"],a:0,e:"من يولد بـ ==mutated APC== تظهر لديه آلاف الـ polyps (FAP) وبعضها يتحول إلى cancer."},
-{q:"Loss of APC function leads to tumor growth because:",o:["β-catenin accumulates and acts as a growth-promoting transcription factor","E2F is permanently bound","p53 is overactive","TGF-β receptors are amplified"],a:0,e:"بدون APC، لا يتكسر الـ ==β-catenin== فيدخل الـ nucleus ويحفز cyclin D1 and MYC."},
-{q:"APC mutations are found in what proportion of sporadic colon cancers?",o:["70 to 80 percent","5 percent","25 percent","100 percent"],a:0,e:"المحاضرة: APC mutations بـ ==70%–80%== من الـ sporadic colon cancers."},
-{q:"In pancreatic cancer, the TGF-β growth-inhibitory pathway is commonly disrupted by inactivation of:",o:["SMAD genes","APC","RB","MYC"],a:0,e:"في الـ pancreas: تعطيل ==SMAD== genes التي تنقل TGF-β signal."},
-{q:"In normal epithelial cells, TGF-β acts as:",o:["A potent inhibitor of proliferation","A potent mitogen","An oncogene product","A cyclin"],a:0,e:"في الـ normal cells ==TGF-β يثبط الـ proliferation بقوة== عن طريق CDK inhibitors."},
-{q:"APC is a negative regulator of which pathway?",o:["WNT signaling","RAS/MAP kinase","JAK/STAT","Notch only"],a:0,e:"الـ APC يسبب decreased growth signals في الـ ==WNT== pathway لأنه يكسر الـ β-catenin."}
+{q:"A 25-year-old has thousands of adenomatous polyps throughout the colon and a family history of colon cancer at young ages. The gene inherited in mutant form is:",o:["APC","RB","TP53","ERBB2","BRCA1"],a:0,t:"C",v:2,k:["thousands of adenomatous polyps","colon cancer"],w:[0,"يسبب retinoblastoma","mutated في أغلب الـ cancers، لكنه لا يسبب آلاف الـ polyps","amplified في الـ breast cancer","مرتبط بـ familial breast cancer"],
+ e:"من يولد بـ ==mutated APC== تظهر لديه آلاف الـ polyps (FAP) وبعضها يتحول إلى cancer."},
+{q:"Loss of APC function leads to tumor growth because:",o:["β-catenin accumulates in the nucleus","E2F stays bound to RB","p53 becomes overactive","Telomeres become too long","Cytochrome c leaves the mitochondria"],a:0,t:"M",v:2,w:[0,"هذا يوقف الـ cell في الـ G1، ولا يسبب tumor","الـ p53 يمنع الـ tumors","يخص الـ telomerase، لا الـ APC","هذا يسبب apoptosis"],
+ e:"من دون الـ APC لا يتكسر الـ ==β-catenin==، فيدخل الـ nucleus ويعمل كـ growth-promoting transcription factor يزيد ==cyclin D1 and MYC==."},
+{q:"APC mutations are found in what proportion of sporadic colon cancers?",o:["70 to 80 percent","5 percent","25 percent","90 to 100 percent","40 to 50 percent"],a:0,t:"D",v:1,x:"المحاضرة تذكر أن الـ APC mutations موجودة في 70% إلى 80% من الـ sporadic colon cancers",
+ e:"المحاضرة: APC mutations بـ ==70%–80%== من الـ sporadic colon cancers."},
+{q:"In pancreatic cancer, the TGF-β growth-inhibitory pathway is commonly disrupted by inactivation of:",o:["SMAD genes","APC gene","RB gene","MYC gene","BRCA1 gene"],a:0,t:"L",v:2,w:[0,"في الـ WNT pathway والـ colon cancer","ينظم الـ G1/S transition","oncogene يثبطه الـ TGF-β","مسؤول عن DNA repair في الـ familial breast cancer"],
+ e:"في الـ pancreas: تعطيل ==SMAD== genes التي تنقل TGF-β signal."},
+{q:"In normal epithelial cells, TGF-β acts as:",o:["An inhibitor of proliferation","A mitogen for the cells","An oncogene product","A cyclin of the G1 phase","A DNA repair enzyme"],a:0,t:"M",v:1,w:[0,"العكس، فهو يوقف الانقسام","هو جزء من tumor suppressor pathway","يزيد الـ CDK inhibitors، فيعاكس الـ cyclins","الـ signal تصل إلى الـ nucleus لتقليل الانقسام، لا لإصلاح الـ DNA"],
+ e:"في الـ normal cells ==TGF-β يثبط الـ proliferation بقوة== عن طريق CDK inhibitors."},
+{q:"APC is a negative regulator of which pathway?",o:["WNT signaling","RAS signaling","BCR-ABL signaling","TGF-β signaling","PI3K/AKT signaling"],a:0,t:"L",v:1,w:[0,"تفعّله الـ growth factors","نتيجة الـ Philadelphia chromosome","pathway مثبط للانقسام، وينقل إشارته الـ SMAD","أحد مسارات الـ RAS"],
+ e:"الـ APC يسبب decreased growth signals في الـ ==WNT== pathway لأنه يكسر الـ β-catenin."}
 ]},
 {id:"p3",title:"Apoptosis, telomeres and angiogenesis",
 body:[
@@ -74,13 +89,20 @@ body:[
 "! BCL2 = follicular lymphoma. 70 divisions ثم senescence. الـ tumor يحتاج إلى vessels بعد 1–2 mm."
 ],
 quiz:[
-{q:"A lymph node biopsy shows follicular lymphoma with overexpression of a protein that blocks cytochrome c release from mitochondria. The protein is:",o:["BCL-2","p53","RB","MYC"],a:0,e:"==BCL2 overexpression في الـ follicular B-cell lymphoma== المثال الكلاسيكي، يمنع خروج cytochrome c."},
-{q:"Tumors cannot enlarge beyond what diameter without adequate vascularization?",o:["1 to 2 mm","1 to 2 cm","10 cm","0.1 mm"],a:0,e:"المحاضرة: الـ tumors لا تكبر ==أكثر من 1–2 mm== بدون vessels."},
-{q:"Normal human cells lose their capacity to divide and enter senescence after about:",o:["70 doublings","5 doublings","1000 doublings","Unlimited doublings"],a:0,e:"بعد حوالي ==70 divisions== تدخل الـ cells senescence بسبب قصر الـ telomeres."},
-{q:"The enzyme that replenishes telomeres is:",o:["Telomerase reverse transcriptase","Topoisomerase","DNA ligase","Cyclooxygenase"],a:0,e:"الـ telomeres يعوضها ==telomerase reverse transcriptase==."},
-{q:"Cancer cells evade apoptosis mainly through abnormalities in the:",o:["Intrinsic (mitochondrial) pathway","Extrinsic Fas pathway only","Complement pathway","Kinin pathway"],a:0,e:"الـ cancers تتجنب غالبًا الـ ==intrinsic (mitochondrial) pathway==."},
-{q:"Loss of p53 function can occur through mutation or overexpression of its inhibitor:",o:["MDM2","BCL2","E2F","HER2"],a:0,e:"loss of p53 بـ mutation أو بـ ==increased MDM2== (p53 inhibitor)."},
-{q:"Cells with short telomeres and disabled p53/RB checkpoints develop genomic instability that ends in:",o:["Mitotic catastrophe with massive cell death","Normal senescence","Complete repair","Terminal differentiation"],a:0,e:"الـ genomic instability ينتهي بـ ==mitotic catastrophe==، ويجب أن يتجنبها الـ tumor."}
+{q:"A lymph node biopsy shows follicular lymphoma with overexpression of a protein that blocks cytochrome c release from mitochondria. The protein is:",o:["BCL-2","p53","RB","MYC","Fas"],a:0,t:"L",v:2,k:["follicular lymphoma","blocks cytochrome c release"],w:[0,"يحفز الـ apoptosis","يوقف الـ cell cycle","transcription factor للنمو","death receptor في الـ extrinsic pathway"],
+ e:"==BCL2 overexpression في الـ follicular B-cell lymphoma== المثال الكلاسيكي، يمنع خروج cytochrome c."},
+{q:"Tumors cannot enlarge beyond what diameter without adequate vascularization?",o:["1 to 2 mm","1 to 2 cm","10 cm","0.1 mm","5 to 6 cm"],a:0,t:"D",v:1,x:"المحاضرة تذكر أن الـ tumor لا يكبر أكثر من 1 إلى 2 mm من دون angiogenesis",
+ e:"المحاضرة: الـ tumors لا تكبر ==أكثر من 1–2 mm== بدون vessels."},
+{q:"Normal human cells lose their capacity to divide and enter senescence after about:",o:["70 doublings","5 doublings","1000 doublings","200 doublings","20 doublings"],a:0,t:"D",v:1,x:"المحاضرة تذكر نحو 70 doublings، ثم تدخل الـ cells في senescence بسبب قصر الـ telomeres",
+ e:"بعد حوالي ==70 divisions== تدخل الـ cells senescence بسبب قصر الـ telomeres."},
+{q:"The enzyme that replenishes telomeres is:",o:["Telomerase","Collagenase","Tyrosine kinase","Cyclooxygenase","Metalloproteinase"],a:0,t:"L",v:1,w:[0,"يكسر الـ collagen","مثل الـ ABL، وينقل growth signals","يصنع الـ prostaglandins","يكسر الـ basement membrane"],
+ e:"الـ telomeres يعوضها ==telomerase reverse transcriptase==."},
+{q:"Cancer cells evade apoptosis mainly through abnormalities in the:",o:["Intrinsic pathway","Extrinsic pathway","Complement pathway","Kinin pathway","WNT pathway"],a:0,t:"M",v:1,w:[0,"يبدأ بالـ Fas، وهو أقل إصابة في الـ cancers","من الـ inflammation","من الـ inflammation","growth pathway ينظمه الـ APC"],
+ e:"الـ cancers تتجنب غالبًا الـ ==intrinsic (mitochondrial) pathway==."},
+{q:"Loss of p53 function can occur through mutation or overexpression of its inhibitor:",o:["MDM2","BCL2","E2F","HER2","SMAD"],a:0,t:"L",v:2,w:[0,"يمنع خروج الـ cytochrome c","transcription factor يمسكه الـ RB","growth factor receptor","ينقل إشارة الـ TGF-β"],
+ e:"loss of p53 بـ mutation أو بـ ==increased MDM2== (p53 inhibitor)."},
+{q:"A cell has very short telomeres, and its p53 and RB checkpoints are both lost. If telomerase stays inactive, what is the expected end result?",o:["Mitotic catastrophe","Permanent quiescence","Complete DNA repair","Terminal differentiation","Unlimited normal division"],a:0,t:"M",v:3,k:["very short telomeres","checkpoints are both lost"],w:[0,"يحتاج إلى p53 وRB سليمين","الـ repair هنا غير منضبط، فيزيد الـ breaks","لا علاقة لها بقصر الـ telomeres","يحتاج إلى telomerase تعوض الـ telomeres"],
+ e:"الـ repair machinery تعمل من دون رقابة، فتتكون DNA breaks جديدة و==genomic instability==، وتنتهي بـ ==mitotic catastrophe== وموت الـ cells. لذلك يحتاج الـ tumor إلى تفعيل الـ ==telomerase==."}
 ]},
 {id:"p4",title:"Invasion and DNA repair",
 body:[
@@ -98,12 +120,19 @@ body:[
 "! decreased E-cadherin = detachment. MMP9 يكسر type IV collagen. Lynch = mismatch repair + MSI. XP = nucleotide excision. BRCA = recombination."
 ],
 quiz:[
-{q:"A 40-year-old with a strong family history of right-sided colon cancer has a tumor showing microsatellite instability. The defective DNA repair system is:",o:["Mismatch repair (HNPCC, Lynch syndrome)","Nucleotide excision repair","Recombination repair","APC-mediated repair"],a:0,e:"==HNPCC (Lynch)== = mismatch repair defect, proximal colon cancer، والـ sign المميزة ==MSI==."},
-{q:"A child with extreme sun sensitivity develops multiple skin cancers on sun-exposed areas. The disorder is:",o:["Xeroderma pigmentosum (nucleotide excision repair defect)","Lynch syndrome","Ataxia-telangiectasia","Familial adenomatous polyposis"],a:0,e:"==Xeroderma pigmentosum== = nucleotide excision repair defect، وskin cancers في الأماكن المعرضة للشمس."},
-{q:"BRCA1 and BRCA2, mutated in familial breast cancer, are involved in:",o:["Homologous recombination DNA repair","Mismatch repair","Nucleotide excision repair","WNT signaling"],a:0,e:"==BRCA1 and BRCA2== جزء من الـ recombination (homologous) DNA repair."},
-{q:"Reduced cohesion of carcinoma cells allowing detachment is due to downregulation of:",o:["E-cadherin","MMP9","Integrins on leukocytes","VEGF"],a:0,e:"==decreased E-cadherin== (or catenins) بكثير من الـ carcinomas ← decreased cohesion."},
-{q:"Tumor cells degrade the type IV collagen of the basement membrane using:",o:["Matrix metalloproteinase 9 (MMP9)","Telomerase","BCL-2","Cyclin D"],a:0,e:"==MMP9== يكسر type IV collagen في الـ basement membrane."},
-{q:"Which disorders involve defects in recombination DNA repair with hypersensitivity to ionizing radiation?",o:["Bloom syndrome, ataxia-telangiectasia and Fanconi anemia","HNPCC","Xeroderma pigmentosum","Familial adenomatous polyposis"],a:0,e:"==Bloom, ataxia-telangiectasia, Fanconi anemia== recombination repair defect and hypersensitivity للـ radiation."},
-{q:"Circulating tumor cells gain some protection from host defenses by:",o:["Forming aggregates and adhering to platelets and leukocytes","Losing all adhesion molecules","Producing antibodies","Becoming red cells"],a:0,e:"الـ tumor cells في الـ blood ==تتجمع وتلتصق بالـ platelets and leukocytes== للحماية."}
+{q:"A 40-year-old with a strong family history of right-sided colon cancer has a tumor showing microsatellite instability. The defective DNA repair system is:",o:["Mismatch repair","Nucleotide excision repair","Recombination repair","Double-hit repair","Protein repair"],a:0,t:"C",v:2,k:["right-sided colon cancer","microsatellite instability"],w:[0,"خلله يسبب xeroderma pigmentosum","خلله في الـ BRCA1 والـ Bloom syndrome","ليس نظام DNA repair في المحاضرة","ليس نظام DNA repair في المحاضرة"],
+ e:"الـ ==HNPCC (Lynch syndrome)== سببها خلل في الـ ==mismatch repair genes==، ويصيب الـ cecum والـ proximal colon، وعلامته ==microsatellite instability==."},
+{q:"A child with extreme sun sensitivity develops multiple skin cancers on sun-exposed areas. The disorder is:",o:["Xeroderma pigmentosum","Lynch syndrome","Ataxia-telangiectasia","Familial adenomatous polyposis","Familial retinoblastoma"],a:0,t:"C",v:1,k:["sun sensitivity","skin cancers"],w:[0,"خلل في الـ mismatch repair مع colon cancer","خلل في الـ recombination repair، وحساسية للـ ionizing radiation","mutation في الـ APC مع آلاف الـ polyps","tumor في الـ retina وosteosarcoma"],
+ e:"==Xeroderma pigmentosum== = nucleotide excision repair defect، وskin cancers في الأماكن المعرضة للشمس."},
+{q:"BRCA1 and BRCA2, mutated in familial breast cancer, are involved in:",o:["Recombination repair","Mismatch repair","Nucleotide excision repair","WNT signaling","Growth factor signaling"],a:0,t:"L",v:2,w:[0,"خلله يسبب Lynch syndrome","خلله يسبب xeroderma pigmentosum","ينظمه الـ APC","يخص الـ oncogenes مثل ERBB2"],
+ e:"==BRCA1 and BRCA2== جزء من الـ recombination (homologous) DNA repair."},
+{q:"Reduced cohesion of carcinoma cells allowing detachment is due to downregulation of:",o:["E-cadherin","MMP9","Type IV collagen","PDGF","Telomerase"],a:0,t:"M",v:2,w:[0,"يزداد في الـ invasion ليكسر الـ basement membrane","مكوّن في الـ basement membrane، لا adhesion molecule","growth factor","يعوض الـ telomeres"],
+ e:"==decreased E-cadherin== (or catenins) بكثير من الـ carcinomas ← decreased cohesion."},
+{q:"Tumor cells degrade the type IV collagen of the basement membrane using:",o:["MMP9","Telomerase","BCL-2","Cyclin D","E-cadherin"],a:0,t:"L",v:1,w:[0,"يعوض الـ telomeres","يمنع الـ apoptosis","يدفع الـ cell cycle","يربط الـ epithelial cells بعضها ببعض"],
+ e:"==MMP9== يكسر type IV collagen في الـ basement membrane."},
+{q:"Hypersensitivity to ionizing radiation with a defect in recombination DNA repair is found in:",o:["Fanconi anemia","Lynch syndrome","Xeroderma pigmentosum","Familial adenomatous polyposis","Familial retinoblastoma"],a:0,t:"D",v:2,w:[0,"خلل في الـ mismatch repair","خلل في الـ nucleotide excision repair، وحساسية لضوء الشمس","mutation في الـ APC","mutation في الـ RB"],
+ e:"خلل الـ recombination repair يشمل ==Bloom syndrome, ataxia-telangiectasia, Fanconi anemia==، ومعه hypersensitivity للـ ionizing radiation."},
+{q:"Circulating tumor cells gain some protection from host defenses by:",o:["Adhering to platelets and leukocytes","Losing all their adhesion molecules","Producing protective antibodies","Changing into red blood cells","Moving as single separate cells"],a:0,t:"M",v:2,w:[0,"يساعد على الانفصال من الـ primary tumor، لا على الحماية في الـ blood","الـ antibodies تنتجها الـ plasma cells","لا يحدث ذلك","المحاضرة تذكر أنها تنتقل على شكل aggregates"],
+ e:"الـ tumor cells في الـ blood ==تتجمع وتلتصق بالـ platelets and leukocytes== للحماية."}
 ]}
 ]});

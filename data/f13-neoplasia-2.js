@@ -18,13 +18,20 @@ body:[
 "! Aflatoxin = HCC. β-naphthylamine = bladder. Benzopyrene = lung. Alkylating agents = secondary leukemia."
 ],
 quiz:[
-{q:"A man from a rural area of sub-Saharan Africa who eats stored peanuts and grains contaminated with mold develops a liver tumor. The carcinogen implicated is:",o:["Aflatoxin B1 from Aspergillus","β-naphthylamine","Benzopyrene","Vinyl chloride"],a:0,e:"==Aflatoxin B1== من Aspergillus على الحبوب والمكسرات = hepatocellular carcinoma."},
-{q:"A worker in an aniline dye and rubber factory for 20 years develops hematuria and a bladder tumor. The carcinogen is:",o:["β-naphthylamine (aromatic amine)","Aflatoxin","Nitrites","Asbestos"],a:0,e:"==β-naphthylamine== سبب increased bladder cancer ==50 مرة== لدى عمال الـ aniline dye and rubber."},
-{q:"A woman cured of Hodgkin lymphoma with alkylating agents develops acute leukemia years later. Alkylating agents are:",o:["Direct-acting carcinogens","Indirect-acting carcinogens requiring activation","Oncogenic viruses","Promoters only"],a:0,e:"الـ ==alkylating agents== direct-acting، تعالج cancers لكنها قد تسبب second cancer (leukemia)."},
-{q:"Benzopyrene, formed by combustion of tobacco and broiling of meat, is an example of:",o:["Polycyclic hydrocarbon, indirect-acting","Direct-acting alkylating agent","Aromatic amine","Nitrosamine"],a:0,e:"==Benzopyrene== من الـ polycyclic hydrocarbons, indirect-acting، ومرتبط بـ lung cancer."},
-{q:"A woman who received radiation to the neck in childhood develops which thyroid tumor years later?",o:["Papillary thyroid carcinoma","Medullary carcinoma","Anaplastic carcinoma only","Follicular adenoma only"],a:0,e:"الـ head and neck radiation ← ==papillary thyroid cancer== بعد سنوات."},
-{q:"Food preservatives that may form carcinogenic nitrosamines are:",o:["Nitrites","Aflatoxins","Azo dyes","Benzopyrenes"],a:0,e:"==Nitrites== تقوم بـ nitrosylation للـ amines فتتكون nitrosamines يُشتبه بأنها carcinogenic."},
-{q:"Sun-derived UV radiation causes all of the following skin cancers EXCEPT:",o:["Kaposi sarcoma","Melanoma","Squamous cell carcinoma","Basal cell carcinoma"],a:0,e:"UV يسبب ==melanoma, SCC, BCC==. Kaposi مرتبط بـ HHV-8."}
+{q:"A man from a rural area of sub-Saharan Africa who eats stored peanuts and grains contaminated with mold develops a liver tumor. The carcinogen implicated is:",o:["Aflatoxin B1","β-naphthylamine","Benzopyrene","Vinyl chloride","Benzene"],a:0,t:"C",v:2,k:["Africa","peanuts and grains","mold","liver tumor"],w:[0,"يسبب bladder cancer","يسبب lung cancer عند المدخنين","مادة صناعية في العمل، لا في الطعام","يسبب leukemia"],
+ e:"الـ ==aflatoxin B1== تنتجه سلالات من ==Aspergillus== على الحبوب والمكسرات المخزنة، ويرتبط بـ ==hepatocellular carcinoma==."},
+{q:"A worker in an aniline dye and rubber factory for 20 years develops hematuria and a bladder tumor. The carcinogen is:",o:["β-naphthylamine","Aflatoxin","Nitrites","Arsenic","Vinyl chloride"],a:0,t:"C",v:2,k:["aniline dye and rubber","bladder tumor"],w:[0,"في الطعام، ويسبب liver cancer","في الـ food preservatives","carcinogen في العمل، لكن الـ aniline dye تدل على aromatic amines","carcinogen في العمل، ويرتبط بـ angiosarcoma of the liver"],
+ e:"==β-naphthylamine== سبب increased bladder cancer ==50 مرة== لدى عمال الـ aniline dye and rubber."},
+{q:"A woman cured of Hodgkin lymphoma with alkylating agents develops acute leukemia years later. Alkylating agents are:",o:["Direct-acting carcinogens","Indirect-acting carcinogens","Oncogenic DNA viruses","Natural food contaminants","Harmless chemicals"],a:0,t:"C",v:2,k:["Hodgkin lymphoma","acute leukemia years later"],w:[0,"تحتاج إلى metabolic conversion مثل الـ benzopyrene","مثل الـ HPV والـ EBV","مثل الـ aflatoxin","سببت leukemia في هذه الحالة"],
+ e:"الـ ==alkylating agents== هي ==direct-acting carcinogens==، لا تحتاج إلى metabolic conversion. تعالج بعض الـ cancers، لكنها قد تسبب second cancer مثل الـ leukemia."},
+{q:"Benzopyrene, formed by combustion of tobacco and broiling of meat, is an example of:",o:["Indirect-acting carcinogen","Direct-acting carcinogen","Aromatic amine","Mold product","Alkylating agent"],a:0,t:"L",v:2,w:[0,"لا يحتاج إلى metabolic conversion، بعكس الـ benzopyrene","مثل الـ β-naphthylamine","مثل الـ aflatoxin","direct-acting، مثل بعض أدوية الـ chemotherapy"],
+ e:"الـ ==benzopyrene== من الـ ==polycyclic hydrocarbons==، ويحتاج إلى metabolic conversion، ويرتبط بـ lung cancer عند المدخنين."},
+{q:"A woman who received radiation to the neck in childhood develops which thyroid tumor years later?",o:["Papillary thyroid carcinoma","Medullary carcinoma","Anaplastic carcinoma","Follicular adenoma","Lymphoma of the thyroid"],a:0,t:"C",v:1,k:["radiation to the neck in childhood"],x:"المحاضرة تربط الـ irradiation of the head and neck بـ papillary thyroid cancer تحديدًا",
+ e:"الـ head and neck radiation ← ==papillary thyroid cancer== بعد سنوات."},
+{q:"Food preservatives that may form carcinogenic nitrosamines are:",o:["Nitrites","Aflatoxins","Azo dyes","Benzopyrenes","Alkylating agents"],a:0,t:"L",v:1,w:[0,"من mold على الحبوب","مواد صبغية","من احتراق الـ tobacco","أدوية chemotherapy"],
+ e:"==Nitrites== تقوم بـ nitrosylation للـ amines فتتكون nitrosamines يُشتبه بأنها carcinogenic."},
+{q:"Sunlight exposure is related to all of the following skin tumors EXCEPT:",o:["Kaposi sarcoma","Malignant melanoma","Squamous cell carcinoma","Basal cell carcinoma","Tumors on a background of actinic keratosis"],a:0,t:"X",v:2,x:"هذه كلها ترتبط بالـ UV radiation. الـ Kaposi sarcoma يرتبط بـ HHV-8",
+ e:"UV يسبب ==melanoma, SCC, BCC==. Kaposi مرتبط بـ HHV-8."}
 ]},
 {id:"p2",title:"الـ viruses and bacteria",
 body:[
@@ -48,15 +55,24 @@ body:[
 "! HTLV-1 = الـ retrovirus الوحيد، T-cell leukemia. HPV 16/18 = cervix (E6, E7). EBV = Burkitt and nasopharyngeal. H. pylori = أول carcinogenic bacteria."
 ],
 quiz:[
-{q:"A young woman's cervical biopsy shows squamous cell carcinoma. The viral types most strongly associated are:",o:["HPV 16 and 18","HPV 6 and 11","HPV 1 and 2","EBV"],a:0,e:"==High-risk HPV 16 و18== = SCC of cervix. 6 و11 low-risk = genital warts."},
-{q:"The oncogenic potential of high-risk HPV is related to the products of which viral genes?",o:["E6 and E7","LMP-1 and EBNA-2","gp120 and gp41","p24 and p17"],a:0,e:"الـ oncogenic potential في الـ HPV يأتي من genes ==E6 and E7==."},
-{q:"A man from southern Japan has T-cell leukemia/lymphoma. The causative virus is:",o:["HTLV-1","HIV-2","HPV-16","Hepatitis C"],a:0,e:"==HTLV-1== هو الـ retrovirus الوحيد الذي يسبب cancer، T-cell leukemia في اليابان والكاريبي، وله CD4 tropism."},
-{q:"An African child has a rapidly growing jaw mass. Biopsy shows a B-cell lymphoma, and all tumor cells carry viral genome. The virus is:",o:["Epstein-Barr virus","HTLV-1","HPV","HHV-8"],a:0,e:"الـ endemic ==Burkitt lymphoma== في أفريقيا، وكل الـ cells فيها ==EBV==."},
-{q:"Which EBV-associated tumor is NOT a B-cell tumor?",o:["Nasopharyngeal carcinoma","Burkitt lymphoma","Hodgkin lymphoma subset","AIDS-related B-cell lymphoma"],a:0,e:"كلها B-cell ==إلا nasopharyngeal carcinoma==."},
-{q:"A patient with chronic gastritis has a low-grade gastric lymphoma that regresses after antibiotic treatment. The organism eradicated is:",o:["Helicobacter pylori","EBV","HPV","Aspergillus"],a:0,e:"القضاء على ==H. pylori== في البداية يشفي الـ gastric lymphoma لأنه يزيل المحفز."},
-{q:"The sequence leading from H. pylori infection to gastric adenocarcinoma is:",o:["Chronic gastritis, atrophy, intestinal metaplasia, dysplasia, cancer","Ulcer, abscess, cancer","Acute gastritis, scar, cancer","Polyp, fibrosis, sarcoma"],a:0,e:"Chronic gastritis → atrophy → ==intestinal metaplasia== → dysplasia → cancer."},
-{q:"The EBV gene that acts as an oncogene and prevents apoptosis by activating BCL2 is:",o:["LMP-1","EBNA-2","E6","Tax"],a:0,e:"==LMP-1== يحفز الـ B cell proliferation ويمنع الـ apoptosis بـ BCL2 activation."},
-{q:"The first bacterium classified as a carcinogen is:",o:["Helicobacter pylori","Escherichia coli","Mycobacterium tuberculosis","Staphylococcus aureus"],a:0,e:"==H. pylori== أول bacteria تُصنَّف carcinogen."}
+{q:"A young woman's cervical biopsy shows squamous cell carcinoma. The viral types most strongly associated are:",o:["HPV 16 and 18","HPV 6 and 11","HPV 2 and 4","EBV","HPV 1 and 7"],a:0,t:"L",v:2,k:["cervical","squamous cell carcinoma"],w:[0,"low-risk، وتسبب genital warts","تسبب benign squamous papillomas","يرتبط بـ Burkitt lymphoma وnasopharyngeal carcinoma","تسبب benign squamous papillomas"],
+ e:"==High-risk HPV 16 و18== = SCC of cervix. 6 و11 low-risk = genital warts."},
+{q:"The oncogenic potential of high-risk HPV is related to the products of which viral genes?",o:["E6 and E7","LMP-1 and EBNA-2","gp120 and gp41","p24 and p17","BCR and ABL"],a:0,t:"L",v:2,w:[0,"genes الـ EBV","envelope glycoproteins في الـ HIV","proteins في الـ HIV","genes تندمج في الـ chronic myeloid leukemia"],
+ e:"الـ oncogenic potential في الـ HPV يأتي من genes ==E6 and E7==."},
+{q:"A man from southern Japan has T-cell leukemia/lymphoma. The causative virus is:",o:["HTLV-1","HIV-2","HPV-16","Hepatitis C","Epstein-Barr virus"],a:0,t:"C",v:2,k:["Japan","T-cell leukemia"],w:[0,"يسبب AIDS","يسبب cervical carcinoma","يسبب liver cancer","يسبب B-cell tumors"],
+ e:"==HTLV-1== هو الـ retrovirus الوحيد الذي يسبب cancer، T-cell leukemia في اليابان والكاريبي، وله CD4 tropism."},
+{q:"An African child has a rapidly growing jaw mass. Biopsy shows a B-cell lymphoma, and all tumor cells carry viral genome. The virus is:",o:["Epstein-Barr virus","HTLV-1","HPV","HHV-8","Hepatitis B virus"],a:0,t:"C",v:2,k:["African child","jaw mass","B-cell lymphoma"],w:[0,"يصيب الـ CD4 T cells","يصيب الـ squamous epithelium","يسبب Kaposi sarcoma","يسبب hepatocellular carcinoma"],
+ e:"الـ endemic ==Burkitt lymphoma== في أفريقيا، وكل الـ cells فيها ==EBV==."},
+{q:"All of the following EBV-associated tumors arise from B cells EXCEPT:",o:["Nasopharyngeal carcinoma","Burkitt lymphoma","A subset of Hodgkin lymphoma","B-cell lymphoma in AIDS","B-cell lymphoma after immunosuppression"],a:0,t:"X",v:2,x:"المحاضرة تذكر أن كل الـ EBV tumors هي B-cell tumors ما عدا الـ nasopharyngeal carcinoma",
+ e:"كلها B-cell ==إلا nasopharyngeal carcinoma==."},
+{q:"A patient with chronic gastritis has a low-grade gastric lymphoma that regresses after antibiotic treatment. The organism eradicated is:",o:["Helicobacter pylori","EBV","HPV","Aspergillus","HTLV-1"],a:0,t:"C",v:2,k:["gastric lymphoma","regresses after antibiotic"],w:[0,"virus، ولا يتأثر بالـ antibiotic","virus، ويصيب الـ squamous epithelium","mold ينتج aflatoxin","virus، ويسبب T-cell leukemia"],
+ e:"القضاء على ==H. pylori== في البداية يشفي الـ gastric lymphoma لأنه يزيل المحفز."},
+{q:"Which order of changes leads from Helicobacter pylori infection to gastric adenocarcinoma?",o:["Gastritis, atrophy, metaplasia, dysplasia","Gastritis, dysplasia, atrophy, metaplasia","Atrophy, gastritis, dysplasia, metaplasia","Metaplasia, gastritis, dysplasia, atrophy","Dysplasia, metaplasia, atrophy, gastritis"],a:0,t:"M",v:2,x:"الـ inflammation هي البداية، والـ dysplasia هي الخطوة الأخيرة قبل الـ cancer، والـ metaplasia تأتي بعد الـ atrophy",
+ e:"يبدأ المسار بـ ==chronic gastritis== ثم ==atrophy== ثم ==intestinal metaplasia== ثم ==dysplasia== ثم cancer."},
+{q:"The EBV gene that acts as an oncogene and prevents apoptosis by activating BCL2 is:",o:["LMP-1","EBNA-2","E6","E7","ERBB2"],a:0,t:"L",v:2,w:[0,"يفعّل host genes مثل cyclin D","gene في الـ HPV","gene في الـ HPV","يصنع الـ HER2 receptor"],
+ e:"==LMP-1== يحفز الـ B cell proliferation ويمنع الـ apoptosis بـ BCL2 activation."},
+{q:"The first bacterium classified as a carcinogen is:",o:["Helicobacter pylori","Escherichia coli","Mycobacterium tuberculosis","Staphylococcus aureus","Treponema pallidum"],a:0,t:"D",v:1,x:"المحاضرة تذكر أن الـ Helicobacter pylori أول bacteria صُنفت carcinogen",
+ e:"==H. pylori== أول bacteria تُصنَّف carcinogen."}
 ]},
 {id:"p3",title:"الـ environmental factors and predisposing conditions",
 body:[
@@ -70,14 +86,22 @@ body:[
 "! Unopposed estrogen = endometrium and breast. Villous adenoma = high risk لـ colon cancer. Leukoplakia → SCC."
 ],
 quiz:[
-{q:"A postmenopausal woman taking estrogen without progesterone for years develops abnormal uterine bleeding. Biopsy shows atypical endometrial hyperplasia. She is at increased risk for:",o:["Endometrial carcinoma","Cervical squamous carcinoma","Ovarian teratoma","Choriocarcinoma"],a:0,e:"==Unopposed estrogen== يسبب increased risk للـ ==endometrial== and breast cancer، والـ hyperplasia هي precursor."},
-{q:"A smoker has a white plaque on the oral mucosa that cannot be scraped off. This precursor lesion may progress to:",o:["Squamous cell carcinoma","Adenocarcinoma","Melanoma","Lymphoma"],a:0,e:"==Leukoplakia== في الـ mouth قد تتطور إلى squamous cell carcinoma."},
-{q:"Which benign colonic neoplasm carries a high risk of progression to colorectal carcinoma?",o:["Villous adenoma","Hyperplastic polyp","Lipoma","Hamartoma"],a:0,e:"==Villous adenoma في الـ colon== = high risk للتحول إلى cancer."},
-{q:"Approximately what percentage of cancers worldwide are caused by infectious agents?",o:["15 percent","1 percent","50 percent","90 percent"],a:0,e:"المحاضرة: infectious agents تسبب حوالي ==15%== من الـ cancers في العالم."},
-{q:"Chronic infection with hepatitis B or C virus predisposes to:",o:["Hepatocellular carcinoma","Bladder cancer","Melanoma","Seminoma"],a:0,e:"==Chronic viral B and C hepatitis== من الـ predisposing conditions لـ liver cancer."},
-{q:"Death rates from stomach carcinoma are about seven times higher in Japan than in the United States. This suggests that:",o:["Environmental exposures strongly influence cancer risk","All cancers are purely inherited","Stomach cancer is caused by HPV","Japan has no breast cancer"],a:0,e:"الاختلافات الجغرافية تعكس ==اختلاف الـ environmental exposure==."},
-{q:"A rough scaly sun-exposed skin lesion on an elderly farmer that is a precursor of squamous cell carcinoma is:",o:["Actinic keratosis","Seborrheic keratosis","Nevus","Lipoma"],a:0,e:"==Cutaneous actinic keratosis== من الـ predisposing conditions."},
-{q:"Alcohol consumption is a risk factor for cancers of all EXCEPT:",o:["Uterine cervix","Oropharynx","Esophagus","Liver"],a:0,e:"الـ alcohol: ==oropharynx, larynx, esophagus, liver==."}
+{q:"A postmenopausal woman taking estrogen without progesterone for years develops abnormal uterine bleeding. Biopsy shows atypical endometrial hyperplasia. She is at increased risk for:",o:["Endometrial carcinoma","Cervical squamous carcinoma","Ovarian teratoma","Choriocarcinoma","Leiomyosarcoma"],a:0,t:"C",v:2,k:["estrogen without progesterone","endometrial hyperplasia"],w:[0,"يرتبط بالـ HPV","من الـ germ cells","من الـ trophoblast","من الـ smooth muscle، لا من الـ endometrium"],
+ e:"==Unopposed estrogen== يسبب increased risk للـ ==endometrial== and breast cancer، والـ hyperplasia هي precursor."},
+{q:"A smoker has a white plaque on the oral mucosa that cannot be scraped off. This precursor lesion may progress to:",o:["Squamous cell carcinoma","Adenocarcinoma","Melanoma","Lymphoma","Basal cell carcinoma"],a:0,t:"C",v:2,k:["smoker","white plaque","oral mucosa"],w:[0,"من glandular epithelium","يرتبط بالـ UV radiation","من الـ lymphoid cells","يرتبط بالـ sun exposure على الـ skin"],
+ e:"==Leukoplakia== في الـ mouth قد تتطور إلى squamous cell carcinoma."},
+{q:"Which benign colonic neoplasm carries a high risk of progression to colorectal carcinoma?",o:["Villous adenoma","Leiomyoma","Lipoma","Hamartoma","Fibroma"],a:0,t:"D",v:1,x:"هذه lesions لا تربطها المحاضرة بـ colorectal carcinoma. الـ villous adenoma والـ familial adenomatous polyposis هما المذكوران",
+ e:"==Villous adenoma في الـ colon== = high risk للتحول إلى cancer."},
+{q:"Approximately what percentage of cancers worldwide are caused by infectious agents?",o:["15 percent","1 percent","50 percent","90 percent","30 percent"],a:0,t:"D",v:1,x:"المحاضرة تذكر أن الـ infectious agents تسبب نحو 15% من الـ cancers في العالم",
+ e:"المحاضرة: infectious agents تسبب حوالي ==15%== من الـ cancers في العالم."},
+{q:"Chronic infection with hepatitis B or C virus predisposes to:",o:["Hepatocellular carcinoma","Bladder carcinoma","Melanoma","Seminoma","Gastric lymphoma"],a:0,t:"D",v:1,w:[0,"يرتبط بـ β-naphthylamine والـ smoking","يرتبط بالـ UV radiation","germ cell tumor في الـ testis","يرتبط بـ Helicobacter pylori"],
+ e:"==Chronic viral B and C hepatitis== من الـ predisposing conditions لـ liver cancer."},
+{q:"Death rates from stomach carcinoma are about seven times higher in Japan than in the United States. Which factor best explains this difference?",o:["The environment","Germline genes","The HPV infection","The patient's sex","The tumor's size"],a:0,t:"M",v:2,w:[0,"قد تؤثر، لكن المحاضرة تعدّ البيئة العامل الأهم","يرتبط بالـ cervix والـ oropharynx","الفرق يظهر عند الرجال والنساء","صفة للـ tumor نفسه، ولا تفسر فرقًا بين بلدين"],
+ e:"المحاضرة تفسر اختلاف الـ death rates بين البلدان باختلاف الـ ==environmental exposures==."},
+{q:"A rough scaly sun-exposed skin lesion on an elderly farmer that is a precursor of squamous cell carcinoma is:",o:["Actinic keratosis","Oral leukoplakia","Nevus","Lipoma","Squamous papilloma"],a:0,t:"C",v:1,k:["sun-exposed","scaly"],w:[0,"في الـ mucosa، لا على الـ skin المعرض للشمس","benign من الـ melanocytes","benign من الـ fat","benign مع finger-like projections من HPV"],
+ e:"==Cutaneous actinic keratosis== من الـ predisposing conditions."},
+{q:"Alcohol consumption is a risk factor for all of the following cancers EXCEPT:",o:["Uterine cervix","Oropharynx","Esophagus","Liver","Larynx"],a:0,t:"X",v:2,x:"هذه كلها من الأماكن التي تربطها المحاضرة بالـ alcohol. الـ cervix يرتبط بالـ HPV",
+ e:"الـ alcohol: ==oropharynx, larynx, esophagus, liver==."}
 ]},
 {id:"p4",title:"Molecular basis and oncogenes",
 body:[
@@ -104,15 +128,25 @@ body:[
 "=> Oncogene dominant (one allele). Tumor suppressor يحتاج إلى كليهما."
 ],
 quiz:[
-{q:"A 45-year-old woman's breast carcinoma shows amplification of ERBB2. Which statement is true?",o:["It is associated with poor prognosis and can be targeted by trastuzumab","It indicates a benign tumor","It occurs in 90% of breast cancers","It is a tumor suppressor gene loss"],a:0,e:"==HER2/NEU (ERBB2)== amplified في 25–30%، poor prognosis، والـ treatment هو ==trastuzumab (Herceptin)==."},
-{q:"The most commonly mutated proto-oncogene in human tumors is:",o:["RAS","MYC","ABL","HER2"],a:0,e:"==RAS== أشيع proto-oncogene mutated (30% من الـ tumors)، أكثر في الـ colon and pancreas."},
-{q:"A patient with chronic myeloid leukemia responds dramatically to imatinib. The drug targets:",o:["BCR-ABL tyrosine kinase","RAS GTPase","HER2 receptor","MYC transcription factor"],a:0,e:"في الـ CML ينتقل ABL من chromosome 9 إلى 22 ويندمج مع BCR = ==BCR-ABL==. المرضى يستجيبون لـ kinase inhibitors."},
-{q:"RAS is in its active signal-transmitting state when bound to:",o:["GTP","GDP","ATP","cAMP"],a:0,e:"RAS inactive مع ==GDP== and active مع ==GTP==."},
-{q:"Dysregulation of MYC in Burkitt lymphoma results from translocation:",o:["t(8;14)","t(9;22)","t(14;18)","t(11;22)"],a:0,e:"MYC dysregulation من ==t(8;14)== في الـ Burkitt."},
-{q:"Mutant alleles of proto-oncogenes (oncogenes) are considered dominant because:",o:["Mutation of a single allele can cause transformation","Both alleles must be lost","They are inherited only","They inhibit growth"],a:0,e:"الـ ==oncogenes dominant==: one allele يكفي. الـ tumor suppressors تحتاج إلى كليهما."},
-{q:"An astrocytoma that secretes PDGF and also expresses the PDGF receptor illustrates:",o:["Autocrine growth factor self-sufficiency","Evasion of apoptosis","Loss of tumor suppressor","Angiogenesis only"],a:0,e:"الـ ==astrocytoma== تُطلق PDGF وعليها PDGFR = self-sufficiency في الـ growth factors."},
-{q:"Reversible heritable changes in gene expression without mutation of the DNA sequence are called:",o:["Epigenetic changes","Point mutations","Translocations","Aneuploidy"],a:0,e:"==Epigenetics== = تغيرات reversible بدون تغيير الـ DNA sequence (methylation, histone)."},
-{q:"Although tumors are monoclonal in origin, by the time they are clinically evident they are:",o:["Genetically heterogeneous","Always genetically identical","Polyclonal from many origins","Free of mutations"],a:0,e:"الـ mutations تستمر فتتكون subclones، فيكون الـ tumor ==heterogeneous== عندما يظهر."},
-{q:"Which checkpoint is disabled by genetic lesions in essentially all cancers?",o:["G1/S transition","G2/M only","Metaphase","Telophase"],a:0,e:"المحاضرة: كل الـ cancers فيها defect يعطل ==G1/S checkpoint==."}
+{q:"A 45-year-old woman's breast carcinoma shows amplification of the ERBB2 gene and high HER2 protein. What does this finding indicate?",o:["A poor prognosis","A benign course","Loss of a suppressor gene","A viral infection","An inherited syndrome"],a:0,t:"L",v:2,k:["amplification","ERBB2"],w:[0,"الـ carcinoma هنا malignant","الـ ERBB2 يصنع growth factor receptor، فهو oncogene","لا علاقة للـ ERBB2 بالـ viruses","الـ amplification هنا acquired في الـ tumor cells"],
+ e:"الـ HER2/NEU gene ==amplified في 25–30%== من الـ breast cancers. المستوى العالي يعني ==poor prognosis==، ويمكن إيقاف الـ receptor بـ ==trastuzumab==."},
+{q:"The most commonly mutated proto-oncogene in human tumors is:",o:["RAS","MYC","ABL","HER2","BRCA1"],a:0,t:"L",v:1,w:[0,"transcription factor، يتأثر بـ t(8;14)","يندمج مع BCR في الـ CML","amplified في الـ breast cancer","tumor suppressor gene، لا proto-oncogene"],
+ e:"==RAS== أشيع proto-oncogene mutated (30% من الـ tumors)، أكثر في الـ colon and pancreas."},
+{q:"A patient with chronic myeloid leukemia improves dramatically on a targeted inhibitor. Which protein does the drug block?",o:["BCR-ABL kinase","RAS protein","HER2 receptor","MYC protein","BCL2 protein"],a:0,t:"L",v:2,k:["chronic myeloid leukemia"],w:[0,"mutated في الـ colon والـ pancreas","يوقفه الـ trastuzumab في الـ breast cancer","transcription factor في الـ Burkitt lymphoma","يمنع الـ apoptosis، وليس نتيجة الـ Philadelphia chromosome"],
+ e:"في الـ CML ينتقل ABL من chromosome 9 إلى 22 ويندمج مع BCR = ==BCR-ABL==. المرضى يستجيبون لـ kinase inhibitors."},
+{q:"RAS is in its active signal-transmitting state when bound to:",o:["GTP","GDP","ATP","cAMP","Cyclin"],a:0,t:"L",v:1,w:[0,"هذه الحالة الـ inactive","ليست الجزيء الذي يفعّل الـ RAS","ليست الجزيء الذي يفعّل الـ RAS","يرتبط بالـ cyclin-dependent kinases"],
+ e:"RAS inactive مع ==GDP== and active مع ==GTP==."},
+{q:"Dysregulation of MYC in Burkitt lymphoma results from translocation:",o:["t(8;14)","t(9;22)","t(14;18)","t(14;21)","5p-"],a:0,t:"L",v:2,w:[0,"الـ Philadelphia chromosome في الـ CML","ينشط الـ BCL2","الـ translocation form للـ Down syndrome","deletion في الـ cri du chat syndrome"],
+ e:"MYC dysregulation من ==t(8;14)== في الـ Burkitt."},
+{q:"Why are oncogenes described as dominant?",o:["One mutant allele is enough","Both alleles must be lost","They are always inherited","They stop the cell cycle","They repair the damaged DNA"],a:0,t:"M",v:2,w:[0,"هذا وصف الـ tumor suppressor genes","أغلبها acquired في somatic cells","هذا عمل الـ tumor suppressor genes","هذا عمل الـ DNA repair genes"],
+ e:"الـ ==oncogenes dominant==: one allele يكفي. الـ tumor suppressors تحتاج إلى كليهما."},
+{q:"An astrocytoma that secretes PDGF and also expresses the PDGF receptor illustrates:",o:["Self-sufficiency in growth signals","Evasion of apoptosis","Insensitivity to growth inhibitors","Sustained angiogenesis","Limitless replicative potential"],a:0,t:"M",v:2,k:["secretes PDGF","expresses the PDGF receptor"],w:[0,"يخص البقاء حية رغم الضرر","يخص فقدان الـ tumor suppressor genes","يخص تكوين vessels جديدة","يخص الـ telomere maintenance"],
+ e:"الـ ==astrocytoma== تُطلق PDGF وعليها PDGFR = self-sufficiency في الـ growth factors."},
+{q:"Reversible heritable changes in gene expression without mutation of the DNA sequence are called:",o:["Epigenetic changes","Point mutations","Translocations","Aneuploidy","Deletions"],a:0,t:"D",v:1,w:[0,"تغير base في الـ DNA sequence","تبادل قطع بين chromosomes","تغير في عدد الـ chromosomes","فقدان جزء من الـ DNA"],
+ e:"==Epigenetics== = تغيرات reversible بدون تغيير الـ DNA sequence (methylation, histone)."},
+{q:"Although tumors are monoclonal in origin, by the time they are clinically evident they are:",o:["Genetically heterogeneous","Genetically identical","Polyclonal in origin","Free of mutations","Unable to change further"],a:0,t:"M",v:2,w:[0,"الـ mutations تستمر وتكوّن subclones","الأصل monoclonal، من cell واحدة","الـ mutations هي أساس الـ cancer","الـ tumor progression تستمر مع الوقت"],
+ e:"الـ mutations تستمر فتتكون subclones، فيكون الـ tumor ==heterogeneous== عندما يظهر."},
+{q:"Which checkpoint is disabled by genetic lesions in essentially all cancers?",o:["G1/S transition","G2/M transition","Metaphase","Telophase","G0 phase"],a:0,t:"D",v:1,w:[0,"checkpoint آخر، لكن المحاضرة تذكر الـ G1/S في كل الـ cancers","مرحلة في الـ mitosis، وليست checkpoint مذكورًا","مرحلة في الـ mitosis، وليست checkpoint مذكورًا","حالة سكون، وليست checkpoint"],
+ e:"المحاضرة: كل الـ cancers فيها defect يعطل ==G1/S checkpoint==."}
 ]}
 ]});
